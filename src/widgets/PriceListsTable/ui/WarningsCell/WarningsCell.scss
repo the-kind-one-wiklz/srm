@@ -1,0 +1,7 @@
+.WarningsCell {
+  min-height: 24px;
+}
+
+.Tooltip :global(.popping-tooltip) {
+  max-width: unset;
+}

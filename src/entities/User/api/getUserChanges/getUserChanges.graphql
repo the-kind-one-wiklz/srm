@@ -1,0 +1,34 @@
+fragment srmUser on SrmUser {
+  firstName
+  lastName
+  middleName
+}
+
+query SrmUserChanges($userId: UUID!) {
+  srmUserChanges(userId: $userId) {
+    changedByUser {
+      ...srmUser
+    }
+    createdAt
+    id
+    updatedAt
+    userChanges {
+      ... on SrmUserProductCategoryChange {
+        id
+        productCategory {
+          id
+          name
+        }
+        typeCode
+      }
+      ... on SrmUserRoleChange {
+        id
+        roleCode
+      }
+      ... on SrmUserStatusChange {
+        id
+        statusCode
+      }
+    }
+  }
+}

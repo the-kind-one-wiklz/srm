@@ -1,0 +1,12 @@
+.PriceListGeoModal {
+  width: 62.5rem;
+  height: 43.75rem;
+  max-height: calc(100vh - 4.625rem);
+  padding-top: var(--space_32);
+}
+
+.Footer {
+  :global(.footer) {
+    align-items: flex-end;
+  }
+}

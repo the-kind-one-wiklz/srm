@@ -1,0 +1,26 @@
+.ContractForm {
+  flex: 1;
+  background: #ffffff;
+  border-radius: var(--space_8) var(--space_8) 0 0;
+}
+
+.Content {
+  flex: 1;
+  padding: var(--space_24);
+}
+
+.Form {
+  background: none;
+}
+
+.Field {
+  display: block;
+  width: 343px;
+  max-width: 343px;
+}
+
+.Footer {
+  width: 100%;
+  padding: var(--space_16) var(--space_24);
+  border-top: 1px solid var(--nt_Grey_300);
+}

@@ -1,0 +1,5 @@
+mutation updatePriceList($updatePriceListId: UUID!, $priceListParams: SrmUpdatePriceListInput!) {
+  srmUpdatePriceList(id: $updatePriceListId, priceListParams: $priceListParams) {
+    ...priceList
+  }
+}

@@ -1,0 +1,12 @@
+.LinkButton {
+  margin-top: 0;
+}
+
+.Tree {
+  padding-bottom: var(--space_16);
+
+  :global(.list-item_with-actions:has(.badge)) {
+    padding-top: calc(var(--space_12) / 2);
+    padding-bottom: calc(var(--space_12) / 2);
+  }
+}

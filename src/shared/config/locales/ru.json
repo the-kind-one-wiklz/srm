@@ -1,0 +1,1054 @@
+{
+  "app": {
+    "assortmentManagementDocs": "Инструкция",
+    "prodman": {
+      "title": "Справочник",
+      "view": "Товары"
+    },
+    "amatrix": {
+      "title": "Матрица",
+      "view": "Просмотр",
+      "changes": "Изменения"
+    },
+    "srm": {
+      "title": "Управление поставщиками"
+    }
+  },
+  "pages": {
+    "Suppliers": {
+      "title": "Поставщики",
+      "SuppliersFilter": {
+        "searchPlaceholder": "GUID, ИНН или наименование",
+        "suppliersPlaceholder": "Наименование",
+        "categoryManagerPlaceholder": "Ответственный КМ"
+      }
+    },
+    "Contracts": {
+      "title": "Договоры",
+      "tabs": {
+        "active": "Активные",
+        "inactive": "Неактивные"
+      },
+      "notFound": {
+        "title": "Ничего такого не нашлось",
+        "activeButton": "Посмотреть неактивные",
+        "inactiveButton": "Посмотреть активные"
+      },
+      "ContractsFilter": {
+        "search": "Наименование или поставщик"
+      }
+    },
+    "Contract": {
+      "contractName": "Договор поставщика",
+      "supplierButton": "Карточка поставщика",
+      "tabs": {
+        "contractDetails": "Общая информация",
+        "priceLists": "Прайс-листы"
+      },
+      "manualPriceListsImportForbidden": "Загрузка прайс-листов невозможна, так как поставщик использует формат ЭДО Pricat. Прайс-листы появятся здесь автоматически",
+      "manualImportDisabledTooltip": "Поставщик использует ЭДО Pricat",
+      "PriceListAside": {
+        "activationButton": "Активировать",
+        "activationDate": "Дата активации",
+        "startDate": "Действует с",
+        "endDate": "Действует по",
+        "searchPlaceholder": "GUID или наименование",
+        "tabs": {
+          "positions": "Товары",
+          "info": "О прайс-листе"
+        },
+        "successUpdateGeoMessage": "География прайс-листа изменена"
+      },
+      "PriceListFilters": {
+        "search": "Наименование или номер прайс-листа",
+        "type": "Тип",
+        "status": "Статус",
+        "deliverySchema": "Схема поставки"
+      },
+      "MpshSourceFilter": {
+        "label": "ЭДО Pricat",
+        "tooltip": "Прайс-лист получен через ЭДО Pricat"
+      },
+      "PriceListNotes": {
+        "mpsh": "Прайс-лист получен через ЭДО Pricat и доступен только для просмотра",
+        "mpshGeoUpdateAvailable": "Прайс-лист получен через ЭДО Pricat. Изменить географию можно только через РЦ транзит",
+        "promotron": "Прайс-лист получен из Промотрона и доступен только для просмотра",
+        "geoButton": "Изменить географию",
+        "sourcesMap": {
+          "manual": "",
+          "mpsh": "Прайс-лист получен через ЭДО Pricat и доступен только для просмотра",
+          "promotron": "Прайс-лист получен из Промотрона и доступен только для просмотра"
+        },
+        "promoWarningsMap": {
+          "MISSING_REGULAR_PRICE": "Найдены товары без регулярных цен. Они отмечены символом<Icon />в списке товаров. Заведи на них регулярные цены, чтобы активировать этот прайс-лист"
+        },
+        "warningsMap": {
+          "EXPIRING": "Истекает срок действия прайс-листа",
+          "FORGOTTEN_ACTIVATION": "Прайс-лист не активирован. Активируй или отмени его",
+          "MISSING_REGULAR_PRICE": "В прайс-листе есть товары без регулярных цен. Заведи на них регулярные цены"
+        }
+      },
+      "successPriceListImportMessage": "Прайс-лист загружен"
+    },
+    "Users": {
+      "title": "Сотрудники",
+      "header": "Управление ролями и категориями",
+      "UsersTable": {
+        "headers": {
+          "status": "Статус",
+          "name": "Сотрудник",
+          "role": "Роль",
+          "categories": "Категории товаров",
+          "createdAt": "Дата создания"
+        },
+        "allCategories": "Все категории",
+        "rowsCount": "{{count}} сотрудник",
+        "rowsCount_1": "{{count}} сотрудника",
+        "rowsCount_2": "{{count}} сотрудников",
+        "emptyState": {
+          "title": "Ничего такого не нашлось",
+          "description": "Попробуй изменить запрос"
+        }
+      },
+      "UsersFilter": {
+        "search": "Поиск по ФИО или почте",
+        "roles": "Роль",
+        "categories": "Категории"
+      },
+      "UserAside": {
+        "email": "Email",
+        "copyEmail": "Скопировать почту",
+        "settingsTab": "Настройки",
+        "historyTab": "История изменений",
+        "role": "Роль",
+        "productCategories": "Категории",
+        "allCategories": "Выбрать все",
+        "productCategoriesPlaceholder": "Выбор категорий",
+        "hasSelectedCategoriesPlaceholder": "Выбрано",
+        "save": "Сохранить",
+        "saveSuccess": "Права доступа изменены",
+        "saveError": "Не удалось сохранить изменения",
+        "noChanges": "Внеси изменения, чтобы сохранить",
+        "categoriesRequired": "Сначала нужно назначить роль и категории",
+        "cancel": "Отменить",
+        "close": "Понятно",
+        "roleDescription": {
+          "viewer": "Пользователь с правами на просмотр и экспорт информации о поставщиках, договорах, а также доступом к закупочным ценам",
+          "category_manager": "Основной пользователь системы с доступом к редактированию поставщиков, договоров и прайс-листов в своей категории",
+          "limited_viewer": "Начальный доступ без прав на скачивание и загрузку, просмотр цен и географии, а также назначение категорий",
+          "operational_controlling": "Пользователь с правами на просмотр и экспорт информации о поставщиках, договорах и закупочных ценах",
+          "category_director": "Пользователь с правом назначать роли категорийного менеджера внутри категорий, закреплённых за ним в SRM"
+        },
+        "confirmCloseModal": {
+          "title": "Точно выйти из карточки сотрудника?",
+          "text": "Внесённые данные не сохранятся. Ты сможешь настроить права доступа сотрудника позже",
+          "cancel": "Вернуться к карточке",
+          "confirm": "Выйти"
+        },
+        "confirmSaveModal": {
+          "title": "Точно назначить «{{roleCode}}»?",
+          "text": "Текущие настройки роли и назначенные категории будут удалены.<br />Останутся только права на ограниченный просмотр",
+          "cancel": "Отменить выбор роли",
+          "confirm": "Назначить"
+        },
+        "history": {
+          "type": "Тип изменения",
+          "changedByUser": "Автор",
+          "createdAt": "Дата и время",
+          "systemChange": "SRM",
+          "statusChange": {
+            "active": "Выдан доступ",
+            "inactive": "Доступ закрыт"
+          },
+          "updated": "Изменено",
+          "roleAndCategory": "Роль и Категории",
+          "role": "Роль",
+          "category": "Категории",
+          "infoIconText": {
+            "roleAndCategories": "<b>Роль:</b> {{role}}<br /><b>Категории:</b> {{categories}}"
+          }
+        }
+      }
+    }
+  },
+  "widgets": {
+    "ContractForm": {
+      "title": "О договоре",
+      "vatPayer": "Плательщик НДС",
+      "ownBrand": "Собственная торговая марка",
+      "contractName": "Наименование договора",
+      "contractNumber": "Номер договора",
+      "supplierINN": "ИНН поставщика",
+      "contractId": "GUID договора",
+      "supplierId": "GUID поставщика",
+      "manager": "Ответственный категорийный менеджер",
+      "validFrom": "Действует с",
+      "validTo": "Действует по",
+      "cities": "Города",
+      "dcCities": "РЦ",
+      "categories": "Категории товаров",
+      "payTaxes": "Плательщик НДС",
+      "STM": "Собственная торговая марка",
+      "contactTitle": "Контакт поставщика",
+      "contactLabel": "Выбери контакт поставщика из списка контактов",
+      "contactPlaceholder": "Контакт поставщика",
+      "contactPersonName": "Имя",
+      "phone": "Телефон",
+      "email": "Email",
+      "priceChangesTitle": "Частота повышения цен",
+      "priceChangesLabel": "Заполни частоту повышения цен, если она указана в договоре",
+      "priceChangesPlaceholder": "Частота повышения цен",
+      "save": "Сохранить изменения",
+      "successChange": "Договор «{{contractNumber}}» сохранён",
+      "errorChange": "Не удалось обновить договор"
+    },
+    "DownloadTasksModal": {
+      "title": "Скачанные файлы",
+      "emptyState": {
+        "title": "Скачанных файлов пока нет",
+        "description": "Тут будут отображаться скачиваемые вами файлы"
+      }
+    },
+    "SuppliersTable": {
+      "rowsCount": "{{count}} поставщик",
+      "rowsCount_1": "{{count}} поставщика",
+      "rowsCount_2": "{{count}} поставщиков",
+      "headers": {
+        "id": "GUID",
+        "name": "Наименование",
+        "enterpriseNumber": "ИНН",
+        "categoryManager": "Ответственный КМ",
+        "productCategories": "Категории товаров"
+      },
+      "notFound": "Ничего такого не нашлось"
+    },
+    "PriceListInfo": {
+      "commonInfo": {
+        "title": "Общая информация",
+        "categories": "Категории"
+      },
+      "geo": {
+        "title": "География",
+        "button": "Перейти к географии прайс-листа",
+        "deliverySchemaCode": "Схема поставки",
+        "cities": "Города",
+        "dcCities": "РЦ"
+      },
+      "history": {
+        "title": "История изменений",
+        "type": "Тип изменения",
+        "statusMap": {
+          "inactive": "Создан",
+          "awaiting_approval": "Создан",
+          "active": "Активирован",
+          "expired": "Истёк",
+          "canceled": "Отменён",
+          "planned": "Запланирован"
+        },
+        "reasonTooltipTitle": "Причина отмены",
+        "reasonMap": {
+          "closed_contract": "Договор закрыт в 1С УТ",
+          "deleted_all_prices": "Все товары в прайс-листе удалены. Подробнее на вкладке «Товары»",
+          "deleted_last_darkstore": "Закрыт последний ЦФЗ",
+          "expired_contract": "Истёк срок действия договора",
+          "deleted_last_dc": "Закрыт последний город"
+        },
+        "createdBy": "Автор",
+        "createdAt": "Дата и время",
+        "systemChange": "Автоматическое изменение"
+      }
+    },
+    "SupplierAside": {
+      "contractsButton": "Посмотреть договоры",
+      "categoryManagerName": "Имя",
+      "id": "GUID поставщика:",
+      "managerLabel": "Ответственный категорийный менеджер",
+      "managerPlaceholder": "Выберите ответственного категорийного менеджера",
+      "addContact": "Добавить контакт поставщика",
+      "notFound": "Поставщик не найден",
+      "save": "Сохранить",
+      "edoFrom": "ЭДО с {{dateString}}",
+      "ediFrom": "EDI с {{dateString}}",
+      "manualPriceListsImportForbidden": "Загрузка прайс-листов невозможна, так как поставщик использует формат ЭДО Pricat",
+      "successSave": "Изменения успешно сохранены",
+      "errorSave": "Не удалось сохранить изменения",
+      "ContactFormFields": {
+        "title": "Контакт поставщика ({{number}})",
+        "name": "Имя",
+        "position": "Должность",
+        "phone": "Телефон",
+        "email": "Email",
+        "comment": "Комментарий",
+        "emptyName": "Обязательное поле"
+      }
+    },
+    "PriceListsTable": {
+      "headers": {
+        "name": "Наименование или номер",
+        "warnings": "События",
+        "type": "Тип",
+        "deliverySchema": "Схема поставки",
+        "geography": "География",
+        "validFrom": "Действ. с",
+        "validTo": "Действ. по",
+        "status": "Статус",
+        "createdOn": "Создано",
+        "createdBy": "Автор",
+        "categories": "Категории товаров",
+        "activationDate": "Дата активации"
+      },
+      "sources": {
+        "manual": "SRM",
+        "mpsh": "1С ДО",
+        "promotron": "Промотрон"
+      },
+      "types": {
+        "regular": "Регулярный",
+        "promo": "In-Out промо",
+        "promo_import": "Промо"
+      },
+      "warnings": {
+        "EXPIRING": "Истекает срок действия прайс-листа.\nПосле наступления даты «Действует по» прайс-лист\nперестанет действовать",
+        "FORGOTTEN_ACTIVATION": "Прайс-лист не активирован. Активируй или отмени его",
+        "MISSING_REGULAR_PRICE": "В прайс-листе есть товары без регулярных\nцен. Заведи на них регулярные цены"
+      },
+      "emptyTitle": "Прайс-листов пока нет",
+      "notFound": "Ничего такого не нашлось",
+      "editEndDateSKUOverlapping": "Новый активный период перекрывает период другого прайс‑листа с перекрывающимися артикулами",
+      "exportText": "Скачать",
+      "editGeo": "География прайс-листа",
+      "editDate": "Изменить дату действия",
+      "activateText": "Активировать",
+      "totalCount": "{{count}} прайс-лист",
+      "totalCount_1": "{{count}} прайс-листа",
+      "totalCount_2": "{{count}} прайс-листов",
+      "deleteButton": "Отменить",
+      "statusTooltip": "Описание статусов:<br /><b>Черновик</b> - прайс-лист загружен, но еще не активирован<br /><b>На согласовании в 1С ДО</b> – прайс-лист ещё не согласован и не активирован<br /><b>Запланирован</b> - дата действия прайс-листа не началась<br /><b>Активный</b> - прайс-лист запущен в работу<br /><b>Отменён</b> - прайс-лист был отменён<br /><b>Истёк</b> - срок действия прайс-листа закончился",
+      "successUpdateGeoMessage": "География прайс-листа изменена",
+      "cancel": {
+        "cancelButtonContent": "Вернуться к прайс-листам"
+      },
+      "DcCitiesCell": {
+        "all": "все",
+        "dcCity": "РЦ: {{value}}",
+        "transit": "транзит: {{value}}",
+        "transitMultiple": "транзиты: {{value}}",
+        "item": "РЦ {{dcCity}}",
+        "itemWithTransit": "РЦ {{dcCity}}, транзит: {{transitDcCity}}"
+      },
+      "manualImportDisabledTooltip": "Поставщик использует ЭДО Pricat"
+    },
+    "PriceListPositionsTable": {
+      "PositionsTableRows": "{{count}} товар",
+      "PositionsTableRows_1": "{{count}} товара",
+      "PositionsTableRows_2": "{{count}} товаров",
+      "selectedCount": "{{count}} товар выбран",
+      "selectedCount_1": "{{count}} товара выбрано",
+      "selectedCount_2": "{{count}} товаров выбрано",
+      "headers": {
+        "id": "GUID",
+        "name": "Наименование",
+        "change": "Изменено",
+        "price": "Цена",
+        "promoPrice": "Акционная цена",
+        "manufacturer": "Производитель"
+      },
+      "notFound": "Ничего такого не нашлось",
+      "updateSuccess": "Цена товара изменена",
+      "updateError": "Не удалось изменить цену товара",
+      "cancelPriceListSuccess": "Прайс-лист отменён",
+      "errors": {
+        "minPrice": "Цена покупки должна быть больше нуля",
+        "formatPrice": "Некорректный формат цены. Может быть только десятичное число с двумя знаками после запятой"
+      },
+      "warnings": {
+        "emptyPriceLoading": "Отсутствует регулярная цена на товар",
+        "emptyPrice": "В {{missingPriceCities}} из {{count}} города отсутствует регулярная цена на товар:",
+        "emptyPrice_1": "В {{missingPriceCities}} из {{count}} городов отсутствует регулярная цена на товар:",
+        "emptyPrice_2": "В {{missingPriceCities}} из {{count}} городов отсутствует регулярная цена на товар:",
+        "emptyPriceDc": "В {{missingPriceDcs}} из {{totalDcsCount}} РЦ отсутствует регулярная цена на товар:",
+        "dcListItem": "{{index}}. РЦ {{city}}",
+        "darkstoreListItem": "{{index}}. {{city}}: {{warehousesCount}}/{{count}} склада",
+        "darkstoreListItem_1": "{{index}}. {{city}}: {{warehousesCount}}/{{count}} складов",
+        "darkstoreListItem_2": "{{index}}. {{city}}: {{warehousesCount}}/{{count}} складов"
+      },
+      "HistoryIcon": {
+        "title": "Изменения цены:",
+        "removeTitle": "Запись удалена:",
+        "actionText": "{{dateString}} - {{name}} - {{price}}",
+        "promo": {
+          "title": "Изменение в Промотроне",
+          "removeTitle": "Товар отменён в Промотроне",
+          "priceText": "Акционная цена: {{price}}",
+          "actionText": "{{dateString}} - {{action}}",
+          "actionsMap": {
+            "created": "создана",
+            "updated": "обновлена",
+            "cancelled": "отменена"
+          }
+        }
+      },
+      "PriceCell": {
+        "multiplePrices": "{{price}}",
+        "multiplePrices_1": "{{count}} цены",
+        "multiplePrices_2": "{{count}} цен",
+        "multiplePricesWithCanceledPrices": "{{price}},<br/>",
+        "multiplePricesWithCanceledPrices_1": "{{count}} цены,<br/>",
+        "multiplePricesWithCanceledPrices_2": "{{count}} цен,<br/>",
+        "deletedPrices": "{{price}}: отменена",
+        "deletedPrices_1": "{{count}} цены: отменены",
+        "deletedPrices_2": "{{count}} цен: отменены",
+        "promoPriceTooltipTitle": "Акционная цена отличается<br /> в разные даты скидки на полке:"
+      }
+    },
+    "ContractsTable": {
+      "rowsCount": "{{count}} договор",
+      "rowsCount_1": "{{count}} договора",
+      "rowsCount_2": "{{count}} договоров",
+      "columns": {
+        "name": "Наименование",
+        "supplier": "Поставщик",
+        "cities": "Города",
+        "categories": "Категории товаров",
+        "validFrom": "Действ. с",
+        "validTo": "Действ. по",
+        "status": "Статус"
+      },
+      "warningsTooltip": "В договоре есть прайс-листы с событиями"
+    }
+  },
+  "features": {
+    "priceList": {
+      "activatePriceList": {
+        "confirmModal": {
+          "title": "Активировать прайс-лист?",
+          "text": "Прайс-лист <b>{{name}}</b> начнёт действовать с <b>{{dateString}}</b>",
+          "cancelText": "Отменить",
+          "confirmText": "Активировать",
+          "futureTitle": "Запланировать активацию прайс-листа?",
+          "futureConfirmText": "Запланировать"
+        },
+        "errorModal": {
+          "title": "Невозможно активировать прайс-лист",
+          "geoIsEmpty": "Необходимо настроить географию, чтобы активировать прайс-лист.\nПерейди в “География ПЛ” для настройки географии",
+          "button": "Понятно"
+        },
+        "successMessage": "Прайс-лист активирован",
+        "futureSuccessMessage": "Прайс-лист запланирован",
+        "errorMessage": "Не удалось активировать прайс-лист",
+        "noRegularPriceError": "Невозможно активировать прайс-лист.\nНайдены товары без регулярных цен",
+        "PriceListIntersectionsModal": {
+          "title": "Невозможно активировать прайс-лист",
+          "description": "Найден {{count}} действующий прайс-лист с совпадающими товарами, географией и датой начала действия.",
+          "description_1": "Найдено {{count}} действующих прайс-листа с совпадающими товарами, географией и датой начала действия.",
+          "description_2": "Найдено {{count}} действующих прайс-листов с совпадающими товарами, географией и датой начала действия.",
+          "currentPriceList": "Внеси изменения в неактивированный прайс-лист:",
+          "activePriceLists": "Или внеси изменения в действующие прайс-листы:",
+          "button": "Понятно"
+        }
+      },
+      "cancelPriceList": {
+        "button": "Отменить",
+        "modalTitle": "Точно отменить прайс-лист?",
+        "modalText": "После отмены прайс-лист будет отображаться в реестре в течение 10 дней в статусе «Отменён». Ты сможешь скачать прайс-лист для повторной загрузки. Восстановить прайс-лист будет невозможно",
+        "modalYes": "Отменить",
+        "modalNo": "Вернуться к прайс-листу",
+        "toastSuccess": "Прайс-лист отменён",
+        "toastError": "Не удалось отменить прайс‑лист"
+      },
+      "exportPriceLists": {
+        "buttonText": "Скачать",
+        "ExportModal": {
+          "title": "Скачивание файла",
+          "subHeader": "Выбери тип выгрузки",
+          "compact": {
+            "label": "Корректировка прайс-листа",
+            "description": "Для изменений в прайс-листе и его повторной загрузки в систему"
+          },
+          "position_changes": {
+            "label": "История изменения цен",
+            "description": "Для выгрузки данных по ценам на товары в разрезе городов из выбранных прайс-листов"
+          },
+          "exampleLink": "Пример файла",
+          "cancelButton": "Отменить",
+          "submitButton": "Скачать"
+        }
+      },
+      "updatePriceList": {
+        "warnings": {
+          "prevDate": {
+            "title": "В поле “действует по” - указана прошедшая дата.",
+            "text": "Прайс‑лист будет переведен в статус «Истёк».",
+            "question": "Хотите сохранить изменения?",
+            "cancelText": "Нет, вернуться",
+            "confirmText": "Да, сохранить"
+          },
+          "nextDate": {
+            "title": "Вы пытаетесь продлить срок действия истекшего прайс-листа",
+            "text": "Прайс‑лист будет переведен в статус «Черновик». Чтобы прайс‑лист начал действовать, активируйте его.",
+            "question": "Вы хотите продлить срок действия прайс‑листа?",
+            "cancelText": "Нет, вернуться",
+            "confirmText": "Да, продлить"
+          }
+        },
+        "editEndDateSuccess": "Дата действия прайс-листа изменена",
+        "UpdatePriceListModal": {
+          "title": "Изменение даты действия прайс-листа",
+          "activationDate": "Дата активации",
+          "startDate": "Действует с",
+          "endDate": "Действует по",
+          "cancel": "Отменить",
+          "submit": "Сохранить",
+          "editEndDateSKUOverlapping": "Новый активный период перекрывает период другого прайс‑листа с перекрывающимися артикулами",
+          "endDateRequired": "Заполни дату действия"
+        }
+      },
+      "importPriceList": {
+        "button": "Загрузить",
+        "excelHeaders": {
+          "GUID": "GUID",
+          "price": "Цена"
+        },
+        "attributes": {
+          "deliverySchema": "Схема поставки",
+          "title": "Загрузка прайс-листа",
+          "type": "Тип прайс-листа",
+          "validFrom": "Действует с",
+          "validTo": "Действует по {{postfix}}",
+          "optionalPostfix": "(необязательно)",
+          "save": "Загрузить",
+          "emptyStartDate": "Выбери дату начала",
+          "emptyEndDate": "Выбери дату окончания",
+          "startDateExceedsContractEndDate": "В эту дату договор не действует. Выбери другую",
+          "endDateInvalid": "Дата окончания должна быть позже даты начала",
+          "emptyDeliverySchema": "Выбери схему поставки",
+          "datePlaceholder": "дд.мм.гггг"
+        },
+        "ImportPriceListAside": {
+          "title": "Загрузка прайс-листа",
+          "note": "Заполни <Link>шаблон</Link> прайс-листа и загрузи его в систему",
+          "cancelButton": "Отменить",
+          "nextStepButton": "Далее",
+          "confirmButton": "Сохранить и настроить географию",
+          "confirmExit": {
+            "title": "Точно выйти из загрузки прайс-листа?",
+            "text": "Загрузка будет прервана. Внесённые данные не сохранятся. Ты сможешь загрузить новый файл позже",
+            "cancelButton": "Вернуться к загрузке",
+            "confirmButton": "Выйти"
+          }
+        },
+        "FileStep": {
+          "title": "Загрузи файл",
+          "description": "Можно загрузить только один файл за раз, он должен быть в формате .xls или .xlsx",
+          "fieldLabel": "Чтобы заменить файл, перемести его сюда или нажми",
+          "emptyFieldLabel": "Перетащи файл сюда или нажми, чтобы загрузить",
+          "required": "Загрузи файл",
+          "confirmDelete": {
+            "title": "Точно удалить загруженный файл?",
+            "description": "Загрузка прайс-листа будет прервана. Ты сможешь загрузить новый файл",
+            "cancelButton": "Вернуться к загрузке",
+            "confirmButton": "Удалить"
+          },
+          "confirmOverwrite": {
+            "title": "Точно загрузить новый файл?",
+            "description": "Внесенные данные не сохранятся. Ты сможешь заново загрузить новый файл и выбрать параметры",
+            "cancelButton": "Вернуться к загрузке",
+            "confirmButton": "Да, загрузить"
+          }
+        },
+        "AttributesStep": {
+          "title": "Выбери параметры",
+          "description": "После сохранения параметры нельзя будет изменить — только удалить прайс-лист и создать заново"
+        },
+        "ImportErrors": {
+          "errorCaption": "Исправь ошибку в файле, сохрани и перетащи его в поле выше",
+          "multipleErrorsCaption": "Исправь ошибки в файле, сохрани и перетащи его в поле выше",
+          "CommonError": {
+            "title": "Ошибка при загрузке данных",
+            "description": "Проверь интернет и загрузи файл ещё раз через пару минут"
+          },
+          "VoidError": {
+            "title": "Пустой файл",
+            "description": "Заполни его и загрузи ещё раз"
+          },
+          "MissingColumns": {
+            "title": "В файле не хватает столбцов",
+            "description": "Добавь столбец {{columns}} и загрузи файл снова",
+            "descriptionMultiple": "Добавь столбцы {{columns}} и загрузи файл снова"
+          },
+          "DuplicatedColumns": {
+            "title": "В файле дублируются обязательные столбцы",
+            "description": "Убери один из столбцов {{columns}}"
+          },
+          "ValidationError": {
+            "expandButton": {
+              "show": "Показать все ({{count}})",
+              "hide": "Показать меньше"
+            },
+            "andMore": " и еще {{count}}",
+            "types": {
+              "required": {
+                "title": "Ячейка {{name}} пустая",
+                "row": "{{name}} отсутствует в строке: {{rows}}",
+                "rowMultiple": "{{name}} отсутствует в строках: {{rows}}"
+              },
+              "float": {
+                "title": "Некорректные значения цены",
+                "subTitle": "Неправильный формат цены (использованы буквы или символы)",
+                "row": "Строка: {{rows}}",
+                "rowMultiple": "Строки: {{rows}}"
+              },
+              "PRODUCT_NOT_FOUND": {
+                "title": "Такого GUID нет в товарном справочнике",
+                "title_1": "Таких GUID нет в товарном справочнике",
+                "title_2": "Таких GUID нет в товарном справочнике",
+                "row": "Неизвестный GUID в строке {{row}}: {{guid}}"
+              },
+              "PRICE_ROUNDING": {
+                "title": "Округлить цены арифметически?",
+                "subTitle": "Если округлённые значения не подходят, исправь их в файле самостоятельно и загрузи файл ещё раз",
+                "row": "Строка {{rows}}: {{value}} → {{roundedValue}}",
+                "confirmButton": "Округлить"
+              },
+              "DUPLICATE_PRODUCT_GUID": {
+                "title": "GUID повторяется",
+                "row": "{{value}} в строках: {{rows}}"
+              },
+              "PRICE_EQUALS_ZERO": {
+                "title": "Некорректные значения цены",
+                "subTitle": "Цена не может быть равна нулю",
+                "row": "Строка: {{rows}}",
+                "rowMultiple": "Строки: {{rows}}"
+              },
+              "ROUNDED_PRICE_EQUALS_ZERO": {
+                "title": "Некорректные значения цены",
+                "subTitle": "Цена после округления не может быть равна нулю (например, 0,003 → 0)",
+                "row": "Строка: {{rows}}",
+                "rowMultiple": "Строки: {{rows}}"
+              }
+            }
+          }
+        }
+      },
+      "updateGeoPriceList": {
+        "copyPasteError": "Не удалось использовать данные шаблона, попробуйте сохранить новый шаблон",
+        "missingRegularPriceWarning": "В прайс-листе «{{priceListName}}» найдены товары без регулярных цен. Заведи на них регулярные цены",
+        "PriceListGeoModal": {
+          "title": "Настройка географии прайс-листа",
+          "reset": "Сбросить",
+          "cancel": "Отменить",
+          "save": "Сохранить изменения",
+          "saveImport": "Сохранить",
+          "saveDisabledTooltip": "Внеси изменения, чтобы сохранить",
+          "subheader": "Выбери географию поставки",
+          "mpshGeoNote": "География получена через ЭДО Pricat\nот поставщика. Изменить её можно\nво вкладке «Через транзит»",
+          "pasteDisabledForMpshGeo": "Прайс-лист получен через ЭДО Pricat.\nНельзя вставить географию из шаблона",
+          "description": {
+            "darkstore": "Прайс-лист будет действовать в выбранных складах",
+            "distribution_center": "Прайс-лист будет действовать во всех городах выбранного РЦ СМКТ и ММ",
+            "promo_import": ""
+          },
+          "confirmClose": {
+            "title": "Точно выйти из настройки географии?",
+            "text": "Настройка географии прайс-листа будет прервана. Внесенные изменения не сохранятся. Ты сможешь настроить географию позже",
+            "cancelButton": "Вернуться к настройке",
+            "confirmButton": "Выйти"
+          },
+          "confirmEmpty": {
+            "title": "Точно сохранить без настроек географии?",
+            "text": "Прайс-лист сохранится без настроек географии. Ты сможешь настроить его позже",
+            "cancelButton": "Вернуться к настройке",
+            "confirmButton": "Сохранить"
+          }
+        },
+        "PriceListViewGeoModal": {
+          "title": "География прайс-листа",
+          "change": "Изменить географию",
+          "transitCheckbox": "Показать РЦ транзиты",
+          "inappropriateStatusNote": "Нельзя изменить географию, если прайс-лист истёк или отменён",
+          "insufficientPermissionsNote": "Недостаточно прав для изменения географии прайс-листа",
+          "dcCitiesNotFullCoveredNote": "В прайс-листе есть исключённые из РЦ города. Чтобы изменить географию, загрузи его заново",
+          "mmCoverageIncompleteNote": "У некоторых РЦ городов не подключен\nММ из-за неполного покрытия",
+          "mpshNote": "География получена через ЭДО Pricat\nи доступна только для просмотра",
+          "AvailableTransitsNote": {
+            "text": "География получена через ЭДО Pricat\nот поставщика. Изменить её можно\nтолько через РЦ транзит:"
+          },
+          "emptyState": {
+            "title": "География не настроена",
+            "description": "Нажми «Изменить географию», чтобы настроить её для этого прайс-листа"
+          }
+        },
+        "copyPasteSettingsPriceList": {
+          "copyText": "Сохранить как шаблон",
+          "pasteText": "Вставить из шаблона",
+          "nameLabel": "Придумай наименование шаблона",
+          "submitTooltip": "Сохранить шаблон",
+          "cancelTooltip": "Отменить",
+          "date": "{{date, HH:mm dd.MM.yyyy}}",
+          "copyTooltip": "После сохранения настройки можно будет применить к другому прайс-листу",
+          "pasteTooltip": "Применить настройки географии из ранее сохраненного шаблона",
+          "successCopyMessage": "Шаблон сохранён",
+          "remove": "Удалить",
+          "removeSuccess": "Шаблон «{{name}}» удалён",
+          "removeCancel": "Отменить",
+          "selectSuccess": "Шаблон «{{name}}» применён"
+        },
+        "InfoBlock": {
+          "deliverySchema": "Схема поставки",
+          "name": "Прайс-лист",
+          "type": "Тип",
+          "startDate": "Действует с",
+          "endDate": "Действует по"
+        }
+      },
+      "exportPriceListGeoChanges": {
+        "button": "Скачать изменения географии"
+      }
+    },
+    "priceListPosition": {
+      "removePriceListPositions": {
+        "remove": "Удалить товар",
+        "removeMultiple": "Удалить товары",
+        "confirmModal": {
+          "title": "Точно удалить {{count}} товар?",
+          "title_1": "Точно удалить {{count}} товара?",
+          "title_2": "Точно удалить {{count}} товаров?",
+          "text": "Восстановить его будет невозможно",
+          "textMultiple": "Восстановить их будет невозможно",
+          "cancelButton": "Вернуться к прайс-листу",
+          "confirmButton": "Удалить"
+        },
+        "removeSuccess": "{{count}} товар удалён",
+        "removeSuccess_1": "{{count}} товара удалено",
+        "removeSuccess_2": "{{count}} товаров удалено",
+        "removeError": "Не удалось удалить товары",
+        "confirmChangeStatus": {
+          "title": "Прайс-лист будет отменён",
+          "text": "После удаления последнего товара прайс-лист будет отменён",
+          "cancelButton": "Вернуться к прайс-листу",
+          "confirmButton": "Удалить"
+        }
+      }
+    },
+    "supplier": {
+      "updateManualPriceListsImportPossibility": {
+        "label": "Запретить загружать прайс-листы",
+        "ConfirmModal": {
+          "forbidTitle": "Точно запретить загружать прайс-листы?",
+          "permitTitle": "Снять запрет на загрузку прайс-листов?",
+          "forbidDescription": "Категорийные менеджеры не смогут загружать их",
+          "permitDescription": "Категорийные менеджеры снова смогут загружать их",
+          "cancelButton": "Вернуться к карточке поставщика",
+          "forbidConfirmButton": "Запретить",
+          "permitConfirmButton": "Снять",
+          "forbidSuccessMessage": "По «{{supplierName}}» запрещено загружать прайс-листы",
+          "permitSuccessMessage": "По «{{supplierName}}» снят запрет загружать прайс-листы",
+          "forbidErrorMessage": "Не удалось запретить загружать прайс-листы",
+          "permitErrorMessage": "Не удалось снять запрет загружать прайс-листы"
+        }
+      }
+    }
+  },
+  "entities": {
+    "Supplier": {
+      "SupplierInfo": {
+        "title": "Данные поставщика",
+        "name": "Юр. наименование",
+        "address": "Юр. адрес",
+        "TIN": "ИНН",
+        "productCategories": "Категории товаров",
+        "kpp": "КПП"
+      },
+      "SupplierContact": {
+        "title": "Контакт поставщика",
+        "name": "Имя",
+        "position": "Должность",
+        "email": "Email",
+        "phone": "Телефон",
+        "mobilePhone": "Моб. телефон"
+      },
+      "SuppliersSelectFilter": {
+        "placeholder": "Поставщик"
+      }
+    },
+    "Contact": {
+      "SelectContactFormField": {
+        "placeholder": "Контакт поставщика"
+      }
+    },
+    "Contract": {
+      "ContractStatusBadge": {
+        "active": "Активный",
+        "closed": "Закрыт в 1С УТ",
+        "expired": "Истекший"
+      }
+    },
+    "DownloadTask": {
+      "button": "Cкачанные файлы",
+      "DownloadTask": {
+        "date": "{{date, dd.MM.yyyy в HH:mm}}",
+        "cancelButton": "Отменить",
+        "downloadButton": "Cкачать",
+        "retryButton": "Повторить",
+        "status": {
+          "cancelled": "отменено",
+          "downloaded": "",
+          "failed": "не сформирован",
+          "finished": "",
+          "in_progress": "формируется",
+          "pending": "добавлен в очередь"
+        },
+        "errors": {
+          "TOO_MANY_LINES": "Слишком большой размер. Попробуй выбрать меньше прайс-листов"
+        }
+      },
+      "DownloadTasksContext": {
+        "messages": {
+          "pending": "Файл формируется. Это может занять несколько минут",
+          "failed": "Не удалось сформировать файл для скачивания",
+          "errors": {
+            "TOO_MANY_LINES": "Файл не сформирован. Слишком большой размер. Попробуй выбрать меньше прайс-листов"
+          }
+        },
+        "buttons": {
+          "openModal": "Показать",
+          "retry": "Повторить"
+        }
+      },
+      "useDownloadFile": {
+        "finished": "Файл сформирован. Если скачивание не началось автоматически, нажми кнопку",
+        "failed": "Не удалось сформировать файл для скачивания",
+        "download": "Скачать"
+      },
+      "useFormattedFileSize": {
+        "KB": "{{size}} КБ",
+        "MB": "{{size}} МБ"
+      }
+    },
+    "PriceList": {
+      "AuthorSelectFilter": {
+        "placeholder": "Автор"
+      },
+      "PriceListStatusMap": {
+        "active": "Активный",
+        "awaiting_approval": "На согласовании в 1С ДО",
+        "canceled": "Отменён",
+        "expired": "Истёк",
+        "inactive": "Черновик",
+        "planned": "Запланирован"
+      },
+      "PriceListTypeMap": {
+        "regular": "Регулярный",
+        "promo": "In-Out промо",
+        "promo_import": "Промо"
+      },
+      "PriceListSourceMap": {
+        "manual": "",
+        "mpsh": "ЭДО Pricat",
+        "promotron": ""
+      },
+      "GeoSelectDarkstores": {
+        "searchEmptyTitle": "Ничего такого не нашлось",
+        "searchEmptyDescription": "Попробуй изменить запрос",
+        "searchPlaceholder": "Город, название или GUID склада",
+        "count": "{{ selectedCount }}/{{ count }} склада",
+        "count_1": "{{ selectedCount }}/{{ count }} складов",
+        "count_2": "{{ selectedCount }}/{{ count }} складов",
+        "warehouseGroupCount": "{{selectedCount}}/{{count}}",
+        "warehouseBadge": {
+          "darkstore": "ЦФЗ",
+          "hub": "Хаб",
+          "hub_megavygoda": "Хаб Мегавыгоды"
+        },
+        "warehouseGroups": {
+          "darkstore": "ЦФЗ",
+          "hub": "Другие хабы",
+          "hub_megavygoda": "Хабы Мегавыгоды"
+        }
+      },
+      "GeoIntersectsModal": {
+        "title": "Невозможно изменить настройки географии",
+        "text": "Найден прайс-лист с одинаковой датой \"Действует с\" и с пересекающимися географией и товарами.",
+        "crossing": "Пересечения найдены: Прайс-лист {{names}}.",
+        "geo": "По географии: ",
+        "footerText": "Выберите другие настройки географии",
+        "button": "Понятно"
+      },
+      "GeoSelectCities": {
+        "emptyState": {
+          "searchNoResults": {
+            "title": "Ничего такого не нашлось",
+            "description": {
+              "direct": "Попробуй изменить запрос или перейди во вкладку «Через транзит»",
+              "transit": "Попробуй изменить запрос или перейди во вкладку «Прямая поставка»"
+            }
+          },
+          "noDataTitle": {
+            "direct": "РЦ не выбраны",
+            "transit": "РЦ транзиты не выбраны"
+          },
+          "button": {
+            "direct": "Посмотреть поставки через транзит",
+            "transit": "Посмотреть прямые поставки"
+          }
+        },
+        "searchPlaceholder": "РЦ или город",
+        "tabs": {
+          "direct": "Прямая поставка<Counter>{{count}} РЦ</Counter>",
+          "transit": "Через транзит<Counter>{{count}} РЦ</Counter>"
+        }
+      },
+      "GeoCounter": {
+        "darkstore": {
+          "count": "Выбрано {{citiesCount}}, {{darkstoresCount}}",
+          "citiesCount": "{{selectedCount}}/{{count}} города",
+          "citiesCount_1": "{{selectedCount}}/{{count}} городов",
+          "citiesCount_2": "{{selectedCount}}/{{count}} городов",
+          "darkstoresCount": "{{selectedCount}}/{{count}} склада",
+          "darkstoresCount_1": "{{selectedCount}}/{{count}} складов",
+          "darkstoresCount_2": "{{selectedCount}}/{{count}} складов"
+        },
+        "distribution_center": {
+          "count": "Выбрано {{selectedCount}}/{{count}} РЦ"
+        }
+      },
+      "TreeItem": {
+        "excludedCity": "исключён при настройке географии",
+        "selectedInTransit": "Выбран через транзит",
+        "selectedInDirect": "Выбрана прямая поставка",
+        "selectedInOtherTransit": "Выбран в РЦ транзит {{cityName}}",
+        "selectedInMpsh": "Выбран в ЭДО Pricat",
+        "noDirectOptionTransitOnly": "Для этого РЦ нельзя выбрать прямую\nпоставку — только через транзит",
+        "cannotUnselectUseTransit": "Нельзя снять выбор. Если нужна\nпоставка до других РЦ, перейди\nво вкладку «Через транзит»",
+        "cannotUnselectDirectOnly": "Нельзя снять выбор — для этого РЦ\nдоступна только прямая поставка"
+      },
+      "useEmptyGeoErrorModal": {
+        "title": "Нельзя сохранить без настроек географии",
+        "plannedPriceListText": "Прайс-лист не может быть запланированным без географии",
+        "activePriceListText": "Прайс-лист не может быть активным без географии",
+        "button": "Понятно"
+      },
+      "useUpdateGeoErrorHandler": {
+        "error": "Не удалось изменить настройки географии"
+      },
+      "useDcCitiesTreeBackbone": {
+        "mmGeoCoverage": "Вся география покрытия РЦ ММ",
+        "mmDcDisabledDueToIncompleteCoverage": "ММ не подключён к РЦ<br />из-за неполного покрытия"
+      },
+      "SelectAllCheckbox": {
+        "text": "Выбрать все"
+      },
+      "WarningsSelectFilter": {
+        "placeholder": "События",
+        "warningCodes": {
+          "FORGOTTEN_ACTIVATION": "Неактивированный прайс-лист",
+          "MISSING_REGULAR_PRICE": "Товары без регулярных цен",
+          "EXPIRING": "Истекает срок действия прайс-листа"
+        }
+      }
+    },
+    "User": {
+      "UserRoleCodeMap": {
+        "viewer": "Только просмотр",
+        "category_manager": "Категорийный менеджер",
+        "category_director": "Руководитель категории",
+        "limited_viewer": "Ограниченный просмотр",
+        "operational_controlling": "Операционный контроль",
+        "supervisor": "Админ",
+        "support": "Поддержка"
+      },
+      "UserStatusBadge": {
+        "inactive": "Неактивный",
+        "active": "Активный"
+      }
+    }
+  },
+  "shared": {
+    "lib": {
+      "useMissingRegularPriceWarningToast": {
+        "goToPriceList": "Перейти к прайс-листу"
+      },
+      "useConfirmExitModal": {
+        "title": "Точно выйти без сохранения?",
+        "text": "Данные не сохранятся. Придётся вносить их заново",
+        "buttonCancel": "Вернуться к редактированию",
+        "buttonConfirm": "Выйти"
+      },
+      "useGetDcCityName": {
+        "directCity": "РЦ {{city}}",
+        "transitCity": "РЦ транзит {{city}}"
+      },
+      "useGetDistributorName": {
+        "mm": "ММ",
+        "smkt": "СМКТ"
+      },
+      "useTranslationList": {
+        "and": "и"
+      },
+      "getDateString": {
+        "format": "{{date, dd.MM.yyyy}}"
+      },
+      "getDateStringWithTime": {
+        "format": "{{date, dd.MM.yyyy HH:mm:ss}}"
+      },
+      "getTimeString": {
+        "format": "{{date, HH:mm:ss}}"
+      }
+    },
+    "ui": {
+      "ArrayCell": {
+        "all": "все",
+        "label": "Всего"
+      },
+      "SelectCitiesFormField": {
+        "placeholder": "Города"
+      },
+      "IdentifierCell": {
+        "copyTooltip": "Скопировать GUID"
+      },
+      "ProductCategoriesSelectFilter": {
+        "placeholder": "Категории",
+        "searchPlaceholder": "Поиск..."
+      },
+      "ProductsSelectFilter": {
+        "placeholder": "Товар",
+        "searchPlaceholder": "Наименование или GUID..."
+      },
+      "SelectedCitiesInfoIcon": {
+        "selectedCities": "Выбрано {{selectedCount}} из {{count}} города:",
+        "selectedCities_1": "Выбрано {{selectedCount}} из {{count}} городов:",
+        "selectedCities_2": "Выбрано {{selectedCount}} из {{count}} городов:",
+        "selectedDarkstores": "Выбрано {{selectedCount}} из {{count}} ЦФЗ:",
+        "city": "{{name}} ({{count}} из {{totalCount}})"
+      },
+      "SelectablePaginationDataTable": {
+        "selectedCount": "{{count}} из {{totalCount}} выбрано",
+        "unselectAll": "Cнять выбор",
+        "selectAll": "Выбрать всё"
+      },
+      "DeliverySchemaCodeText": {
+        "long": {
+          "darkstore": "Центр формирования заказа",
+          "distribution_center": "Распределительный центр",
+          "promo_import": "—"
+        },
+        "short": {
+          "darkstore": "ЦФЗ",
+          "distribution_center": "РЦ",
+          "promo_import": "—"
+        }
+      },
+      "CitiesCell": {
+        "all": "Все города",
+        "label": "Город",
+        "labelMultiple": "Города"
+      },
+      "MultipleExportButton": {
+        "text": "Скачать ({{count}} из {{totalCount}})"
+      },
+      "DcCitiesCell": {
+        "all": "Все"
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+query getUserInfo {
+  srmUserInfo {
+    id
+    firstName
+    lastName
+    middleName
+    allowedOperations
+    roleCode
+    productCategories {
+      id
+      name
+    }
+  }
+}

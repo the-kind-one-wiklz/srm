@@ -1,0 +1,5 @@
+mutation createPriceList($contractId: UUID!, $importParams: SrmImportPriceListInput!) {
+  srmCreateImportPriceList(contractId: $contractId, importParams: $importParams) {
+    ...priceList
+  }
+}

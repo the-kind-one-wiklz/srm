@@ -1,0 +1,5 @@
+mutation SrmCancelPriceList($id: UUID!) {
+  srmCancelPriceList(id: $id) {
+    ...priceList
+  }
+}

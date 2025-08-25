@@ -1,0 +1,5 @@
+mutation exportCompactPriceLists($filterSet: SrmPriceListsFilterSetInput!) {
+  srmGenerateCompactPriceLists(filterSet: $filterSet) {
+    ...downloadTask
+  }
+}

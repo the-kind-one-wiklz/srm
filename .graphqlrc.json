@@ -1,0 +1,4 @@
+{
+  "schema": ["src/__generated__/schema.graphql", "src/__generated__/schema.local.graphql"],
+  "documents": ["src/**/*.graphql"]
+}

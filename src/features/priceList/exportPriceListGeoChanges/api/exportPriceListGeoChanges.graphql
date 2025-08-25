@@ -1,0 +1,5 @@
+mutation exportPriceListGeoChanges($id: UUID!) {
+  srmGeneratePriceListGeoHistory(id: $id) {
+    ...downloadTask
+  }
+}

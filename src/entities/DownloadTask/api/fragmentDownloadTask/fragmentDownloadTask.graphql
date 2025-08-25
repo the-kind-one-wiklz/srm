@@ -1,0 +1,15 @@
+fragment downloadTask on SrmDownloadTask {
+  id
+  name
+  status
+  fileSize
+  createdAt
+  plannedAt
+  startedAt
+  finishedAt
+  failedAt
+  link
+  error {
+    code
+  }
+}

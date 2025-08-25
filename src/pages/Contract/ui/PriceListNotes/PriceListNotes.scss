@@ -1,0 +1,18 @@
+.PriceListNotes {
+  gap: var(--space_12);
+}
+
+.MpshNote > div {
+  align-items: center;
+}
+
+.GeoButton {
+  margin-left: var(--space_12);
+}
+
+.PromoWarningIcon {
+  min-width: 14px;
+  margin: calc(var(--space_20) / 4);
+  margin-bottom: 0;
+  color: var(--sys_Warning);
+}

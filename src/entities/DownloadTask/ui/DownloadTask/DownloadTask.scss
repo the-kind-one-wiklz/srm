@@ -1,0 +1,36 @@
+.Content {
+  padding: 0.375rem 0;
+  overflow: hidden;
+}
+
+.IconContainer {
+  position: relative;
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+.Name {
+  overflow: hidden;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+
+  div {
+    font-weight: bold;
+  }
+}
+
+.StatusText {
+  flex-shrink: 0;
+}
+
+.CancelledIcon {
+  path {
+    stroke: var(--sys_Warning);
+    stroke-width: 1px;
+  }
+}
+
+.ButtonsContainer {
+  flex-shrink: 0;
+  min-width: 5.375rem;
+}

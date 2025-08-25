@@ -1,0 +1,7 @@
+include:
+  - project: 'platform/frontend/smkt-cicd'
+    file: 'pipelines/platform-project.yml'
+
+variables:
+  STORY_IMAGE: srm/srm-client-web
+  COMPARE_STORIES: 'true'

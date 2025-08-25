@@ -1,0 +1,401 @@
+{
+  "components": {
+    "ImportErrors": {
+      "SKU_NOT_FOUND": {
+        "title": "SKU is missing in the Product table",
+        "subTitle": "Unrecognized SKU:",
+        "footerTitle": "Please check the SKU and try again",
+        "row": "{{sku}} in row {{row}}"
+      },
+      "SKU_OVERLAPPING_SUPPLY_TERM": {
+        "title": "SKU already exists in another supply term",
+        "subTitle": "SKU exists in another supply term under the same contract with an overlapping active period of product term and stores:",
+        "footerTitle": "Please check the SKU and try again",
+        "row": "{{sku}} in {{supplyTerms}}"
+      },
+      "SKU_OVERLAPPING_PRICE_LIST": {
+        "title": "SKU already exists in another price list",
+        "subTitle": "SKU exists in another price list under the same contract with an overlapping active period:",
+        "footerTitle": "Please check the SKU and try again",
+        "row": "{{sku}} in {{priceLists}}"
+      },
+      "SKU_NOT_UNIQUE": {
+        "title": "Duplicate {{name}}",
+        "subTitle": "Duplicate {{name}}:",
+        "footerTitle": "Please check the {{name}} and try again",
+        "row": "{{value}} in rows {{rows}}"
+      },
+      "PO_FORMAT": {
+        "title": "Error in PO number format",
+        "subTitle": "Invalid PO number format in row:",
+        "footerTitle": "Please check the PO number format and try again.\nAvailable PO number format - number (00342491)"
+      },
+      "PO_EMPTY": {
+        "title": "{{name}} is missing",
+        "subTitle": "Empty {{name}} cell in rows:",
+        "footerTitle": "Please check the {{name}} cell and try again."
+      },
+      "INVALID_DELIVERY_TIME": {
+        "title": "Error in delivery time format",
+        "subTitle": "End time should be later than start time in row:",
+        "footerTitle": "Please check the delivery time format and try again"
+      },
+      "PURCHASE_ORDER_NOT_FOUND": {
+        "title": "PO not found",
+        "subTitle": "Unrecognized PO:",
+        "footerTitle": "Please check the PO and try again"
+      },
+      "PURCHASE_ORDER_INVALID_STATUS": {
+        "title": "PO has invalid status",
+        "subTitle": "Invalid status:",
+        "footerTitle": "Please check the PO and try again"
+      },
+      "INCONSISTENT": {
+        "title": "Error in {{name}}",
+        "subTitle": "Incorrect value in:",
+        "footerTitle": "Please check the {{name}} and try again"
+      },
+      "SUPPLY_TERM_NOT_FOUND": {
+        "title": "Supply term not found",
+        "subTitle": "Supply term not found in row:",
+        "footerTitle": "Please check supplier and try again"
+      },
+      "SUPPLY_TERM_FILE_NOT_FOUND": {
+        "title": "Supply term file not found",
+        "subTitle": "Supply term file not found in row:",
+        "footerTitle": "Please check supplier and try again"
+      },
+      "NODE_NOT_FOUND": {
+        "title": "Store does not exist in the system",
+        "subTitle": "Unrecognized store:",
+        "footerTitle": "Please check the store and try again"
+      },
+      "PRICE_LIST_NOT_FOUND": {
+        "title": "Price list not found",
+        "subTitle": "Price list not found in row:",
+        "footerTitle": "Please check Price list and try again"
+      },
+      "PRICE_LIST_POSITION_NOT_FOUND": {
+        "title": "Price list position not found",
+        "subTitle": "Price list position not found in row:",
+        "footerTitle": "Please check Price list and try again"
+      },
+      "DELIVERY_DATE_IN_PAST": {
+        "title": "Delivery date is expired",
+        "subTitle": "Invalid delivery date in row:",
+        "footerTitle": "Please check the delivery date and try again.\nDelivery date should be today or later"
+      },
+      "PRODUCT_TERM_NOT_FOUND": {
+        "title": "Product term not found",
+        "subTitle": "Product term not found in row:",
+        "footerTitle": "Please check Product term and try again"
+      },
+      "VENDOR_ITEM_ID_ALREADY_IN_USE": {
+        "title": "Vendor item id is already used",
+        "subTitle": "Vendor item id is already linked to another SKU:",
+        "footerTitle": "Please check the vendor item id and try again",
+        "row": "“{{vendorItemId}}” to SKU {{sku}}"
+      },
+      "VENDOR_ITEM_ID": {
+        "subFooterTitle": "Available vendor item id format - number (22141) or text (new vendor item id)"
+      }
+    },
+    "ConfirmImportModal": {
+      "validFrom": "Valid from",
+      "validTo": "Valid to",
+      "save": "Save",
+      "emptyStartDate": "Valid from date should be selected",
+      "endDateInvalid": "End date must be greater than Start date"
+    },
+    "StoresSelectFilter": {
+      "placeholder": "Store"
+    },
+    "ConfirmExitModal": {
+      "buttonCancel": "Нет",
+      "buttonConfirm": "Да"
+    },
+    "SuppliersSelectFilter": {
+      "placeholder": "Supplier"
+    }
+  },
+  "pages": {
+    "Suppliers": {
+      "title": "Suppliers",
+      "AddButton": {
+        "title": "Add"
+      },
+      "filter": {
+        "search": "Search..."
+      },
+      "table": {
+        "supplierRows": "{{count}} suppliers",
+        "supplierNumber": "Supplier number",
+        "supplier": "Supplier"
+      },
+      "export": {
+        "suppliers": "Suppliers",
+        "supplierNumber": "Supplier number",
+        "name": "Name",
+        "legalName": "Legal name",
+        "EIN": "EIN",
+        "addressLine1": "Address line 1",
+        "addressLine2": "Address line 2",
+        "city": "City",
+        "state": "State",
+        "ZIPcode": "ZIP code",
+        "fileName": "Suppliers"
+      }
+    },
+    "Contracts": {
+      "title": "Contracts",
+      "contractsRows": "{{count}} contract",
+      "AddButton": {
+        "title": "Add"
+      },
+      "tabs": {
+        "active": "Active",
+        "inactive": "Inactive"
+      },
+      "filter": {
+        "search": "Search..."
+      },
+      "table": {
+        "name": "Name",
+        "supplier": "Supplier",
+        "city": "City",
+        "type": "Type",
+        "validFrom": "Valid from",
+        "validTo": "Valid to",
+        "status": "Status"
+      },
+      "export": {
+        "contracts": "Contracts",
+        "name": "Name",
+        "supplier": "Supplier",
+        "city": "City",
+        "type": "Type",
+        "validFrom": "Valid from",
+        "validTo": "Valid to",
+        "status": "Status",
+        "fileName": "Contracts"
+      }
+    },
+    "Contract": {
+      "saveChanges": "save changes",
+      "addContract": "Add contract",
+      "tabs": {
+        "contractDetails": "Contract details",
+        "supplyTerms": "Supply terms",
+        "supplyTermsPopper": "Contract details must be filled in before supply terms",
+        "priceLists": "Price lists",
+        "priceListsPopper": "Contract details must be filled in before price lists"
+      },
+      "ContractDetails": {
+        "GeneralInformation": {
+          "title": "General information",
+          "name": "Name",
+          "supplier": "Supplier",
+          "manager": "Manager",
+          "city": "City",
+          "validFrom": "Valid from",
+          "validTo": "Valid to",
+          "type": "Type",
+          "status": "Status",
+          "errors": {
+            "nameRequired": "Name should be filled in",
+            "supplierIdRequired": "Supplier should be selected",
+            "startDateRequired": "Valid from date should be selected",
+            "contractTypeRequired": "Type should be selected",
+            "endDateInvalid": "End date must be greater than Start date"
+          }
+        },
+        "SupplierContacts": {
+          "title": "Supplier contacts",
+          "addSupplierContact": "Add supplier contact",
+          "contactName": "Name",
+          "contactTitle": "Title",
+          "contactPhone": "Phone",
+          "contactEmail": "Email",
+          "contactComment": "Comment",
+          "errors": {
+            "nameRequired": "Name should be filled in"
+          }
+        },
+        "addContractModal": {
+          "header": "Are you sure you want exit contract adding without saving?",
+          "body": "Entered data will be lost",
+          "buttonNo": "No, return",
+          "buttonYes": "Yes, exit"
+        },
+        "add": "Add",
+        "saveChanges": "Save changes",
+        "contactAdded": "Contract has successfully been added",
+        "contactChanged": "Changes have successfully been saved",
+        "changeStatusError": "There should be at least one active supply term and price list"
+      },
+      "PriceLists": {
+        "table": {
+          "name": "Name",
+          "createdOn": "Created on",
+          "validFrom": "Valid from",
+          "validTo": "Valid to",
+          "status": "Status",
+          "noPriceListsHereYet": "No price lists here yet"
+        },
+        "editEndDateSuccess": "Valid to date has successfully been <b>CHANGED</b>",
+        "editEndDateSKUOverlapping": "New active period overlaps the period of another price list with overlapping SKUs",
+        "exportText": "Export",
+        "exportSuccess": "Price list has successfully been <b>EXPORTED</b>",
+        "deleteButton": {
+          "modalTitle": "Are you sure you want to delete price list?",
+          "modalYes": "Yes, delete",
+          "modalNo": "No, return",
+          "toastSuccess": "Price list has successfully been <b>DELETED</b>"
+        },
+        "export": {
+          "priceListPositions": "Price List Positions",
+          "SKU": "SKU",
+          "productName": "Product name",
+          "price": "Purchase price, $"
+        },
+        "import": {
+          "SKU": "SKU",
+          "price": "purchase price, $"
+        }
+      },
+      "PriceListsImport": {
+        "title": "Import price list"
+      }
+    }
+  },
+  "asides": {
+    "PriceListDetails": {
+      "createdOn": "Created on",
+      "validFrom": "Valid from",
+      "validTo": "Valid to",
+      "searchPlaceholder": "",
+      "PositionsTableRows": "{{count}} Артикул",
+      "PositionsTableRows_1": "{{count}} Артикула",
+      "PositionsTableRows_2": "{{count}} Артикулов",
+      "PositionsTable": {
+        "sku": "SKU",
+        "name": "Product name",
+        "price": "Purchase price, $"
+      },
+      "remove": "Удалить товары",
+      "removeConfirmText": "Вы уверены, что хотите удалить {{count}} тавар?",
+      "removeConfirmText_1": "Вы уверены, что хотите удалить {{count}} тавара?",
+      "removeConfirmText_2": "Вы уверены, что хотите удалить {{count}} таваров?",
+      "removeSuccess": "{{count}} товара были успешно <b>УДАЛЕН</b>",
+      "removeSuccess_1": "{{count}} товара были успешно <b>УДАЛЕНЫ</b>",
+      "updateSuccess": "Артикул успешно <b>ОТРЕДАКТИРОВАН</b>",
+      "errors": {
+        "minPrice": "Цена покупки должна быть больше нуля"
+      }
+    },
+    "SupplierDetails": {
+      "addSupplier": "Add supplier",
+      "subTitle": "Supplier number {{supplierNumber}}",
+      "tabs": {
+        "generalInformation": "General information",
+        "vendorItemIds": "Vendor item ids",
+        "vendorItemIdsPopper": "General information should be filled in before Vendor item ids"
+      },
+      "GeneralInformation": {
+        "supplierAdded": "Supplier has successfully been added",
+        "supplierChanged": "Changes have successfully been saved",
+        "saveChanges": "Save changes",
+        "name": "Name",
+        "legalName": "Legal name",
+        "EIN": "EIN",
+        "addressLine1": "Address line 1",
+        "addressLine2": "Address line 2",
+        "city": "City",
+        "state": "State",
+        "zipCode": "ZIP code",
+        "exitModal": {
+          "header": "Are you sure you want exit supplier adding without saving?",
+          "body": "Entered data will be lost",
+          "buttonNo": "No, return",
+          "buttonYes": "Yes, exit"
+        },
+        "errors": {
+          "nameRequired": "Name should be filled in",
+          "legalNameRequired": "Legal name should be filled in"
+        },
+        "Contact": {
+          "title": "Contact",
+          "addContact": "Add contact",
+          "contactName": "Name",
+          "contactTitle": "Title",
+          "contactPhone": "Phone",
+          "contactEmail": "Email",
+          "contactComment": "Comment",
+          "errors": {
+            "nameRequired": "Name should be filled in"
+          }
+        }
+      },
+      "VendorItemIds": {
+        "searchPlaceholder": "Search by SKU, product name...",
+        "sku": "SKU",
+        "name": "Product name",
+        "id": "Vendor item id",
+        "vendorItemIdRows": "{{count}} SKU",
+        "vendorItemIdRows_1": "{{count}} SKUs",
+        "empty": "No vendor item ids here yet",
+        "nothingFoundTitle": "Nothing found",
+        "nothingFoundSubTitle": "The SKU you are looking for does not exist\nin this file",
+        "export": {
+          "SKU": "SKU",
+          "vendorItemId": "Vendor item id",
+          "vendorItemIds": "Vendor item ids",
+          "productName": "Product name",
+          "fileName": "Vendor item id list"
+        },
+        "import": {
+          "SKU": "SKU",
+          "vendorItemId": "vendor item id"
+        },
+        "remove": "Удалить товары",
+        "removeConfirmText": "Вы уверены, что хотите удалить {{count}} артикул?",
+        "removeConfirmText_1": "Вы уверены, что хотите удалить {{count}} артикула?",
+        "removeConfirmText_2": "Вы уверены, что хотите удалить {{count}} артикулов?",
+        "removeSuccess": "{{count}} артикул был успешно <b>УДАЛЕН</b>",
+        "removeSuccess_1": "{{count}} артикула были успешно <b>УДАЛЕНЫ</b>",
+        "removeSuccess_2": "{{count}} артикулов были успешно <b>УДАЛЕНЫ</b>"
+      }
+    }
+  },
+  "constants": {
+    "contractStatus": {
+      "draft": "Draft",
+      "active": "Active",
+      "expiring": "Expiring",
+      "expired": "Expired",
+      "terminated": "Terminated"
+    },
+    "purchaseOrderStatus": {
+      "new": "New",
+      "confirmed": "Confirmed",
+      "accepting": "Accepting",
+      "discrepancies": "Discrepancies",
+      "done": "Done",
+      "canceled": "Canceled"
+    },
+    "supplyTermFileStatus": {
+      "inactive": "Inactive",
+      "active": "Active",
+      "expired": "Expired"
+    },
+    "priceListStatus": {
+      "inactive": "Inactive",
+      "active": "Active",
+      "expired": "Expired"
+    },
+    "supplyTermStatus": {
+      "inactive": "Inactive",
+      "active": "Active"
+    }
+  }
+}

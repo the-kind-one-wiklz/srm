@@ -1,0 +1,5 @@
+mutation exportSuppliers($filterSet: SrmSuppliersFilterSetInput!) {
+  srmGenerateSuppliers(filterSet: $filterSet) {
+    ...downloadTask
+  }
+}

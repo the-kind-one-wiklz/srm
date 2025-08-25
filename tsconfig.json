@@ -1,0 +1,17 @@
+{
+  "extends": "@ecom-web/cli/configs/tsconfig.json",
+  "compilerOptions": {
+    "baseUrl": ".",
+    "noUncheckedIndexedAccess": true,
+    "paths": {
+      "src/__generated__/*": ["src/__generated__/*"],
+      "src/app/*": ["src/app/*"],
+      "src/entities/*": ["src/entities/*"],
+      "src/features/*": ["src/features/*"],
+      "src/pages/*": ["src/pages/*"],
+      "src/shared/*": ["src/shared/*"],
+      "src/widgets/*": ["src/widgets/*"]
+    }
+  },
+  "include": ["src"]
+}

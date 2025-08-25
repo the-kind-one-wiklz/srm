@@ -1,0 +1,48 @@
+fragment getContract on SrmContract {
+  cities {
+    name
+  }
+  dcCities {
+    directCities {
+      name
+    }
+    transitCities {
+      name
+    }
+  }
+  endDate
+  id
+  name
+  number
+  ownBrand
+  vatPayer
+  startDate
+  status
+  productCategories {
+    name
+  }
+  categoryManager {
+    firstName
+    lastName
+  }
+  hasWarnings
+  supplier {
+    id
+    name
+    enterpriseNumber
+    isManualPriceListsImportForbidden
+  }
+  priceUpdateFrequency
+}
+
+query getContract($id: UUID!, $withContact: Boolean!) {
+  srmContract(id: $id) {
+    ...getContract
+  }
+  srmContractContact(id: $id) @include(if: $withContact) {
+    id
+    email
+    phone
+    name
+  }
+}

@@ -1,0 +1,16 @@
+fragment user on SrmUser {
+  id
+  firstName
+  lastName
+}
+
+fragment systemUser on SrmSystemUser {
+  id
+  name
+}
+
+query getUsers($searchQuery: String) {
+  srmUsers(searchQuery: $searchQuery) {
+    ...user
+  }
+}

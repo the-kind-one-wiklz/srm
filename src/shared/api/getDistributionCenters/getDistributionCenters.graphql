@@ -1,0 +1,25 @@
+fragment distributionCenter on SrmDistributionCenter {
+  id
+  dcCity {
+    id
+  }
+  distributorCode
+  supportsTransit
+  targetCities {
+    id
+  }
+}
+
+query getDistributionCenters($first: Int, $after: String) {
+  srmDistributionCenters(first: $first, after: $after) {
+    totalCount
+    pageInfo {
+      ...pageInfo
+    }
+    edges {
+      node {
+        ...distributionCenter
+      }
+    }
+  }
+}

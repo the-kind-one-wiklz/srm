@@ -1,0 +1,82 @@
+{
+  "private": true,
+  "name": "srm-client-web",
+  "version": "1.36.0",
+  "scripts": {
+    "start": "ecom-web-cli start",
+    "test": "ecom-web-cli test --watchAll",
+    "test:ci": "CI=true ecom-web-cli test",
+    "lint:fix": "ecom-web-infra lint --fix",
+    "lint:ci": "ecom-web-infra lint",
+    "build": "ecom-web-cli build",
+    "gql:codegen": "ecom-web-react-gql",
+    "gql:codegen:download": "ecom-web-react-gql --download",
+    "storybook": "ecom-web-cli storybook",
+    "storybook:build": "ecom-web-cli storybook --build",
+    "prepare": "husky install node_modules/@ecom-web/infra/configs/husky/base"
+  },
+  "dependencies": {
+    "@apollo/client": "3.11.7",
+    "@ecom-web/libs": "6.1.0",
+    "@ecom-web/react-backoffice-ui": "16.19.0",
+    "@ecom-web/react-gql": "0.7.0",
+    "classnames": "2.3.1",
+    "date-fns": "2.28.0",
+    "lodash": "4.17.21",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "react-hook-form": "7.42.1",
+    "react-router-dom": "6.22.0",
+    "react-use": "17.4.0",
+    "uuid": "8.3.2"
+  },
+  "devDependencies": {
+    "@ecom-web/cli": "11.1.2",
+    "@ecom-web/cli-storybook": "11.2.0",
+    "@ecom-web/infra": "6.1.0",
+    "@testing-library/jest-dom": "6.1.5",
+    "@testing-library/react": "14.1.2",
+    "@types/lodash": "4.14.172",
+    "@types/node": "16.9.1",
+    "@types/react": "18.0.28",
+    "@types/react-dom": "18.0.11",
+    "@types/uuid": "8.3.1",
+    "typescript": "5.5.4"
+  },
+  "engines": {
+    "node": "20.17.0"
+  },
+  "browserslist": {
+    "production": [
+      "> 0.3%",
+      "not dead",
+      "not op_mini all",
+      "not ie 11"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "smkt": {
+    "gql": {
+      "codegen": {
+        "lint": "off"
+      }
+    },
+    "test": {
+      "coverage": {
+        "collectCoverageFrom": [
+          "./src/**/*.ts"
+        ]
+      },
+      "ignoredEsModules": [
+        "react-dnd",
+        "dnd-core",
+        "@react-dnd",
+        "react-dnd-html5-backend"
+      ]
+    }
+  }
+}

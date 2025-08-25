@@ -1,0 +1,14 @@
+.MoreIcon {
+  position: relative;
+  padding: var(--space_4) var(--space_8);
+  background: var(--nt_Grey_300);
+  border-radius: var(--space_4);
+}
+
+.InfoIcon {
+  width: 16px;
+  height: 16px;
+  g {
+    stroke: var(--nt_Grey_600);
+  }
+}

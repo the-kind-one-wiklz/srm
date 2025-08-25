@@ -1,0 +1,18 @@
+fragment productCategory on SrmProductCategory {
+  id
+  name
+}
+
+query getProductCategories($after: String, $first: Int, $searchQuery: String) {
+  srmProductCategories(after: $after, first: $first, searchQuery: $searchQuery) {
+    totalCount
+    pageInfo {
+      ...pageInfo
+    }
+    edges {
+      node {
+        ...productCategory
+      }
+    }
+  }
+}

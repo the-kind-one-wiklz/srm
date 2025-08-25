@@ -1,0 +1,14 @@
+fragment darkstore on SrmDarkstore {
+  id
+  name
+  city {
+    id
+  }
+  warehouseType
+}
+
+query SrmDarkstores {
+  srmDarkstores {
+    ...darkstore
+  }
+}

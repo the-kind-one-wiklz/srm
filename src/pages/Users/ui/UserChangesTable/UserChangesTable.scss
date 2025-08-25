@@ -1,0 +1,22 @@
+.DataTable {
+  flex-grow: 1;
+  height: 8.75rem;
+  margin-top: -0.5rem;
+  margin-bottom: -1rem;
+  overflow-y: auto;
+}
+.ScrollTable {
+  flex-grow: 1;
+  padding-bottom: 1rem;
+  margin-bottom: auto;
+}
+.ScrollTableLoading {
+  height: 100%;
+}
+.Row {
+  cursor: inherit;
+
+  &:hover {
+    background-color: inherit;
+  }
+}

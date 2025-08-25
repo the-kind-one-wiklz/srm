@@ -1,0 +1,5 @@
+mutation updateContract($contractId: UUID!, $contractParams: SrmUpdateContractInput!) {
+  srmUpdateContract(contractId: $contractId, contractParams: $contractParams) {
+    ...getContract
+  }
+}

@@ -1,0 +1,14 @@
+fragment getContactsBySupplier on SrmContactPerson {
+  id
+  name
+  jobTitle
+  comments
+  email
+  phone
+}
+
+query getContactsBySupplier($id: UUID!) {
+  srmSupplierContacts(id: $id) {
+    ...getContactsBySupplier
+  }
+}

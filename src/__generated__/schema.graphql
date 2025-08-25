@@ -1,0 +1,1514 @@
+schema {
+  query: Query
+  mutation: Mutation
+}
+
+type AmmAssetLog {
+  initiatedBy: UUID!
+  initiatedByUser: IdmUser
+}
+
+type AmmAssetOperationInitiators {
+  initiatedBy: [UUID!]
+  initiators: [IdmUser!]
+}
+
+"""
+N.B. Не добавлять в этом файле extends и external, иначе ломается схема у других команд!!
+"""
+type AmmIdmUserWrapper {
+  idmUserData: IdmUser
+  idmUserId: UUID!
+}
+
+type AmmItAsset {
+  id: UUID!
+  responsibleUser: IdmUser
+  responsibleUserId: UUID
+}
+
+type AmmItAssetLog {
+  initiatedBy: UUID
+  initiatedByUser: IdmUser
+  responsibleUser: IdmUser
+  responsibleUserId: UUID
+}
+
+type AmmOrderCentre {
+  id: UUID!
+  serviceMaster: IdmUser
+  serviceMasterId: UUID
+}
+
+type AmmRepairRequest {
+  createdBy: UUID!
+  createdByUser: IdmUser
+  idmUser: IdmUser
+  updatedBy: UUID!
+  updatedByUser: IdmUser
+}
+
+type AmmRepairWork {
+  createdBy: UUID!
+  createdByUser: IdmUser
+}
+
+type AmmServiceCentre {
+  id: UUID!
+  responsibleUser: IdmUser
+  responsibleUserId: UUID
+}
+
+"""
+An RFC-3339 compliant DateTime Scalar
+"""
+scalar DateTime
+
+"""
+An ISO 8601-encoded date
+"""
+scalar ISO8601Date
+
+"""
+An ISO 8601-encoded datetime
+"""
+scalar ISO8601DateTime
+
+type IdmUser {
+  company: String
+  email: String!
+  firstName: String!
+  id: UUID!
+  lastName: String!
+  login: String!
+  middleName: String!
+  roles: [String!]!
+  status: IdmUserStatus!
+}
+
+type IdmUserConnection {
+  edges: [IdmUserEdge]!
+  pageInfo: PageInfo!
+}
+
+type IdmUserEdge {
+  cursor: String!
+  node: IdmUser!
+}
+
+enum IdmUserStatus {
+  ACTIVE
+  INACTIVE
+}
+
+type Mutation {
+  """
+  Activate price list
+  """
+  srmActivatePriceList(id: UUID!): SrmPriceList!
+  """
+  Translation missing: en.gql.mutations.cancel_download_task
+  """
+  srmCancelDownloadTask(id: UUID!): SrmDownloadTask!
+  """
+  Cancel price list
+  """
+  srmCancelPriceList(id: UUID!): SrmPriceList!
+  """
+  Import list of new price lists
+  """
+  srmCreateImportPriceList(contractId: UUID!, importParams: SrmImportPriceListInput!): SrmPriceList!
+  """
+  Delete price list position
+  """
+  srmDeletePriceListPosition(ids: [UUID!]!, isAllowStatusChange: Boolean!): Boolean!
+  """
+  Form compact excel version of price list
+  """
+  srmGenerateCompactPriceLists(filterSet: SrmPriceListsFilterSetInput!): SrmDownloadTask!
+  """
+  Form excel version of Contracts
+  """
+  srmGenerateContracts(filterSet: SrmContractsFilterSetInput!): SrmDownloadTask!
+  """
+  Generate contracts without contacts
+  """
+  srmGenerateContractsWithoutContacts(filterSet: SrmContractsFilterSetInput!): SrmDownloadTask!
+  """
+  Generate price list geo history
+  """
+  srmGeneratePriceListGeoHistory(id: UUID!): SrmDownloadTask!
+  """
+  Form excel version of price lists position changes
+  """
+  srmGeneratePriceListPositionChanges(filterSet: SrmPriceListsFilterSetInput!): SrmDownloadTask!
+  """
+  Generate suppliers
+  """
+  srmGenerateSuppliers(filterSet: SrmSuppliersFilterSetInput!): SrmDownloadTask!
+  """
+  Generate suppliers without contacts
+  """
+  srmGenerateSuppliersWithoutContacts(filterSet: SrmSuppliersFilterSetInput!): SrmDownloadTask!
+  """
+  Translation missing: en.gql.mutations.retry_download_task
+  """
+  srmRetryDownloadTask(id: UUID!): SrmDownloadTask!
+  """
+  Update contract
+  """
+  srmUpdateContract(contractId: UUID!, contractParams: SrmUpdateContractInput!): SrmContract!
+  """
+  Update Manual Price Lists Import Possibility
+  """
+  srmUpdateManualPriceListsImportPossibility(forbid: Boolean!, supplierId: UUID!): SrmSupplier!
+  """
+  Update price list
+  """
+  srmUpdatePriceList(id: UUID!, priceListParams: SrmUpdatePriceListInput!): SrmPriceList!
+  """
+  Update price list geo
+  """
+  srmUpdatePriceListGeo(priceListGeoParams: SrmUpdatePriceListGeoInput!): SrmPriceList!
+  """
+  Update price list position
+  """
+  srmUpdatePriceListPosition(id: UUID!, purchasePrice: Float!): SrmPriceListPosition!
+  """
+  Update supplier
+  """
+  srmUpdateSupplier(id: UUID!, supplierParams: SrmSupplierInput!): UUID!
+  """
+  Update user
+  """
+  srmUpdateUser(id: UUID!, userParams: SrmUpdateUserInput!): SrmExtendedUser!
+}
+
+"""
+Information about pagination in a connection.
+"""
+type PageInfo {
+  """
+  When paginating forwards, the cursor to continue.
+  """
+  endCursor: String
+  """
+  When paginating forwards, are there more items?
+  """
+  hasNextPage: Boolean!
+  """
+  When paginating backwards, are there more items?
+  """
+  hasPreviousPage: Boolean!
+  """
+  When paginating backwards, the cursor to continue.
+  """
+  startCursor: String
+}
+
+type Query {
+  idmLdapUser(userId: String!): IdmUser!
+  idmLdapUsers(
+    after: String
+    first: Int!
+    nameLike: String
+    roles: [String!]
+    statuses: [IdmUserStatus!]
+    userIds: [UUID!]
+  ): IdmUserConnection!
+  """
+  List of cities
+  """
+  srmCities: [SrmCity!]!
+  """
+  Find a Contract by ID
+  """
+  srmContract(id: UUID!): SrmContract
+  """
+  Find contract contact
+  """
+  srmContractContact(id: UUID!): SrmContactPerson
+  """
+  List of available Contracts
+  """
+  srmContracts(
+    """
+    Returns the elements in the list that come after the specified cursor.
+    """
+    after: String
+    """
+    Returns the elements in the list that come before the specified cursor.
+    """
+    before: String
+    filterSet: SrmContractsFilterSetInput!
+    """
+    Returns the first _n_ elements from the list.
+    """
+    first: Int
+    """
+    Returns the last _n_ elements from the list.
+    """
+    last: Int
+    sortBy: SrmSortByContractsInput
+  ): SrmContractConnection!
+  """
+  List of available Darkstores
+  """
+  srmDarkstores: [SrmDarkstore!]!
+  """
+  List of distribution centers
+  """
+  srmDistributionCenters(
+    """
+    Returns the elements in the list that come after the specified cursor.
+    """
+    after: String
+    """
+    Returns the elements in the list that come before the specified cursor.
+    """
+    before: String
+    """
+    Returns the first _n_ elements from the list.
+    """
+    first: Int
+    """
+    Returns the last _n_ elements from the list.
+    """
+    last: Int
+  ): SrmDistributionCenterConnection!
+  """
+  List of download tasks
+  """
+  srmDownloadTasks(
+    """
+    Returns the elements in the list that come after the specified cursor.
+    """
+    after: String
+    """
+    Returns the elements in the list that come before the specified cursor.
+    """
+    before: String
+    """
+    Returns the first _n_ elements from the list.
+    """
+    first: Int
+    """
+    Returns the last _n_ elements from the list.
+    """
+    last: Int
+  ): SrmDownloadTaskConnection!
+  """
+  List of possible error codes
+  """
+  srmErrors: [SrmError!]!
+  """
+  List of users with extended data
+  """
+  srmExtendedUsers(
+    """
+    Returns the elements in the list that come after the specified cursor.
+    """
+    after: String
+    """
+    Returns the elements in the list that come before the specified cursor.
+    """
+    before: String
+    filterSet: SrmExtendedUsersFilterSetInput!
+    """
+    Returns the first _n_ elements from the list.
+    """
+    first: Int
+    """
+    Returns the last _n_ elements from the list.
+    """
+    last: Int
+    sortBy: SrmSortByExtendedUsersInput!
+  ): SrmExtendedUserConnection!
+  """
+  List of price list intersections
+  """
+  srmPriceListIntersections(
+    """
+    Returns the elements in the list that come after the specified cursor.
+    """
+    after: String
+    """
+    Returns the elements in the list that come before the specified cursor.
+    """
+    before: String
+    """
+    Returns the first _n_ elements from the list.
+    """
+    first: Int
+    """
+    Returns the last _n_ elements from the list.
+    """
+    last: Int
+    priceListId: UUID!
+  ): SrmPriceListIntersectionConnection!
+  """
+  List of available Price list positions
+  """
+  srmPriceListPrices(
+    """
+    Returns the elements in the list that come after the specified cursor.
+    """
+    after: String
+    """
+    Returns the elements in the list that come before the specified cursor.
+    """
+    before: String
+    """
+    Returns the first _n_ elements from the list.
+    """
+    first: Int
+    """
+    Returns the last _n_ elements from the list.
+    """
+    last: Int
+    priceListId: UUID!
+    searchQuery: String
+  ): SrmPriceListPositionConnection!
+  """
+  List of available Price lists
+  """
+  srmPriceLists(
+    """
+    Returns the elements in the list that come after the specified cursor.
+    """
+    after: String
+    """
+    Returns the elements in the list that come before the specified cursor.
+    """
+    before: String
+    filterSet: SrmPriceListsFilterSetInput!
+    """
+    Returns the first _n_ elements from the list.
+    """
+    first: Int
+    """
+    Returns the last _n_ elements from the list.
+    """
+    last: Int
+    sortBy: SrmSortByPriceListsInput
+  ): SrmPriceListConnection!
+  """
+  List of price lists authors
+  """
+  srmPriceListsAuthors(
+    """
+    Returns the elements in the list that come after the specified cursor.
+    """
+    after: String
+    """
+    Returns the elements in the list that come before the specified cursor.
+    """
+    before: String
+    """
+    Returns the first _n_ elements from the list.
+    """
+    first: Int
+    """
+    Returns the last _n_ elements from the list.
+    """
+    last: Int
+    searchQuery: String
+  ): SrmAuthorUnionConnection!
+  """
+  List of available Product Categories
+  """
+  srmProductCategories(
+    """
+    Returns the elements in the list that come after the specified cursor.
+    """
+    after: String
+    """
+    Returns the elements in the list that come before the specified cursor.
+    """
+    before: String
+    """
+    Returns the first _n_ elements from the list.
+    """
+    first: Int
+    """
+    Returns the last _n_ elements from the list.
+    """
+    last: Int
+    searchQuery: String
+  ): SrmProductCategoryConnection!
+  """
+  List of available Products
+  """
+  srmProducts(
+    """
+    Returns the elements in the list that come after the specified cursor.
+    """
+    after: String
+    """
+    Returns the elements in the list that come before the specified cursor.
+    """
+    before: String
+    """
+    Returns the first _n_ elements from the list.
+    """
+    first: Int
+    """
+    Returns the last _n_ elements from the list.
+    """
+    last: Int
+    searchQuery: String
+  ): SrmProductConnection!
+  """
+  Find supplier contacts
+  """
+  srmSupplierContacts(id: UUID!): [SrmContactPerson!]!
+  """
+  List of available Suppliers
+  """
+  srmSuppliers(
+    """
+    Returns the elements in the list that come after the specified cursor.
+    """
+    after: String
+    """
+    Returns the elements in the list that come before the specified cursor.
+    """
+    before: String
+    filterSet: SrmSuppliersFilterSetInput!
+    """
+    Returns the first _n_ elements from the list.
+    """
+    first: Int
+    """
+    Returns the last _n_ elements from the list.
+    """
+    last: Int
+  ): SrmSupplierConnection!
+  """
+  Show extended data about user
+  """
+  srmUser(id: UUID!): SrmExtendedUser!
+  """
+  List of user changes
+  """
+  srmUserChanges(userId: UUID!): [SrmUserChangeGroup!]!
+  """
+  Info about user from JWT
+  """
+  srmUserInfo: SrmExtendedUser!
+  """
+  List of users
+  """
+  srmUsers(searchQuery: String): [SrmUser!]!
+  """
+  Validate promo price list before activation
+  """
+  srmValidateMissingRegularPrice(priceListId: UUID!): SrmValidateMissingRegularPrice!
+  """
+  List of not exists products for price list
+  """
+  srmValidatePriceListProducts(products: [SrmValidatePriceListProductsInput!]!): [SrmValidatePriceListProducts!]!
+}
+
+union SrmAuthorUnion = SrmSystemUser | SrmUser
+
+"""
+The connection type for SrmAuthorUnion.
+"""
+type SrmAuthorUnionConnection {
+  """
+  A list of edges.
+  """
+  edges: [SrmAuthorUnionEdge]
+  """
+  A list of nodes.
+  """
+  nodes: [SrmAuthorUnion]
+  """
+  Information to aid in pagination.
+  """
+  pageInfo: PageInfo!
+  totalCount: Int!
+}
+
+"""
+An edge in a connection.
+"""
+type SrmAuthorUnionEdge {
+  """
+  A cursor for use in pagination.
+  """
+  cursor: String!
+  """
+  The item at the end of the edge.
+  """
+  node: SrmAuthorUnion
+}
+
+"""
+Brand
+"""
+type SrmBrand {
+  id: UUID!
+  name: String!
+}
+
+"""
+City
+"""
+type SrmCity {
+  id: UUID!
+  name: String!
+}
+
+"""
+Contact person
+"""
+type SrmContactPerson {
+  comments: String
+  email: String
+  id: UUID!
+  jobTitle: String
+  name: String!
+  phone: String
+}
+
+input SrmContactPersonInput {
+  comments: String
+  email: String
+  id: UUID
+  jobTitle: String
+  name: String!
+  phone: String
+}
+
+"""
+Contract
+"""
+type SrmContract {
+  categoryManager: SrmUser
+  cities: [SrmCity!]
+  dcCities: SrmDcCitiesList!
+  endDate: ISO8601Date
+  hasWarnings: Boolean!
+  id: UUID!
+  name: String!
+  number: String
+  ownBrand: Boolean!
+  priceUpdateFrequency: String
+  productCategories: [SrmProductCategory!]
+  startDate: ISO8601Date
+  status: SrmContractStatus!
+  supplier: SrmSupplier!
+  vatPayer: Boolean!
+}
+
+"""
+The connection type for SrmContract.
+"""
+type SrmContractConnection {
+  """
+  A list of edges.
+  """
+  edges: [SrmContractEdge]
+  """
+  A list of nodes.
+  """
+  nodes: [SrmContract]
+  """
+  Information to aid in pagination.
+  """
+  pageInfo: PageInfo!
+  totalCount: Int!
+}
+
+"""
+An edge in a connection.
+"""
+type SrmContractEdge {
+  """
+  A cursor for use in pagination.
+  """
+  cursor: String!
+  """
+  The item at the end of the edge.
+  """
+  node: SrmContract
+}
+
+enum SrmContractStatus {
+  active
+  closed
+  expired
+}
+
+input SrmContractsFilterSetInput {
+  cityIds: [UUID!]
+  ids: [UUID!]
+  productCategoryIds: [UUID!]
+  searchQuery: String
+  status: [String!]
+  supplierIds: [UUID!]
+}
+
+"""
+Darkstore
+"""
+type SrmDarkstore {
+  city: SrmCity!
+  id: UUID!
+  name: String!
+  warehouseType: SrmWarehouse!
+}
+
+"""
+Dc city
+"""
+type SrmDcCitiesList {
+  directCities: [SrmCity!]!
+  transitCities: [SrmCity!]!
+}
+
+enum SrmDeliverySchemaCode {
+  darkstore
+  distribution_center
+  promo_import
+}
+
+"""
+Distribution center
+"""
+type SrmDistributionCenter {
+  dcCity: SrmCity!
+  distributorCode: SrmDistributorCode!
+  id: UUID!
+  supportsTransit: Boolean!
+  targetCities: [SrmCity!]
+}
+
+"""
+The connection type for SrmDistributionCenter.
+"""
+type SrmDistributionCenterConnection {
+  """
+  A list of edges.
+  """
+  edges: [SrmDistributionCenterEdge]
+  """
+  A list of nodes.
+  """
+  nodes: [SrmDistributionCenter]
+  """
+  Information to aid in pagination.
+  """
+  pageInfo: PageInfo!
+  totalCount: Int!
+}
+
+"""
+An edge in a connection.
+"""
+type SrmDistributionCenterEdge {
+  """
+  A cursor for use in pagination.
+  """
+  cursor: String!
+  """
+  The item at the end of the edge.
+  """
+  node: SrmDistributionCenter
+}
+
+input SrmDistributionCenterInput {
+  id: UUID!
+  transitByDcId: UUID
+}
+
+enum SrmDistributorCode {
+  mm
+  smkt
+}
+
+"""
+Download task
+"""
+type SrmDownloadTask {
+  createdAt: ISO8601DateTime!
+  error: SrmError
+  failedAt: ISO8601DateTime
+  fileSize: Int
+  finishedAt: ISO8601DateTime
+  id: UUID!
+  link: String
+  name: String!
+  plannedAt: ISO8601DateTime!
+  startedAt: ISO8601DateTime
+  status: SrmDownloadTaskStatus!
+}
+
+"""
+The connection type for SrmDownloadTask.
+"""
+type SrmDownloadTaskConnection {
+  """
+  A list of edges.
+  """
+  edges: [SrmDownloadTaskEdge]
+  """
+  A list of nodes.
+  """
+  nodes: [SrmDownloadTask]
+  """
+  Information to aid in pagination.
+  """
+  pageInfo: PageInfo!
+  totalCount: Int!
+}
+
+"""
+An edge in a connection.
+"""
+type SrmDownloadTaskEdge {
+  """
+  A cursor for use in pagination.
+  """
+  cursor: String!
+  """
+  The item at the end of the edge.
+  """
+  node: SrmDownloadTask
+}
+
+enum SrmDownloadTaskStatus {
+  cancelled
+  downloaded
+  failed
+  finished
+  in_progress
+  pending
+}
+
+type SrmError {
+  code: SrmErrorCode!
+}
+
+enum SrmErrorCode {
+  ACTIVE_PRICE_LIST_WITH_EMPTY_GEOGRAPHY
+  ACTIVE_PRICE_LIST_WITH_SAME_START_DATE_ALREADY_EXISTS
+  CAN_NOT_ACTIVATE_PRICE_LIST_WITH_END_DATE_IN_PAST
+  CAN_NOT_UPDATE_PROMO_IMPORT_PRICE_LIST
+  DELIVERY_SCHEMA_NOT_ALLOWED
+  DUPLICATE_PRODUCT_GUID
+  INAPPROPRIATE_ERROR_FOR_RETRY
+  INAPPROPRIATE_STATUS_FOR_CANCEL
+  INAPPROPRIATE_STATUS_FOR_RETRY
+  INTERRUPTED_BY_USER
+  INTERSECTION_OF_DARKSTORES_AND_CITIES
+  INVALID_PARAMS
+  MISSING_REGULAR_PRICE_FOR_PROMO_PRICE_LIST
+  NOT_DIRECT_SUPPLIER_UPDATING
+  NO_ONE_PRICE_LIST_BY_POSITIONS
+  PLANNED_PRICE_LIST_ACTIVATED_TOO_EARLY
+  PRICE_INVALID
+  PRICE_LISTS_GEO_HAS_NON_UNIQUE_DISTRIBUTION_CENTERS
+  PRICE_LISTS_GEO_INCLUDES_DARKSTORES_IN_CITIES
+  PRICE_LISTS_GEO_INTERSECTS_BETWEEN_THEMSELVES
+  PRICE_LISTS_GEO_INTERSECTS_WITH_EXISTING_GEO
+  PRICE_LISTS_WITHOUT_GEO
+  PRICE_LIST_CANCELED
+  PRICE_LIST_CANNOT_BE_ACTIVATED
+  PRICE_LIST_CANNOT_BE_CANCELED
+  PRICE_LIST_CANNOT_BE_EXPIRED
+  PRICE_LIST_END_DATE_EXPIRED
+  PRICE_LIST_END_DATE_INVALID
+  PRICE_LIST_END_DATE_NOT_FOUND
+  PRICE_LIST_EXPIRED
+  PRICE_LIST_IMPORT_FORBIDDEN
+  PRICE_LIST_OUTDATED
+  PRICE_LIST_STATUS_CHANGE_NOT_ALLOWED
+  PRICE_NOT_POSITIVE
+  PRODUCT_NOT_FOUND
+  PRODUCT_OVERLAPPING
+  START_DATE_INVALID
+  TOO_MANY_LINES
+}
+
+"""
+Extended user
+"""
+type SrmExtendedUser {
+  allowedOperations: [SrmOperationCode!]!
+  createdAt: ISO8601DateTime!
+  email: String!
+  firstName: String!
+  id: UUID!
+  lastName: String!
+  middleName: String
+  productCategories: [SrmProductCategory!]!
+  roleCode: SrmUserRoleCode!
+  statusCode: SrmUserStatusCode!
+}
+
+"""
+The connection type for SrmExtendedUser.
+"""
+type SrmExtendedUserConnection {
+  """
+  A list of edges.
+  """
+  edges: [SrmExtendedUserEdge]
+  """
+  A list of nodes.
+  """
+  nodes: [SrmExtendedUser]
+  """
+  Information to aid in pagination.
+  """
+  pageInfo: PageInfo!
+  totalCount: Int!
+}
+
+"""
+An edge in a connection.
+"""
+type SrmExtendedUserEdge {
+  """
+  A cursor for use in pagination.
+  """
+  cursor: String!
+  """
+  The item at the end of the edge.
+  """
+  node: SrmExtendedUser
+}
+
+input SrmExtendedUsersFilterSetInput {
+  productCategoriesIds: [UUID!]
+  roleCodes: [SrmUserRoleCode!]
+  searchQuery: String
+}
+
+type SrmForgottenActivation {
+  potentialActivationDate: ISO8601Date!
+}
+
+input SrmImportPriceListInput {
+  deliverySchemaCode: SrmDeliverySchemaCode!
+  endDate: ISO8601Date
+  name: String!
+  priceListPositions: [SrmImportPriceListPositionInput!]!
+  startDate: ISO8601Date!
+  type: SrmPriceListType!
+}
+
+input SrmImportPriceListPositionInput {
+  price: Float!
+  productGuid: UUID!
+  rowNumber: String!
+}
+
+"""
+Manufacturer
+"""
+type SrmManufacturer {
+  id: UUID!
+  name: String!
+}
+
+type SrmMissingRegularPriceCity {
+  id: UUID!
+  name: String!
+  warehousesCount: Int
+}
+
+type SrmMissingRegularPriceData {
+  cities: [SrmMissingRegularPriceCity!]!
+  deliverySchemaCode: SrmDeliverySchemaCode!
+}
+
+enum SrmOperationCode {
+  base_permissions
+  contract_management
+  manual_price_lists_import_possibility_management
+  operational_controlling_users_management
+  price_list_management
+  supplier_management
+  user_management
+  view_personal_data
+  view_prices
+}
+
+enum SrmOrder {
+  ASC
+  DESC
+}
+
+enum SrmPriceChangeActionCode {
+  cancelled
+  created
+  updated
+}
+
+type SrmPriceHistoryPosition {
+  createdAt: ISO8601DateTime!
+  createdBy: SrmAuthorUnion
+  typeCode: SrmPriceChangeActionCode!
+  value: Float!
+}
+
+"""
+Price list
+"""
+type SrmPriceList {
+  activationDate: ISO8601Date
+  createdAt: ISO8601Date!
+  createdBy: SrmAuthorUnion
+  docCreatedAt: ISO8601Date
+  endDate: ISO8601Date
+  hasGeoChanges: Boolean!
+  id: UUID!
+  isFutureDateActivation: Boolean!
+  name: String!
+  priceListsGeo: SrmPriceListsGeo!
+  productCategories: [SrmProductCategory!]
+  source: SrmPriceListSource!
+  startDate: ISO8601Date!
+  status: SrmPriceListStatus
+  statusHistory: [SrmPriceListStatusHistoryRecord!]!
+  type: SrmPriceListType!
+  warnings: [SrmWarning!]!
+}
+
+"""
+The connection type for SrmPriceList.
+"""
+type SrmPriceListConnection {
+  """
+  A list of edges.
+  """
+  edges: [SrmPriceListEdge]
+  """
+  A list of nodes.
+  """
+  nodes: [SrmPriceList]
+  """
+  Information to aid in pagination.
+  """
+  pageInfo: PageInfo!
+  totalCount: Int!
+}
+
+"""
+An edge in a connection.
+"""
+type SrmPriceListEdge {
+  """
+  A cursor for use in pagination.
+  """
+  cursor: String!
+  """
+  The item at the end of the edge.
+  """
+  node: SrmPriceList
+}
+
+"""
+Price list intersection
+"""
+type SrmPriceListIntersection {
+  contractId: UUID!
+  priceList: SrmPriceList!
+}
+
+"""
+The connection type for SrmPriceListIntersection.
+"""
+type SrmPriceListIntersectionConnection {
+  """
+  A list of edges.
+  """
+  edges: [SrmPriceListIntersectionEdge]
+  """
+  A list of nodes.
+  """
+  nodes: [SrmPriceListIntersection]
+  """
+  Information to aid in pagination.
+  """
+  pageInfo: PageInfo!
+  totalCount: Int!
+}
+
+"""
+An edge in a connection.
+"""
+type SrmPriceListIntersectionEdge {
+  """
+  A cursor for use in pagination.
+  """
+  cursor: String!
+  """
+  The item at the end of the edge.
+  """
+  node: SrmPriceListIntersection
+}
+
+"""
+Price list position
+"""
+type SrmPriceListPosition {
+  prices: [SrmPriceListPositionPrice!]!
+  product: SrmProduct!
+}
+
+"""
+The connection type for SrmPriceListPosition.
+"""
+type SrmPriceListPositionConnection {
+  """
+  A list of edges.
+  """
+  edges: [SrmPriceListPositionEdge]
+  """
+  A list of nodes.
+  """
+  nodes: [SrmPriceListPosition]
+  """
+  Information to aid in pagination.
+  """
+  pageInfo: PageInfo!
+  totalCount: Int!
+}
+
+"""
+An edge in a connection.
+"""
+type SrmPriceListPositionEdge {
+  """
+  A cursor for use in pagination.
+  """
+  cursor: String!
+  """
+  The item at the end of the edge.
+  """
+  node: SrmPriceListPosition
+}
+
+"""
+Price list position price
+"""
+type SrmPriceListPositionPrice {
+  deletedAt: ISO8601DateTime
+  deletedBy: SrmAuthorUnion
+  endAt: ISO8601DateTime
+  price: Float!
+  priceHistory: [SrmPriceHistoryPosition!]!
+  priceListPositionId: UUID!
+  startAt: ISO8601DateTime!
+  warnings: [SrmWarning!]!
+}
+
+enum SrmPriceListSource {
+  manual
+  mpsh
+  promotron
+}
+
+enum SrmPriceListStatus {
+  active
+  awaiting_approval
+  canceled
+  expired
+  inactive
+  planned
+}
+
+enum SrmPriceListStatusChangeReason {
+  closed_contract
+  deleted_all_prices
+  deleted_last_darkstore
+  deleted_last_dc
+  expired_contract
+}
+
+type SrmPriceListStatusHistoryRecord {
+  createdAt: ISO8601DateTime!
+  createdBy: SrmAuthorUnion
+  reason: SrmPriceListStatusChangeReason
+  status: SrmPriceListStatus!
+}
+
+enum SrmPriceListType {
+  promo
+  promo_import
+  regular
+}
+
+input SrmPriceListsFilterSetInput {
+  authors: [UUID!]
+  cities: [UUID!]
+  contractId: UUID!
+  deliverySchemaCodes: [SrmDeliverySchemaCode!]
+  ids: [UUID!]
+  priceListSources: [SrmPriceListSource!]
+  priceListStatuses: [SrmPriceListStatus!]
+  priceListTypes: [SrmPriceListType!]
+  productCategories: [UUID!]
+  productIds: [UUID!]
+  searchQuery: String
+  warningCodes: [SrmWarningCode!]
+}
+
+"""
+Price lists geo
+"""
+type SrmPriceListsGeo {
+  cities: [SrmCity!]!
+  darkstores: [SrmDarkstore!]!
+  deliverySchemaCode: SrmDeliverySchemaCode!
+  distributionCenters: [SrmPriceListsGeoDc!]!
+  id: UUID!
+}
+
+"""
+Price lists geo
+"""
+type SrmPriceListsGeoDc {
+  dc: SrmDistributionCenter!
+  transitByDc: SrmTransitDc
+}
+
+input SrmPriceListsGeoInput {
+  citiesIds: [UUID!]!
+  darkstoresIds: [UUID!]!
+  distributionCenters: [SrmDistributionCenterInput!]!
+}
+
+"""
+Product
+"""
+type SrmProduct {
+  brand: SrmBrand
+  createdAt: ISO8601DateTime!
+  description: String!
+  id: UUID!
+  manufacturer: SrmManufacturer
+  name: String!
+  productCategories: [SrmProductCategory!]!
+  productStatus: SrmProductStatus!
+  updatedAt: ISO8601DateTime!
+}
+
+"""
+Product category
+"""
+type SrmProductCategory {
+  id: UUID!
+  name: String!
+  parentCategoryId: UUID
+}
+
+"""
+The connection type for SrmProductCategory.
+"""
+type SrmProductCategoryConnection {
+  """
+  A list of edges.
+  """
+  edges: [SrmProductCategoryEdge]
+  """
+  A list of nodes.
+  """
+  nodes: [SrmProductCategory]
+  """
+  Information to aid in pagination.
+  """
+  pageInfo: PageInfo!
+  totalCount: Int!
+}
+
+"""
+An edge in a connection.
+"""
+type SrmProductCategoryEdge {
+  """
+  A cursor for use in pagination.
+  """
+  cursor: String!
+  """
+  The item at the end of the edge.
+  """
+  node: SrmProductCategory
+}
+
+"""
+The connection type for SrmProduct.
+"""
+type SrmProductConnection {
+  """
+  A list of edges.
+  """
+  edges: [SrmProductEdge]
+  """
+  A list of nodes.
+  """
+  nodes: [SrmProduct]
+  """
+  Information to aid in pagination.
+  """
+  pageInfo: PageInfo!
+  totalCount: Int!
+}
+
+"""
+An edge in a connection.
+"""
+type SrmProductEdge {
+  """
+  A cursor for use in pagination.
+  """
+  cursor: String!
+  """
+  The item at the end of the edge.
+  """
+  node: SrmProduct
+}
+
+enum SrmProductStatus {
+  active
+  draft
+  outdated
+}
+
+input SrmSortByContractsInput {
+  endDate: SrmOrder
+  startDate: SrmOrder
+}
+
+input SrmSortByExtendedUsersInput {
+  createdAt: SrmOrder
+  statusCode: SrmOrder
+}
+
+input SrmSortByPriceListsInput {
+  createdAt: SrmOrder
+  endDate: SrmOrder
+  startDate: SrmOrder
+}
+
+"""
+Supplier
+"""
+type SrmSupplier {
+  allProductCategories: [SrmProductCategory!]!
+  categoryManager: SrmUser
+  createdAt: ISO8601DateTime!
+  ediFrom: ISO8601DateTime
+  edoFrom: ISO8601DateTime
+  enterpriseNumber: String
+  id: UUID!
+  isManualPriceListsImportForbidden: Boolean!
+  kpp: String
+  legalAddress: String
+  legalName: String!
+  name: String!
+  productCategories: [SrmProductCategory!]!
+  supplierStatus: SrmSupplierStatus!
+}
+
+"""
+The connection type for SrmSupplier.
+"""
+type SrmSupplierConnection {
+  """
+  A list of edges.
+  """
+  edges: [SrmSupplierEdge]
+  """
+  A list of nodes.
+  """
+  nodes: [SrmSupplier]
+  """
+  Information to aid in pagination.
+  """
+  pageInfo: PageInfo!
+  totalCount: Int!
+}
+
+"""
+An edge in a connection.
+"""
+type SrmSupplierEdge {
+  """
+  A cursor for use in pagination.
+  """
+  cursor: String!
+  """
+  The item at the end of the edge.
+  """
+  node: SrmSupplier
+}
+
+input SrmSupplierInput {
+  categoryManagerId: UUID
+  contactPersons: [SrmContactPersonInput!]
+}
+
+enum SrmSupplierStatus {
+  active
+  outdated
+}
+
+input SrmSuppliersFilterSetInput {
+  categoryManagerIds: [UUID!]
+  ids: [UUID!]
+  productCategoryIds: [UUID!]
+  searchQuery: String
+}
+
+"""
+User
+"""
+type SrmSystemUser {
+  id: UUID!
+  name: String!
+}
+
+"""
+Translation missing: en.gql.entities.transit_dc.description
+"""
+type SrmTransitDc {
+  dcCity: SrmCity!
+  id: UUID!
+}
+
+input SrmUpdateContractInput {
+  contactPersonId: UUID
+  priceUpdateFrequency: String
+}
+
+input SrmUpdatePriceListGeoInput {
+  geoInput: SrmPriceListsGeoInput!
+  priceListId: UUID!
+}
+
+input SrmUpdatePriceListInput {
+  endDate: ISO8601Date
+  isAllowStatusChange: Boolean!
+}
+
+input SrmUpdateUserInput {
+  productCategoriesIds: [UUID!]!
+  userRole: SrmUserRoleCode!
+}
+
+"""
+User
+"""
+type SrmUser {
+  firstName: String!
+  id: UUID!
+  lastName: String!
+  middleName: String
+}
+
+"""
+User change group
+"""
+type SrmUserChangeGroup {
+  changedByUser: SrmUser
+  createdAt: ISO8601DateTime!
+  id: UUID!
+  updatedAt: ISO8601DateTime!
+  user: SrmExtendedUser!
+  userChanges: [SrmUserChangeUnion!]!
+}
+
+union SrmUserChangeUnion = SrmUserProductCategoryChange | SrmUserRoleChange | SrmUserStatusChange
+
+"""
+User product category change
+"""
+type SrmUserProductCategoryChange {
+  id: UUID!
+  productCategory: SrmProductCategory!
+  typeCode: SrmUserProductCategoryChangeTypeCode!
+}
+
+enum SrmUserProductCategoryChangeTypeCode {
+  created
+  deleted
+}
+
+"""
+User role change
+"""
+type SrmUserRoleChange {
+  id: UUID!
+  roleCode: SrmUserRoleCode!
+}
+
+enum SrmUserRoleCode {
+  category_director
+  category_manager
+  limited_viewer
+  operational_controlling
+  supervisor
+  support
+  viewer
+}
+
+"""
+User status change
+"""
+type SrmUserStatusChange {
+  id: UUID!
+  statusCode: SrmUserStatusCode!
+}
+
+enum SrmUserStatusCode {
+  active
+  inactive
+}
+
+type SrmValidateMissingRegularPrice {
+  isValid: Boolean!
+}
+
+"""
+Validate price list products
+"""
+type SrmValidatePriceListProducts {
+  isValid: Boolean!
+  productGuid: String!
+  rowNumber: String!
+}
+
+input SrmValidatePriceListProductsInput {
+  productGuid: String!
+  rowNumber: String!
+}
+
+enum SrmWarehouse {
+  darkstore
+  hub
+  hub_megavygoda
+}
+
+type SrmWarning {
+  code: SrmWarningCode!
+  data: SrmWarningDataUnion
+}
+
+enum SrmWarningCode {
+  EXPIRING
+  FORGOTTEN_ACTIVATION
+  MISSING_REGULAR_PRICE
+}
+
+union SrmWarningDataUnion = SrmForgottenActivation | SrmMissingRegularPriceData
+
+"""
+Represents a valid UUIDv4 string.
+"""
+scalar UUID

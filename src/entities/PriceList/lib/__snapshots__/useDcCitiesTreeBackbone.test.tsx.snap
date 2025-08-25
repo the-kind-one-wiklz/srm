@@ -1,0 +1,1233 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`useDcCitiesTreeBackbone не транзит и не редактирование 1`] = `
+[
+  {
+    "children": [
+      {
+        "children": [],
+        "id": "375b1f7a-3b02-41e9-a28a-610c8189ee3b",
+        "title": <DistributionCenterCityName
+          cityName="СМКТ"
+          isTransit={false}
+        />,
+      },
+      {
+        "children": [
+          {
+            "id": "a6f46131-c3ee-40ff-8b0e-7bda912deea1_children",
+            "title": "Вся география покрытия РЦ ММ",
+          },
+        ],
+        "id": "a6f46131-c3ee-40ff-8b0e-7bda912deea1",
+        "title": <DistributionCenterCityName
+          cityName="ММ"
+          isTransit={false}
+        />,
+      },
+    ],
+    "count": <DistributorBadges
+      distributors={
+        [
+          {
+            "code": "smkt",
+          },
+          {
+            "code": "mm",
+          },
+        ]
+      }
+    />,
+    "id": "da1a9dae-f7c5-41fb-98dd-162037ddb866_",
+    "title": <DistributionCenterCityName
+      cityName="Барнаул"
+      isTransit={false}
+    />,
+  },
+  {
+    "children": [
+      {
+        "children": [],
+        "id": "a99effba-8df9-4878-bc27-27e8a106f813",
+        "title": <DistributionCenterCityName
+          cityName="СМКТ"
+          isTransit={false}
+        />,
+      },
+      {
+        "children": [
+          {
+            "id": "e27038cd-0dd0-496e-9a6c-d7b7f5308882_children",
+            "title": "Вся география покрытия РЦ ММ",
+          },
+        ],
+        "id": "e27038cd-0dd0-496e-9a6c-d7b7f5308882",
+        "title": <DistributionCenterCityName
+          cityName="ММ"
+          isTransit={false}
+        />,
+      },
+    ],
+    "count": <DistributorBadges
+      distributors={
+        [
+          {
+            "code": "smkt",
+          },
+          {
+            "code": "mm",
+          },
+        ]
+      }
+    />,
+    "id": "f917f6d1-3e66-4d12-a5ca-381048d9c6a7_",
+    "title": <DistributionCenterCityName
+      cityName="Ногинск"
+      isTransit={false}
+    />,
+  },
+  {
+    "children": [
+      {
+        "children": [],
+        "id": "c5750660-7316-447f-8ac6-1f172947a3ba",
+        "title": <DistributionCenterCityName
+          cityName="СМКТ"
+          isTransit={false}
+        />,
+      },
+      {
+        "children": [
+          {
+            "id": "883c3ade-c9e2-4697-b3ef-58421b78a3cd_children",
+            "title": "Вся география покрытия РЦ ММ",
+          },
+        ],
+        "id": "883c3ade-c9e2-4697-b3ef-58421b78a3cd",
+        "title": <DistributionCenterCityName
+          cityName="ММ"
+          isTransit={false}
+        />,
+      },
+    ],
+    "count": <DistributorBadges
+      distributors={
+        [
+          {
+            "code": "smkt",
+          },
+          {
+            "code": "mm",
+          },
+        ]
+      }
+    />,
+    "id": "d6b70206-796b-496d-88d0-2ca894658ff8_",
+    "title": <DistributionCenterCityName
+      cityName="Омск"
+      isTransit={false}
+    />,
+  },
+  {
+    "children": [
+      {
+        "children": [],
+        "id": "0713d415-d6a8-4a00-a6a8-935a6f998db9",
+        "title": <DistributionCenterCityName
+          cityName="СМКТ"
+          isTransit={false}
+        />,
+      },
+      {
+        "children": [
+          {
+            "id": "a763322a-6186-4cde-b03e-0de27f396719_children",
+            "title": "Вся география покрытия РЦ ММ",
+          },
+        ],
+        "id": "a763322a-6186-4cde-b03e-0de27f396719",
+        "title": <DistributionCenterCityName
+          cityName="ММ"
+          isTransit={false}
+        />,
+      },
+    ],
+    "count": <DistributorBadges
+      distributors={
+        [
+          {
+            "code": "smkt",
+          },
+          {
+            "code": "mm",
+          },
+        ]
+      }
+    />,
+    "id": "95c4301b-b862-4c7b-ae0e-bede59ab9ae4_",
+    "title": <DistributionCenterCityName
+      cityName="Оренбург"
+      isTransit={false}
+    />,
+  },
+  {
+    "children": [],
+    "count": <DistributorBadges
+      distributors={
+        [
+          {
+            "code": "smkt",
+          },
+        ]
+      }
+    />,
+    "id": "f2beb6a4-9e54-4e96-bd28-3011bad246f2_",
+    "title": <DistributionCenterCityName
+      cityName="Пенза"
+      isTransit={false}
+    />,
+  },
+  {
+    "children": [
+      {
+        "children": [],
+        "id": "1f646426-daa2-4741-90ae-3d1b4d21794b",
+        "title": <DistributionCenterCityName
+          cityName="СМКТ"
+          isTransit={false}
+        />,
+      },
+      {
+        "children": [
+          {
+            "id": "563ccdd6-d40e-4e7f-8815-6827d004a841_children",
+            "title": "Вся география покрытия РЦ ММ",
+          },
+        ],
+        "id": "563ccdd6-d40e-4e7f-8815-6827d004a841",
+        "title": <DistributionCenterCityName
+          cityName="ММ"
+          isTransit={false}
+        />,
+      },
+    ],
+    "count": <DistributorBadges
+      distributors={
+        [
+          {
+            "code": "smkt",
+          },
+          {
+            "code": "mm",
+          },
+        ]
+      }
+    />,
+    "id": "3c44397d-3131-411a-b829-c86b0123a497_",
+    "title": <DistributionCenterCityName
+      cityName="Пермь"
+      isTransit={false}
+    />,
+  },
+  {
+    "children": [],
+    "count": <DistributorBadges
+      distributors={
+        [
+          {
+            "code": "smkt",
+          },
+        ]
+      }
+    />,
+    "id": "ca4c2d33-ab60-4e18-aa0c-65a97c644467_",
+    "title": <DistributionCenterCityName
+      cityName="Ростов-на-Дону"
+      isTransit={false}
+    />,
+  },
+  {
+    "children": [],
+    "count": <DistributorBadges
+      distributors={
+        [
+          {
+            "code": "smkt",
+          },
+        ]
+      }
+    />,
+    "id": "f5298c15-18b0-4139-a28e-3cc89c8208b8_",
+    "title": <DistributionCenterCityName
+      cityName="Уфа"
+      isTransit={false}
+    />,
+  },
+  {
+    "children": [
+      {
+        "children": [],
+        "id": "c4bbd943-52ca-4c43-a1e8-6910f264d3cd",
+        "title": <DistributionCenterCityName
+          cityName="СМКТ"
+          isTransit={false}
+        />,
+      },
+      {
+        "children": [
+          {
+            "id": "e7763fc8-3aeb-483e-ba2a-9beb0097de76_children",
+            "title": "Вся география покрытия РЦ ММ",
+          },
+        ],
+        "id": "e7763fc8-3aeb-483e-ba2a-9beb0097de76",
+        "title": <DistributionCenterCityName
+          cityName="ММ"
+          isTransit={false}
+        />,
+      },
+    ],
+    "count": <DistributorBadges
+      distributors={
+        [
+          {
+            "code": "smkt",
+          },
+          {
+            "code": "mm",
+          },
+        ]
+      }
+    />,
+    "id": "28de60a6-3e20-4a3a-b3b0-8b6444bc4908_",
+    "title": <DistributionCenterCityName
+      cityName="Энгельс"
+      isTransit={false}
+    />,
+  },
+]
+`;
+
+exports[`useDcCitiesTreeBackbone не транзит и редактирование 1`] = `
+[
+  {
+    "children": [
+      {
+        "children": [],
+        "id": "375b1f7a-3b02-41e9-a28a-610c8189ee3b",
+        "title": <DistributionCenterCityName
+          cityName="СМКТ"
+          isTransit={false}
+        />,
+      },
+      {
+        "children": [
+          {
+            "id": "a6f46131-c3ee-40ff-8b0e-7bda912deea1_children",
+            "title": "Вся география покрытия РЦ ММ",
+          },
+        ],
+        "id": "a6f46131-c3ee-40ff-8b0e-7bda912deea1",
+        "title": <DistributionCenterCityName
+          cityName="ММ"
+          isTransit={false}
+        />,
+      },
+    ],
+    "count": <DistributorBadges
+      distributors={
+        [
+          {
+            "code": "smkt",
+          },
+          {
+            "code": "mm",
+          },
+        ]
+      }
+    />,
+    "id": "da1a9dae-f7c5-41fb-98dd-162037ddb866_",
+    "title": <DistributionCenterCityName
+      cityName="Барнаул"
+      isTransit={false}
+    />,
+  },
+  {
+    "children": [
+      {
+        "children": [],
+        "id": "a99effba-8df9-4878-bc27-27e8a106f813",
+        "title": <DistributionCenterCityName
+          cityName="СМКТ"
+          isTransit={false}
+        />,
+      },
+      {
+        "children": [
+          {
+            "id": "e27038cd-0dd0-496e-9a6c-d7b7f5308882_children",
+            "title": "Вся география покрытия РЦ ММ",
+          },
+        ],
+        "id": "e27038cd-0dd0-496e-9a6c-d7b7f5308882",
+        "title": <DistributionCenterCityName
+          cityName="ММ"
+          isTransit={false}
+        />,
+      },
+    ],
+    "count": <DistributorBadges
+      distributors={
+        [
+          {
+            "code": "smkt",
+          },
+          {
+            "code": "mm",
+          },
+        ]
+      }
+    />,
+    "id": "f917f6d1-3e66-4d12-a5ca-381048d9c6a7_",
+    "title": <DistributionCenterCityName
+      cityName="Ногинск"
+      isTransit={false}
+    />,
+  },
+  {
+    "children": [
+      {
+        "children": [],
+        "id": "c5750660-7316-447f-8ac6-1f172947a3ba",
+        "title": <DistributionCenterCityName
+          cityName="СМКТ"
+          isTransit={false}
+        />,
+      },
+      {
+        "children": [
+          {
+            "id": "883c3ade-c9e2-4697-b3ef-58421b78a3cd_children",
+            "title": "Вся география покрытия РЦ ММ",
+          },
+        ],
+        "id": "883c3ade-c9e2-4697-b3ef-58421b78a3cd",
+        "title": <DistributionCenterCityName
+          cityName="ММ"
+          isTransit={false}
+        />,
+      },
+    ],
+    "count": <DistributorBadges
+      distributors={
+        [
+          {
+            "code": "smkt",
+          },
+          {
+            "code": "mm",
+          },
+        ]
+      }
+    />,
+    "id": "d6b70206-796b-496d-88d0-2ca894658ff8_",
+    "title": <DistributionCenterCityName
+      cityName="Омск"
+      isTransit={false}
+    />,
+  },
+  {
+    "children": [
+      {
+        "children": [],
+        "id": "0713d415-d6a8-4a00-a6a8-935a6f998db9",
+        "title": <DistributionCenterCityName
+          cityName="СМКТ"
+          isTransit={false}
+        />,
+      },
+      {
+        "children": [
+          {
+            "id": "a763322a-6186-4cde-b03e-0de27f396719_children",
+            "title": "Вся география покрытия РЦ ММ",
+          },
+        ],
+        "id": "a763322a-6186-4cde-b03e-0de27f396719",
+        "title": <DistributionCenterCityName
+          cityName="ММ"
+          isTransit={false}
+        />,
+      },
+    ],
+    "count": <DistributorBadges
+      distributors={
+        [
+          {
+            "code": "smkt",
+          },
+          {
+            "code": "mm",
+          },
+        ]
+      }
+    />,
+    "id": "95c4301b-b862-4c7b-ae0e-bede59ab9ae4_",
+    "title": <DistributionCenterCityName
+      cityName="Оренбург"
+      isTransit={false}
+    />,
+  },
+  {
+    "children": [],
+    "count": <DistributorBadges
+      distributors={
+        [
+          {
+            "code": "smkt",
+          },
+        ]
+      }
+    />,
+    "id": "f2beb6a4-9e54-4e96-bd28-3011bad246f2_",
+    "title": <DistributionCenterCityName
+      cityName="Пенза"
+      isTransit={false}
+    />,
+  },
+  {
+    "children": [
+      {
+        "children": [],
+        "id": "1f646426-daa2-4741-90ae-3d1b4d21794b",
+        "title": <DistributionCenterCityName
+          cityName="СМКТ"
+          isTransit={false}
+        />,
+      },
+      {
+        "children": [
+          {
+            "id": "563ccdd6-d40e-4e7f-8815-6827d004a841_children",
+            "title": "Вся география покрытия РЦ ММ",
+          },
+        ],
+        "id": "563ccdd6-d40e-4e7f-8815-6827d004a841",
+        "title": <DistributionCenterCityName
+          cityName="ММ"
+          isTransit={false}
+        />,
+      },
+    ],
+    "count": <DistributorBadges
+      distributors={
+        [
+          {
+            "code": "smkt",
+          },
+          {
+            "code": "mm",
+          },
+        ]
+      }
+    />,
+    "id": "3c44397d-3131-411a-b829-c86b0123a497_",
+    "title": <DistributionCenterCityName
+      cityName="Пермь"
+      isTransit={false}
+    />,
+  },
+  {
+    "children": [],
+    "count": <DistributorBadges
+      distributors={
+        [
+          {
+            "code": "smkt",
+          },
+        ]
+      }
+    />,
+    "id": "ca4c2d33-ab60-4e18-aa0c-65a97c644467_",
+    "title": <DistributionCenterCityName
+      cityName="Ростов-на-Дону"
+      isTransit={false}
+    />,
+  },
+  {
+    "children": [],
+    "count": <DistributorBadges
+      distributors={
+        [
+          {
+            "code": "smkt",
+          },
+        ]
+      }
+    />,
+    "id": "f5298c15-18b0-4139-a28e-3cc89c8208b8_",
+    "title": <DistributionCenterCityName
+      cityName="Уфа"
+      isTransit={false}
+    />,
+  },
+  {
+    "children": [
+      {
+        "children": [],
+        "id": "c4bbd943-52ca-4c43-a1e8-6910f264d3cd",
+        "title": <DistributionCenterCityName
+          cityName="СМКТ"
+          isTransit={false}
+        />,
+      },
+      {
+        "children": [
+          {
+            "id": "e7763fc8-3aeb-483e-ba2a-9beb0097de76_children",
+            "title": "Вся география покрытия РЦ ММ",
+          },
+        ],
+        "id": "e7763fc8-3aeb-483e-ba2a-9beb0097de76",
+        "title": <DistributionCenterCityName
+          cityName="ММ"
+          isTransit={false}
+        />,
+      },
+    ],
+    "count": <DistributorBadges
+      distributors={
+        [
+          {
+            "code": "smkt",
+          },
+          {
+            "code": "mm",
+          },
+        ]
+      }
+    />,
+    "id": "28de60a6-3e20-4a3a-b3b0-8b6444bc4908_",
+    "title": <DistributionCenterCityName
+      cityName="Энгельс"
+      isTransit={false}
+    />,
+  },
+]
+`;
+
+exports[`useDcCitiesTreeBackbone транзит и не редактирование 1`] = `
+[
+  {
+    "children": [
+      {
+        "children": [],
+        "id": "375b1f7a-3b02-41e9-a28a-610c8189ee3b",
+        "title": <DistributionCenterCityName
+          cityName="СМКТ"
+          isTransit={false}
+        />,
+      },
+      {
+        "children": [
+          {
+            "id": "a6f46131-c3ee-40ff-8b0e-7bda912deea1_children",
+            "title": "Вся география покрытия РЦ ММ",
+          },
+        ],
+        "id": "a6f46131-c3ee-40ff-8b0e-7bda912deea1",
+        "title": <DistributionCenterCityName
+          cityName="ММ"
+          isTransit={false}
+        />,
+      },
+    ],
+    "count": <DistributorBadges
+      distributors={
+        [
+          {
+            "code": "smkt",
+          },
+          {
+            "code": "mm",
+          },
+        ]
+      }
+    />,
+    "id": "da1a9dae-f7c5-41fb-98dd-162037ddb866_",
+    "title": <DistributionCenterCityName
+      cityName="Барнаул"
+      isTransit={false}
+    />,
+  },
+  {
+    "children": [
+      {
+        "children": [],
+        "id": "a99effba-8df9-4878-bc27-27e8a106f813",
+        "title": <DistributionCenterCityName
+          cityName="СМКТ"
+          isTransit={false}
+        />,
+      },
+      {
+        "children": [
+          {
+            "id": "e27038cd-0dd0-496e-9a6c-d7b7f5308882_children",
+            "title": "Вся география покрытия РЦ ММ",
+          },
+        ],
+        "id": "e27038cd-0dd0-496e-9a6c-d7b7f5308882",
+        "title": <DistributionCenterCityName
+          cityName="ММ"
+          isTransit={false}
+        />,
+      },
+    ],
+    "count": <DistributorBadges
+      distributors={
+        [
+          {
+            "code": "smkt",
+          },
+          {
+            "code": "mm",
+          },
+        ]
+      }
+    />,
+    "id": "f917f6d1-3e66-4d12-a5ca-381048d9c6a7_",
+    "title": <DistributionCenterCityName
+      cityName="Ногинск"
+      isTransit={false}
+    />,
+  },
+  {
+    "children": [
+      {
+        "children": [],
+        "id": "c5750660-7316-447f-8ac6-1f172947a3ba",
+        "title": <DistributionCenterCityName
+          cityName="СМКТ"
+          isTransit={false}
+        />,
+      },
+      {
+        "children": [
+          {
+            "id": "883c3ade-c9e2-4697-b3ef-58421b78a3cd_children",
+            "title": "Вся география покрытия РЦ ММ",
+          },
+        ],
+        "id": "883c3ade-c9e2-4697-b3ef-58421b78a3cd",
+        "title": <DistributionCenterCityName
+          cityName="ММ"
+          isTransit={false}
+        />,
+      },
+    ],
+    "count": <DistributorBadges
+      distributors={
+        [
+          {
+            "code": "smkt",
+          },
+          {
+            "code": "mm",
+          },
+        ]
+      }
+    />,
+    "id": "d6b70206-796b-496d-88d0-2ca894658ff8_",
+    "title": <DistributionCenterCityName
+      cityName="Омск"
+      isTransit={false}
+    />,
+  },
+  {
+    "children": [
+      {
+        "children": [],
+        "id": "0713d415-d6a8-4a00-a6a8-935a6f998db9",
+        "title": <DistributionCenterCityName
+          cityName="СМКТ"
+          isTransit={false}
+        />,
+      },
+      {
+        "children": [
+          {
+            "id": "a763322a-6186-4cde-b03e-0de27f396719_children",
+            "title": "Вся география покрытия РЦ ММ",
+          },
+        ],
+        "id": "a763322a-6186-4cde-b03e-0de27f396719",
+        "title": <DistributionCenterCityName
+          cityName="ММ"
+          isTransit={false}
+        />,
+      },
+    ],
+    "count": <DistributorBadges
+      distributors={
+        [
+          {
+            "code": "smkt",
+          },
+          {
+            "code": "mm",
+          },
+        ]
+      }
+    />,
+    "id": "95c4301b-b862-4c7b-ae0e-bede59ab9ae4_",
+    "title": <DistributionCenterCityName
+      cityName="Оренбург"
+      isTransit={false}
+    />,
+  },
+  {
+    "children": [],
+    "count": <DistributorBadges
+      distributors={
+        [
+          {
+            "code": "smkt",
+          },
+        ]
+      }
+    />,
+    "id": "f2beb6a4-9e54-4e96-bd28-3011bad246f2_",
+    "title": <DistributionCenterCityName
+      cityName="Пенза"
+      isTransit={false}
+    />,
+  },
+  {
+    "children": [
+      {
+        "children": [],
+        "id": "1f646426-daa2-4741-90ae-3d1b4d21794b",
+        "title": <DistributionCenterCityName
+          cityName="СМКТ"
+          isTransit={false}
+        />,
+      },
+      {
+        "children": [
+          {
+            "id": "563ccdd6-d40e-4e7f-8815-6827d004a841_children",
+            "title": "Вся география покрытия РЦ ММ",
+          },
+        ],
+        "id": "563ccdd6-d40e-4e7f-8815-6827d004a841",
+        "title": <DistributionCenterCityName
+          cityName="ММ"
+          isTransit={false}
+        />,
+      },
+    ],
+    "count": <DistributorBadges
+      distributors={
+        [
+          {
+            "code": "smkt",
+          },
+          {
+            "code": "mm",
+          },
+        ]
+      }
+    />,
+    "id": "3c44397d-3131-411a-b829-c86b0123a497_",
+    "title": <DistributionCenterCityName
+      cityName="Пермь"
+      isTransit={false}
+    />,
+  },
+  {
+    "children": [],
+    "count": <DistributorBadges
+      distributors={
+        [
+          {
+            "code": "smkt",
+          },
+        ]
+      }
+    />,
+    "id": "ca4c2d33-ab60-4e18-aa0c-65a97c644467_",
+    "title": <DistributionCenterCityName
+      cityName="Ростов-на-Дону"
+      isTransit={false}
+    />,
+  },
+  {
+    "children": [],
+    "count": <DistributorBadges
+      distributors={
+        [
+          {
+            "code": "smkt",
+          },
+        ]
+      }
+    />,
+    "id": "f5298c15-18b0-4139-a28e-3cc89c8208b8_",
+    "title": <DistributionCenterCityName
+      cityName="Уфа"
+      isTransit={false}
+    />,
+  },
+  {
+    "children": [
+      {
+        "children": [],
+        "id": "c4bbd943-52ca-4c43-a1e8-6910f264d3cd",
+        "title": <DistributionCenterCityName
+          cityName="СМКТ"
+          isTransit={false}
+        />,
+      },
+      {
+        "children": [
+          {
+            "id": "e7763fc8-3aeb-483e-ba2a-9beb0097de76_children",
+            "title": "Вся география покрытия РЦ ММ",
+          },
+        ],
+        "id": "e7763fc8-3aeb-483e-ba2a-9beb0097de76",
+        "title": <DistributionCenterCityName
+          cityName="ММ"
+          isTransit={false}
+        />,
+      },
+    ],
+    "count": <DistributorBadges
+      distributors={
+        [
+          {
+            "code": "smkt",
+          },
+          {
+            "code": "mm",
+          },
+        ]
+      }
+    />,
+    "id": "28de60a6-3e20-4a3a-b3b0-8b6444bc4908_",
+    "title": <DistributionCenterCityName
+      cityName="Энгельс"
+      isTransit={false}
+    />,
+  },
+]
+`;
+
+exports[`useDcCitiesTreeBackbone транзит и редактирование 1`] = `
+[
+  {
+    "children": [
+      {
+        "children": [],
+        "id": "375b1f7a-3b02-41e9-a28a-610c8189ee3b",
+        "title": <DistributionCenterCityName
+          cityName="СМКТ"
+          isTransit={false}
+        />,
+      },
+      {
+        "children": [
+          {
+            "id": "a6f46131-c3ee-40ff-8b0e-7bda912deea1_children",
+            "title": "Вся география покрытия РЦ ММ",
+          },
+        ],
+        "id": "a6f46131-c3ee-40ff-8b0e-7bda912deea1",
+        "title": <DistributionCenterCityName
+          cityName="ММ"
+          isTransit={false}
+        />,
+      },
+    ],
+    "count": <DistributorBadges
+      distributors={
+        [
+          {
+            "code": "smkt",
+          },
+          {
+            "code": "mm",
+          },
+        ]
+      }
+    />,
+    "id": "da1a9dae-f7c5-41fb-98dd-162037ddb866_",
+    "title": <DistributionCenterCityName
+      cityName="Барнаул"
+      isTransit={false}
+    />,
+  },
+  {
+    "children": [
+      {
+        "children": [],
+        "id": "a99effba-8df9-4878-bc27-27e8a106f813",
+        "title": <DistributionCenterCityName
+          cityName="СМКТ"
+          isTransit={false}
+        />,
+      },
+      {
+        "children": [
+          {
+            "id": "e27038cd-0dd0-496e-9a6c-d7b7f5308882_children",
+            "title": "Вся география покрытия РЦ ММ",
+          },
+        ],
+        "id": "e27038cd-0dd0-496e-9a6c-d7b7f5308882",
+        "title": <DistributionCenterCityName
+          cityName="ММ"
+          isTransit={false}
+        />,
+      },
+    ],
+    "count": <DistributorBadges
+      distributors={
+        [
+          {
+            "code": "smkt",
+          },
+          {
+            "code": "mm",
+          },
+        ]
+      }
+    />,
+    "id": "f917f6d1-3e66-4d12-a5ca-381048d9c6a7_",
+    "title": <DistributionCenterCityName
+      cityName="Ногинск"
+      isTransit={false}
+    />,
+  },
+  {
+    "children": [
+      {
+        "children": [],
+        "id": "c5750660-7316-447f-8ac6-1f172947a3ba",
+        "title": <DistributionCenterCityName
+          cityName="СМКТ"
+          isTransit={false}
+        />,
+      },
+      {
+        "children": [
+          {
+            "id": "883c3ade-c9e2-4697-b3ef-58421b78a3cd_children",
+            "title": "Вся география покрытия РЦ ММ",
+          },
+        ],
+        "id": "883c3ade-c9e2-4697-b3ef-58421b78a3cd",
+        "title": <DistributionCenterCityName
+          cityName="ММ"
+          isTransit={false}
+        />,
+      },
+    ],
+    "count": <DistributorBadges
+      distributors={
+        [
+          {
+            "code": "smkt",
+          },
+          {
+            "code": "mm",
+          },
+        ]
+      }
+    />,
+    "id": "d6b70206-796b-496d-88d0-2ca894658ff8_",
+    "title": <DistributionCenterCityName
+      cityName="Омск"
+      isTransit={false}
+    />,
+  },
+  {
+    "children": [
+      {
+        "children": [],
+        "id": "0713d415-d6a8-4a00-a6a8-935a6f998db9",
+        "title": <DistributionCenterCityName
+          cityName="СМКТ"
+          isTransit={false}
+        />,
+      },
+      {
+        "children": [
+          {
+            "id": "a763322a-6186-4cde-b03e-0de27f396719_children",
+            "title": "Вся география покрытия РЦ ММ",
+          },
+        ],
+        "id": "a763322a-6186-4cde-b03e-0de27f396719",
+        "title": <DistributionCenterCityName
+          cityName="ММ"
+          isTransit={false}
+        />,
+      },
+    ],
+    "count": <DistributorBadges
+      distributors={
+        [
+          {
+            "code": "smkt",
+          },
+          {
+            "code": "mm",
+          },
+        ]
+      }
+    />,
+    "id": "95c4301b-b862-4c7b-ae0e-bede59ab9ae4_",
+    "title": <DistributionCenterCityName
+      cityName="Оренбург"
+      isTransit={false}
+    />,
+  },
+  {
+    "children": [],
+    "count": <DistributorBadges
+      distributors={
+        [
+          {
+            "code": "smkt",
+          },
+        ]
+      }
+    />,
+    "id": "f2beb6a4-9e54-4e96-bd28-3011bad246f2_",
+    "title": <DistributionCenterCityName
+      cityName="Пенза"
+      isTransit={false}
+    />,
+  },
+  {
+    "children": [
+      {
+        "children": [],
+        "id": "1f646426-daa2-4741-90ae-3d1b4d21794b",
+        "title": <DistributionCenterCityName
+          cityName="СМКТ"
+          isTransit={false}
+        />,
+      },
+      {
+        "children": [
+          {
+            "id": "563ccdd6-d40e-4e7f-8815-6827d004a841_children",
+            "title": "Вся география покрытия РЦ ММ",
+          },
+        ],
+        "id": "563ccdd6-d40e-4e7f-8815-6827d004a841",
+        "title": <DistributionCenterCityName
+          cityName="ММ"
+          isTransit={false}
+        />,
+      },
+    ],
+    "count": <DistributorBadges
+      distributors={
+        [
+          {
+            "code": "smkt",
+          },
+          {
+            "code": "mm",
+          },
+        ]
+      }
+    />,
+    "id": "3c44397d-3131-411a-b829-c86b0123a497_",
+    "title": <DistributionCenterCityName
+      cityName="Пермь"
+      isTransit={false}
+    />,
+  },
+  {
+    "children": [],
+    "count": <DistributorBadges
+      distributors={
+        [
+          {
+            "code": "smkt",
+          },
+        ]
+      }
+    />,
+    "id": "ca4c2d33-ab60-4e18-aa0c-65a97c644467_",
+    "title": <DistributionCenterCityName
+      cityName="Ростов-на-Дону"
+      isTransit={false}
+    />,
+  },
+  {
+    "children": [],
+    "count": <DistributorBadges
+      distributors={
+        [
+          {
+            "code": "smkt",
+          },
+        ]
+      }
+    />,
+    "id": "f5298c15-18b0-4139-a28e-3cc89c8208b8_",
+    "title": <DistributionCenterCityName
+      cityName="Уфа"
+      isTransit={false}
+    />,
+  },
+  {
+    "children": [
+      {
+        "children": [],
+        "id": "c4bbd943-52ca-4c43-a1e8-6910f264d3cd",
+        "title": <DistributionCenterCityName
+          cityName="СМКТ"
+          isTransit={false}
+        />,
+      },
+      {
+        "children": [
+          {
+            "id": "e7763fc8-3aeb-483e-ba2a-9beb0097de76_children",
+            "title": "Вся география покрытия РЦ ММ",
+          },
+        ],
+        "id": "e7763fc8-3aeb-483e-ba2a-9beb0097de76",
+        "title": <DistributionCenterCityName
+          cityName="ММ"
+          isTransit={false}
+        />,
+      },
+    ],
+    "count": <DistributorBadges
+      distributors={
+        [
+          {
+            "code": "smkt",
+          },
+          {
+            "code": "mm",
+          },
+        ]
+      }
+    />,
+    "id": "28de60a6-3e20-4a3a-b3b0-8b6444bc4908_",
+    "title": <DistributionCenterCityName
+      cityName="Энгельс"
+      isTransit={false}
+    />,
+  },
+]
+`;

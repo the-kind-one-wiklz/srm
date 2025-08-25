@@ -1,0 +1,13 @@
+query getDownloadTasks {
+  srmDownloadTasks {
+    pageInfo {
+      ...pageInfo
+    }
+    totalCount
+    edges {
+      node {
+        ...downloadTask
+      }
+    }
+  }
+}

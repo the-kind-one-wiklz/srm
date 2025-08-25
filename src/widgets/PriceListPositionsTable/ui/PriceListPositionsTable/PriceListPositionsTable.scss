@@ -1,0 +1,9 @@
+.DeletedRow {
+  :global .main-table__cell {
+    color: var(--nt_Grey_600);
+  }
+}
+
+.TableToolbar {
+  padding-right: var(--space_24);
+}

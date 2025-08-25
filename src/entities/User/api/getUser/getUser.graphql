@@ -1,0 +1,19 @@
+fragment getUser on SrmExtendedUser {
+  id
+  email
+  firstName
+  middleName
+  lastName
+  roleCode
+  statusCode
+  productCategories {
+    id
+    name
+  }
+}
+
+query getUser($id: UUID!) {
+  srmUser(id: $id) {
+    ...getUser
+  }
+}

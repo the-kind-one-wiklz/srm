@@ -1,0 +1,18 @@
+query getPriceLists(
+  $first: Int
+  $after: String
+  $sortBy: SrmSortByPriceListsInput
+  $filterSet: SrmPriceListsFilterSetInput!
+) {
+  srmPriceLists(first: $first, after: $after, sortBy: $sortBy, filterSet: $filterSet) {
+    pageInfo {
+      ...pageInfo
+    }
+    totalCount
+    edges {
+      node {
+        ...priceList
+      }
+    }
+  }
+}

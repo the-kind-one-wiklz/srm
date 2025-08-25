@@ -1,0 +1,18 @@
+query getPriceListPositions($after: String, $first: Int, $priceListId: UUID!, $searchQuery: String) {
+  priceListPositions: srmPriceListPrices(
+    after: $after
+    first: $first
+    priceListId: $priceListId
+    searchQuery: $searchQuery
+  ) {
+    pageInfo {
+      ...pageInfo
+    }
+    totalCount
+    edges {
+      node {
+        ...priceListPosition
+      }
+    }
+  }
+}

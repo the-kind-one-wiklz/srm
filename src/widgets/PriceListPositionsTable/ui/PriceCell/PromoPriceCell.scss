@@ -1,0 +1,26 @@
+.InfoIcon {
+  color: var(--nt_Grey_600);
+}
+
+.TooltipContent {
+  max-height: 6.25rem;
+}
+
+.List {
+  padding-left: 0.5rem;
+}
+.ListItem {
+  display: flex;
+  align-items: center;
+  &::before {
+    position: relative;
+    top: -1px;
+    display: block;
+    width: 3px;
+    height: 3px;
+    margin-right: 0.5rem;
+    content: "";
+    background-color: var(--pr_White);
+    border-radius: 3px;
+  }
+}

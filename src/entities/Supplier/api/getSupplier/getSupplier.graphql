@@ -1,0 +1,32 @@
+fragment getSupplier on SrmSupplier {
+  legalName
+  name
+  id
+  kpp
+  enterpriseNumber
+  legalAddress
+  edoFrom
+  ediFrom
+  categoryManager {
+    id
+    firstName
+    lastName
+  }
+  productCategories {
+    name
+  }
+  isManualPriceListsImportForbidden
+}
+
+query getSupplier($ids: [UUID!], $withActiveContracts: Boolean!) {
+  srmSuppliers(filterSet: { ids: $ids }) {
+    edges {
+      node {
+        ...getSupplier
+      }
+    }
+  }
+  srmContracts(first: 10, filterSet: { supplierIds: $ids, status: ["active"] }) @include(if: $withActiveContracts) {
+    totalCount
+  }
+}

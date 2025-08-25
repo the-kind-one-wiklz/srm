@@ -1,0 +1,21 @@
+fragment priceListIntersection on SrmPriceListIntersection {
+  contractId
+  priceList {
+    id
+    name
+  }
+}
+
+query getPriceListIntersections($after: String, $first: Int, $priceListId: UUID!) {
+  srmPriceListIntersections(after: $after, first: $first, priceListId: $priceListId) {
+    pageInfo {
+      ...pageInfo
+    }
+    totalCount
+    edges {
+      node {
+        ...priceListIntersection
+      }
+    }
+  }
+}

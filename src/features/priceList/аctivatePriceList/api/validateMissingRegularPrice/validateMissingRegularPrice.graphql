@@ -1,0 +1,5 @@
+query validateMissingRegularPrice($priceListId: UUID!) {
+  srmValidateMissingRegularPrice(priceListId: $priceListId) {
+    isValid
+  }
+}

@@ -1,0 +1,40 @@
+fragment priceListPosition on SrmPriceListPosition {
+  prices {
+    priceListPositionId
+    price
+    deletedAt
+    deletedBy {
+      ...user
+      ...systemUser
+    }
+    priceHistory {
+      createdAt
+      createdBy {
+        ...user
+        ...systemUser
+      }
+      typeCode
+      value
+    }
+    warnings {
+      code
+      data {
+        ... on SrmMissingRegularPriceData {
+          cities {
+            id
+            name
+            warehousesCount
+          }
+          deliverySchemaCode
+        }
+      }
+    }
+  }
+  product {
+    id
+    name
+    manufacturer {
+      name
+    }
+  }
+}

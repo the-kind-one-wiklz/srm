@@ -1,0 +1,18 @@
+fragment product on SrmProduct {
+  id
+  name
+}
+
+query SrmProducts($first: Int, $after: String, $searchQuery: String) {
+  srmProducts(first: $first, after: $after, searchQuery: $searchQuery) {
+    totalCount
+    pageInfo {
+      ...pageInfo
+    }
+    edges {
+      node {
+        ...product
+      }
+    }
+  }
+}

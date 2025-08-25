@@ -1,0 +1,34 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  annotations:
+    argocd/app-name: srm-client-web
+    goharbor.io/repository-slug: srm-client-web
+    gitlab.com/project-id: '1077'
+    jira/project-key: 'E018'
+    jira/component: srm-client-web
+    helm-folder: srm
+    testgroup: SRM-QA
+    developgroup: SRM-Frontend
+    allure-project-id: "144"
+  name: srm-client-web
+  description: Управление поставщиками
+  tags:
+    - react
+  links:
+    - url: https://gitlab.samokat.io/srm/srm-client-web
+      title: Репозиторий
+      icon: help
+    - url: https://space.samokat.ru/pages/viewpage.action?pageId=3700773441
+      title: Ветка продукта в confluence
+      icon: help
+    - url: https://kibana-spb.samokat.ru/goto/8d037f0ce0fd05700f3cc4c2b3af17ae
+      title: Логи
+      icon: dashboard
+spec:
+  type: service
+  lifecycle: production
+  owner: SRM-Frontend
+  system: srm
+  consumesApis:
+    - srm-api-gql-api

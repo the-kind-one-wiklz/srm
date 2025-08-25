@@ -1,0 +1,5 @@
+mutation exportSuppliersWithoutContacts($filterSet: SrmSuppliersFilterSetInput!) {
+  srmGenerateSuppliersWithoutContacts(filterSet: $filterSet) {
+    ...downloadTask
+  }
+}

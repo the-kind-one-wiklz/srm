@@ -1,0 +1,5 @@
+mutation SrmUpdateUser($id: UUID!, $userParams: SrmUpdateUserInput!) {
+  srmUpdateUser(id: $id, userParams: $userParams) {
+    ...getUser
+  }
+}

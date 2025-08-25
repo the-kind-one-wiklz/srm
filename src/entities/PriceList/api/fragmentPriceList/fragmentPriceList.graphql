@@ -1,0 +1,58 @@
+fragment priceList on SrmPriceList {
+  id
+  name
+  type
+  createdAt
+  createdBy {
+    ...user
+    ...systemUser
+  }
+  docCreatedAt
+  startDate
+  endDate
+  activationDate
+  isFutureDateActivation
+  hasGeoChanges
+  status
+  source
+  productCategories {
+    name
+  }
+  priceListsGeo {
+    deliverySchemaCode
+    cities {
+      id
+    }
+    darkstores {
+      id
+    }
+    distributionCenters {
+      dc {
+        ...distributionCenter
+      }
+      transitByDc {
+        id
+        dcCity {
+          id
+        }
+      }
+    }
+  }
+  warnings {
+    code
+    data {
+      ... on SrmForgottenActivation {
+        potentialActivationDate
+      }
+    }
+  }
+  statusHistory {
+    status
+    reason
+    createdAt
+    createdBy {
+      ...user
+      ...systemUser
+    }
+  }
+}

@@ -1,0 +1,5 @@
+mutation exportContracts($filterSet: SrmContractsFilterSetInput!) {
+  srmGenerateContracts(filterSet: $filterSet) {
+    ...downloadTask
+  }
+}

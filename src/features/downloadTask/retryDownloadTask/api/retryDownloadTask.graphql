@@ -1,0 +1,5 @@
+mutation retryDownloadTask($id: UUID!) {
+  srmRetryDownloadTask(id: $id) {
+    ...downloadTask
+  }
+}

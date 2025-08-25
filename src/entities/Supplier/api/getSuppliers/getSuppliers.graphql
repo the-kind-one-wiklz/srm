@@ -1,0 +1,26 @@
+fragment getSuppliers on SrmSupplier {
+  id
+  name
+  enterpriseNumber
+  categoryManager {
+    lastName
+    firstName
+  }
+  productCategories {
+    name
+  }
+}
+
+query getSuppliers($first: Int, $after: String, $filterSet: SrmSuppliersFilterSetInput!) {
+  srmSuppliers(first: $first, after: $after, filterSet: $filterSet) {
+    pageInfo {
+      ...pageInfo
+    }
+    totalCount
+    edges {
+      node {
+        ...getSuppliers
+      }
+    }
+  }
+}

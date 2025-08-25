@@ -1,0 +1,11 @@
+.IconContainer {
+  padding-left: var(--space_4);
+}
+
+.ReasonIcon {
+  cursor: pointer;
+
+  path {
+    fill: var(--nt_Grey_600);
+  }
+}

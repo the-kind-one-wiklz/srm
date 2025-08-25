@@ -1,0 +1,21 @@
+.Offsets {
+  padding: 0 var(--space_24) var(--space_16);
+}
+
+.AsideHeader {
+  padding-bottom: 0;
+}
+
+.Title {
+  overflow: hidden;
+  font-size: 1.5rem;
+  line-height: 1.875rem;
+}
+
+.NoShrink {
+  flex-shrink: 0;
+}
+
+.EndDateBlock {
+  width: auto;
+}

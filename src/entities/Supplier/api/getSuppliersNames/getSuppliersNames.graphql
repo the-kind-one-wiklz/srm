@@ -1,0 +1,18 @@
+fragment getSuppliersNames on SrmSupplier {
+  id
+  name
+}
+
+query getSuppliersNames($first: Int, $after: String, $srmSuppliersSearchQuery: String) {
+  srmSuppliers(first: $first, after: $after, filterSet: { searchQuery: $srmSuppliersSearchQuery }) {
+    pageInfo {
+      ...pageInfo
+    }
+    totalCount
+    edges {
+      node {
+        ...getSuppliersNames
+      }
+    }
+  }
+}

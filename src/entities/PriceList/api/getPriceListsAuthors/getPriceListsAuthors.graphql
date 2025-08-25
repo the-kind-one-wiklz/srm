@@ -1,0 +1,14 @@
+query getPriceListsAuthors($first: Int, $after: String, $searchQuery: String) {
+  srmPriceListsAuthors(first: $first, after: $after, searchQuery: $searchQuery) {
+    totalCount
+    pageInfo {
+      ...pageInfo
+    }
+    edges {
+      node {
+        ...user
+        ...systemUser
+      }
+    }
+  }
+}

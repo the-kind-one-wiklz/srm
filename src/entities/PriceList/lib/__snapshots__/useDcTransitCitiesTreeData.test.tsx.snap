@@ -1,0 +1,4178 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`useDcTransitCitiesTreeData режим просмотра возвращает правильную структуру дерева 1`] = `
+[
+  {
+    "children": [
+      {
+        "children": [
+          {
+            "id": "dd475a69-9903-4f6c-9f99-c3d7e2cdca14_c2f9f5c9-c557-4dfc-9cc2-20d982fe5e83",
+            "title": <TreeItem
+              isSecondary={false}
+            >
+              Альметьевск
+            </TreeItem>,
+          },
+          {
+            "id": "3c44397d-3131-411a-b829-c86b0123a497_c2f9f5c9-c557-4dfc-9cc2-20d982fe5e83",
+            "title": <TreeItem
+              isSecondary={false}
+            >
+              Пермь
+            </TreeItem>,
+          },
+        ],
+        "count": <DistributorBadges
+          distributors={
+            [
+              {
+                "code": "smkt",
+              },
+            ]
+          }
+        />,
+        "id": "dd475a69-9903-4f6c-9f99-c3d7e2cdca14_511e8115-471c-41fe-a557-c99e8f5015ce",
+        "isDisabled": false,
+        "state": undefined,
+        "title": <TreeItem>
+          <DistributionCenterCityName
+            cityName="Альметьевск"
+            isTransit={false}
+          />
+        </TreeItem>,
+      },
+      {
+        "children": [
+          {
+            "id": "e5bb67b5-42e8-47be-a700-1a67696d4321_3fad1d60-f951-4539-a48d-c648703dcd1c",
+            "title": <TreeItem
+              isSecondary={false}
+            >
+              Астрахань
+            </TreeItem>,
+          },
+          {
+            "id": "9d221c67-3579-4868-a3ec-69296c00df3a_3fad1d60-f951-4539-a48d-c648703dcd1c",
+            "title": <TreeItem
+              isSecondary={false}
+            >
+              Белгород
+            </TreeItem>,
+          },
+          {
+            "id": "511e8115-471c-41fe-a557-c99e8f5015ce_3fad1d60-f951-4539-a48d-c648703dcd1c",
+            "title": <TreeItem
+              isSecondary={false}
+            >
+              Липецк
+            </TreeItem>,
+          },
+        ],
+        "count": <DistributorBadges
+          distributors={
+            [
+              {
+                "code": "smkt",
+              },
+            ]
+          }
+        />,
+        "id": "e5bb67b5-42e8-47be-a700-1a67696d4321_511e8115-471c-41fe-a557-c99e8f5015ce",
+        "isDisabled": false,
+        "state": undefined,
+        "title": <TreeItem>
+          <DistributionCenterCityName
+            cityName="Астрахань"
+            isTransit={false}
+          />
+        </TreeItem>,
+      },
+    ],
+    "count": <DistributorBadges
+      distributors={
+        [
+          {
+            "code": "smkt",
+          },
+        ]
+      }
+    />,
+    "id": "511e8115-471c-41fe-a557-c99e8f5015ce",
+    "isDisabled": false,
+    "state": undefined,
+    "title": <DistributionCenterCityName
+      cityName="Липецк"
+      isTransit={true}
+    />,
+  },
+]
+`;
+
+exports[`useDcTransitCitiesTreeData режим редактирования возвращает правильную структуру дерева 1`] = `
+[
+  {
+    "children": [
+      {
+        "children": [
+          {
+            "id": "dd475a69-9903-4f6c-9f99-c3d7e2cdca14_c2f9f5c9-c557-4dfc-9cc2-20d982fe5e83",
+            "title": <TreeItem>
+              Альметьевск
+            </TreeItem>,
+          },
+          {
+            "id": "3c44397d-3131-411a-b829-c86b0123a497_c2f9f5c9-c557-4dfc-9cc2-20d982fe5e83",
+            "title": <TreeItem>
+              Пермь
+            </TreeItem>,
+          },
+        ],
+        "count": <DistributorBadges
+          distributors={
+            [
+              {
+                "code": "smkt",
+              },
+            ]
+          }
+        />,
+        "id": "dd475a69-9903-4f6c-9f99-c3d7e2cdca14_dd475a69-9903-4f6c-9f99-c3d7e2cdca14",
+        "isDisabled": true,
+        "state": "off",
+        "title": <TreeItem
+          subText="Выбран в РЦ транзит Липецк"
+        >
+          <DistributionCenterCityName
+            cityName="Альметьевск"
+            isTransit={false}
+          />
+        </TreeItem>,
+      },
+      {
+        "children": [
+          {
+            "id": "e5bb67b5-42e8-47be-a700-1a67696d4321_3fad1d60-f951-4539-a48d-c648703dcd1c",
+            "title": <TreeItem>
+              Астрахань
+            </TreeItem>,
+          },
+          {
+            "id": "9d221c67-3579-4868-a3ec-69296c00df3a_3fad1d60-f951-4539-a48d-c648703dcd1c",
+            "title": <TreeItem>
+              Белгород
+            </TreeItem>,
+          },
+          {
+            "id": "511e8115-471c-41fe-a557-c99e8f5015ce_3fad1d60-f951-4539-a48d-c648703dcd1c",
+            "title": <TreeItem>
+              Липецк
+            </TreeItem>,
+          },
+        ],
+        "count": <DistributorBadges
+          distributors={
+            [
+              {
+                "code": "smkt",
+              },
+            ]
+          }
+        />,
+        "id": "e5bb67b5-42e8-47be-a700-1a67696d4321_dd475a69-9903-4f6c-9f99-c3d7e2cdca14",
+        "isDisabled": true,
+        "state": "off",
+        "title": <TreeItem
+          subText="Выбран в РЦ транзит Липецк"
+        >
+          <DistributionCenterCityName
+            cityName="Астрахань"
+            isTransit={false}
+          />
+        </TreeItem>,
+      },
+      {
+        "children": [
+          {
+            "id": "e5bb67b5-42e8-47be-a700-1a67696d4321_ad61ebd8-fe36-46e6-8bc3-79863afa192c",
+            "title": <TreeItem>
+              Астрахань
+            </TreeItem>,
+          },
+          {
+            "id": "28db5875-6047-4681-8a36-2c2b65fbd4c9_ad61ebd8-fe36-46e6-8bc3-79863afa192c",
+            "title": <TreeItem>
+              Волгоград
+            </TreeItem>,
+          },
+          {
+            "id": "47383f26-d4aa-4704-8443-bdaecab4d385_ad61ebd8-fe36-46e6-8bc3-79863afa192c",
+            "title": <TreeItem>
+              Саратов
+            </TreeItem>,
+          },
+          {
+            "id": "28de60a6-3e20-4a3a-b3b0-8b6444bc4908_ad61ebd8-fe36-46e6-8bc3-79863afa192c",
+            "title": <TreeItem>
+              Энгельс
+            </TreeItem>,
+          },
+        ],
+        "count": <DistributorBadges
+          distributors={
+            [
+              {
+                "code": "smkt",
+              },
+            ]
+          }
+        />,
+        "id": "28db5875-6047-4681-8a36-2c2b65fbd4c9_dd475a69-9903-4f6c-9f99-c3d7e2cdca14",
+        "isDisabled": false,
+        "state": "off",
+        "title": <TreeItem>
+          <DistributionCenterCityName
+            cityName="Волгоград"
+            isTransit={false}
+          />
+        </TreeItem>,
+      },
+      {
+        "children": [
+          {
+            "id": "9d221c67-3579-4868-a3ec-69296c00df3a_59a4e0ab-0e1e-4d3d-89ef-7cc8faf41add",
+            "title": <TreeItem>
+              Белгород
+            </TreeItem>,
+          },
+          {
+            "id": "af32eab3-8a55-40db-abec-42c6fec4f008_59a4e0ab-0e1e-4d3d-89ef-7cc8faf41add",
+            "title": <TreeItem>
+              Воронеж
+            </TreeItem>,
+          },
+          {
+            "id": "511e8115-471c-41fe-a557-c99e8f5015ce_59a4e0ab-0e1e-4d3d-89ef-7cc8faf41add",
+            "title": <TreeItem>
+              Липецк
+            </TreeItem>,
+          },
+          {
+            "id": "721d57f0-89b9-48d0-873f-0d225130f08e_59a4e0ab-0e1e-4d3d-89ef-7cc8faf41add",
+            "title": <TreeItem>
+              Орел
+            </TreeItem>,
+          },
+          {
+            "id": "37cb910c-c41f-4824-b869-342f4ba2f92b_59a4e0ab-0e1e-4d3d-89ef-7cc8faf41add",
+            "title": <TreeItem>
+              Тамбов
+            </TreeItem>,
+          },
+        ],
+        "count": <DistributorBadges
+          distributors={
+            [
+              {
+                "code": "smkt",
+              },
+            ]
+          }
+        />,
+        "id": "af32eab3-8a55-40db-abec-42c6fec4f008_dd475a69-9903-4f6c-9f99-c3d7e2cdca14",
+        "isDisabled": false,
+        "state": "off",
+        "title": <TreeItem>
+          <DistributionCenterCityName
+            cityName="Воронеж"
+            isTransit={false}
+          />
+        </TreeItem>,
+      },
+      {
+        "children": [
+          {
+            "id": "a034bb18-a3e8-4f3b-a936-66ddb0ec0fc1_0f12986b-70e0-46ec-acef-d03385b3b17a",
+            "title": <TreeItem>
+              Екатеринбург
+            </TreeItem>,
+          },
+          {
+            "id": "4be0972a-7a10-4926-a85e-e8bf46dbd9cd_0f12986b-70e0-46ec-acef-d03385b3b17a",
+            "title": <TreeItem>
+              Нижний Тагил
+            </TreeItem>,
+          },
+          {
+            "id": "3c44397d-3131-411a-b829-c86b0123a497_0f12986b-70e0-46ec-acef-d03385b3b17a",
+            "title": <TreeItem>
+              Пермь
+            </TreeItem>,
+          },
+          {
+            "id": "83ac65e4-ecee-4196-a0ca-71e3d0e354e8_0f12986b-70e0-46ec-acef-d03385b3b17a",
+            "title": <TreeItem>
+              Тюмень
+            </TreeItem>,
+          },
+          {
+            "id": "19c0afed-b435-4c36-a47f-8a0a732fc374_0f12986b-70e0-46ec-acef-d03385b3b17a",
+            "title": <TreeItem>
+              Челябинск
+            </TreeItem>,
+          },
+        ],
+        "count": <DistributorBadges
+          distributors={
+            [
+              {
+                "code": "smkt",
+              },
+            ]
+          }
+        />,
+        "id": "a034bb18-a3e8-4f3b-a936-66ddb0ec0fc1_dd475a69-9903-4f6c-9f99-c3d7e2cdca14",
+        "isDisabled": false,
+        "state": "off",
+        "title": <TreeItem>
+          <DistributionCenterCityName
+            cityName="Екатеринбург"
+            isTransit={false}
+          />
+        </TreeItem>,
+      },
+      {
+        "children": [
+          {
+            "id": "dd475a69-9903-4f6c-9f99-c3d7e2cdca14_50602b32-ce73-4ed1-ad47-b2c79490815a",
+            "title": <TreeItem>
+              Альметьевск
+            </TreeItem>,
+          },
+          {
+            "id": "78ce4650-7bf4-4d75-aeff-cf8846c3e404_50602b32-ce73-4ed1-ad47-b2c79490815a",
+            "title": <TreeItem>
+              Казань
+            </TreeItem>,
+          },
+          {
+            "id": "4a5b6135-a52e-4bb8-9e54-0ede4ac35f17_50602b32-ce73-4ed1-ad47-b2c79490815a",
+            "title": <TreeItem>
+              Киров
+            </TreeItem>,
+          },
+          {
+            "id": "684b02c2-69d9-4843-9c08-e465414e7270_50602b32-ce73-4ed1-ad47-b2c79490815a",
+            "title": <TreeItem>
+              Набережные Челны
+            </TreeItem>,
+          },
+          {
+            "id": "76623012-5c35-4fb9-9b03-80a1af3c0b2c_50602b32-ce73-4ed1-ad47-b2c79490815a",
+            "title": <TreeItem>
+              Нижнекамск
+            </TreeItem>,
+          },
+          {
+            "id": "4d4c5cad-c14f-4cfd-9578-eb764cc35124_50602b32-ce73-4ed1-ad47-b2c79490815a",
+            "title": <TreeItem>
+              Новочебоксарск
+            </TreeItem>,
+          },
+          {
+            "id": "2d011966-99b7-4c6a-bf94-dfec9283e969_50602b32-ce73-4ed1-ad47-b2c79490815a",
+            "title": <TreeItem>
+              Чебоксары
+            </TreeItem>,
+          },
+        ],
+        "count": <DistributorBadges
+          distributors={
+            [
+              {
+                "code": "smkt",
+              },
+            ]
+          }
+        />,
+        "id": "78ce4650-7bf4-4d75-aeff-cf8846c3e404_dd475a69-9903-4f6c-9f99-c3d7e2cdca14",
+        "isDisabled": false,
+        "state": "off",
+        "title": <TreeItem>
+          <DistributionCenterCityName
+            cityName="Казань"
+            isTransit={false}
+          />
+        </TreeItem>,
+      },
+      {
+        "children": [
+          {
+            "id": "9753f709-b897-4c86-a5d5-bcdacf5677f5_b1dcbc6f-4f99-4c8c-90c3-5821a1de01a0",
+            "title": <TreeItem>
+              Москва
+            </TreeItem>,
+          },
+        ],
+        "count": <DistributorBadges
+          distributors={
+            [
+              {
+                "code": "smkt",
+              },
+            ]
+          }
+        />,
+        "id": "39b508ba-6f17-4784-ad90-e4fc6d0cbfd7_dd475a69-9903-4f6c-9f99-c3d7e2cdca14",
+        "isDisabled": true,
+        "state": "off",
+        "title": <TreeItem
+          subText="Выбран в РЦ транзит "
+        >
+          <DistributionCenterCityName
+            cityName="Коломна"
+            isTransit={false}
+          />
+        </TreeItem>,
+      },
+      {
+        "children": [
+          {
+            "id": "c4c73f13-a6fd-4362-a314-5e7e00f0c123_c622eeba-8b73-4881-b2bf-c18651c5074d",
+            "title": <TreeItem>
+              Краснодар
+            </TreeItem>,
+          },
+          {
+            "id": "a3e0f579-3ca4-4b56-8ab4-fe0ce71ee30c_c622eeba-8b73-4881-b2bf-c18651c5074d",
+            "title": <TreeItem>
+              Сочи
+            </TreeItem>,
+          },
+          {
+            "id": "254bb5af-19f7-4b60-a1d1-89581fd804c6_c622eeba-8b73-4881-b2bf-c18651c5074d",
+            "title": <TreeItem>
+              Ставрополь
+            </TreeItem>,
+          },
+        ],
+        "count": <DistributorBadges
+          distributors={
+            [
+              {
+                "code": "smkt",
+              },
+            ]
+          }
+        />,
+        "id": "c4c73f13-a6fd-4362-a314-5e7e00f0c123_dd475a69-9903-4f6c-9f99-c3d7e2cdca14",
+        "isDisabled": false,
+        "state": "off",
+        "title": <TreeItem>
+          <DistributionCenterCityName
+            cityName="Краснодар"
+            isTransit={false}
+          />
+        </TreeItem>,
+      },
+      {
+        "children": [
+          {
+            "id": "15c3651a-f708-41ea-acd1-ff182435d744_a48606d1-8295-4604-9035-826b837c0e5e",
+            "title": <TreeItem>
+              Красноярск
+            </TreeItem>,
+          },
+        ],
+        "count": <DistributorBadges
+          distributors={
+            [
+              {
+                "code": "smkt",
+              },
+            ]
+          }
+        />,
+        "id": "15c3651a-f708-41ea-acd1-ff182435d744_dd475a69-9903-4f6c-9f99-c3d7e2cdca14",
+        "isDisabled": false,
+        "state": "off",
+        "title": <TreeItem>
+          <DistributionCenterCityName
+            cityName="Красноярск"
+            isTransit={false}
+          />
+        </TreeItem>,
+      },
+      {
+        "children": [
+          {
+            "id": "0dc43ef2-c743-4c62-8b2a-f90743d02e9a_00409333-aa85-45b1-a1a4-f3f07c0fff1b",
+            "title": <TreeItem>
+              Брянск
+            </TreeItem>,
+          },
+          {
+            "id": "266cab21-f075-41e7-bdb1-3ebedc49a1f3_00409333-aa85-45b1-a1a4-f3f07c0fff1b",
+            "title": <TreeItem>
+              Калуга
+            </TreeItem>,
+          },
+          {
+            "id": "39b508ba-6f17-4784-ad90-e4fc6d0cbfd7_00409333-aa85-45b1-a1a4-f3f07c0fff1b",
+            "title": <TreeItem>
+              Коломна
+            </TreeItem>,
+          },
+          {
+            "id": "3162fe29-543c-4f1b-aaaa-08140a6f7916_00409333-aa85-45b1-a1a4-f3f07c0fff1b",
+            "title": <TreeItem>
+              Кременчуг-Константиновское
+            </TreeItem>,
+          },
+          {
+            "id": "9753f709-b897-4c86-a5d5-bcdacf5677f5_00409333-aa85-45b1-a1a4-f3f07c0fff1b",
+            "title": <TreeItem>
+              Москва
+            </TreeItem>,
+          },
+          {
+            "id": "f917f6d1-3e66-4d12-a5ca-381048d9c6a7_00409333-aa85-45b1-a1a4-f3f07c0fff1b",
+            "title": <TreeItem>
+              Ногинск
+            </TreeItem>,
+          },
+          {
+            "id": "82c32426-982a-4654-92ec-f1cbd6be9d45_00409333-aa85-45b1-a1a4-f3f07c0fff1b",
+            "title": <TreeItem>
+              Рязань
+            </TreeItem>,
+          },
+          {
+            "id": "d798d33f-00ee-4941-9f46-f5f4b84f810b_00409333-aa85-45b1-a1a4-f3f07c0fff1b",
+            "title": <TreeItem>
+              Смоленск
+            </TreeItem>,
+          },
+          {
+            "id": "199750fb-1ed2-444e-bc10-0c85f2ac81ff_00409333-aa85-45b1-a1a4-f3f07c0fff1b",
+            "title": <TreeItem>
+              Тверь
+            </TreeItem>,
+          },
+          {
+            "id": "cded4eb3-3c3e-4dd6-9776-3f726c3b98fa_00409333-aa85-45b1-a1a4-f3f07c0fff1b",
+            "title": <TreeItem>
+              Тула
+            </TreeItem>,
+          },
+        ],
+        "count": <DistributorBadges
+          distributors={
+            [
+              {
+                "code": "smkt",
+              },
+            ]
+          }
+        />,
+        "id": "9753f709-b897-4c86-a5d5-bcdacf5677f5_dd475a69-9903-4f6c-9f99-c3d7e2cdca14",
+        "isDisabled": false,
+        "state": "off",
+        "title": <TreeItem>
+          <DistributionCenterCityName
+            cityName="Москва"
+            isTransit={false}
+          />
+        </TreeItem>,
+      },
+      {
+        "children": [
+          {
+            "id": "34fe8aff-2870-41c3-93a9-e8a189bfc49b_f7dd63ed-01e9-4c18-8354-a4ac6ec661da",
+            "title": <TreeItem>
+              Владимир
+            </TreeItem>,
+          },
+          {
+            "id": "11162ab1-6c69-4b88-a009-cb8a3114641c_f7dd63ed-01e9-4c18-8354-a4ac6ec661da",
+            "title": <TreeItem>
+              Нижний Новгород
+            </TreeItem>,
+          },
+          {
+            "id": "2558cf68-487d-4a11-82d7-9d164fb45dd9_f7dd63ed-01e9-4c18-8354-a4ac6ec661da",
+            "title": <TreeItem>
+              Саранск
+            </TreeItem>,
+          },
+        ],
+        "count": <DistributorBadges
+          distributors={
+            [
+              {
+                "code": "smkt",
+              },
+            ]
+          }
+        />,
+        "id": "11162ab1-6c69-4b88-a009-cb8a3114641c_dd475a69-9903-4f6c-9f99-c3d7e2cdca14",
+        "isDisabled": false,
+        "state": "off",
+        "title": <TreeItem>
+          <DistributionCenterCityName
+            cityName="Нижний Новгород"
+            isTransit={false}
+          />
+        </TreeItem>,
+      },
+      {
+        "children": [
+          {
+            "id": "da1a9dae-f7c5-41fb-98dd-162037ddb866_a3abcb4d-b094-420f-bb7f-002949600a6c",
+            "title": <TreeItem>
+              Барнаул
+            </TreeItem>,
+          },
+          {
+            "id": "f7ff4482-01cb-49d9-8318-e0af4dcddb36_a3abcb4d-b094-420f-bb7f-002949600a6c",
+            "title": <TreeItem>
+              Кемерово
+            </TreeItem>,
+          },
+          {
+            "id": "ce13bf30-bc23-441c-be47-fd2c5e04f1ef_a3abcb4d-b094-420f-bb7f-002949600a6c",
+            "title": <TreeItem>
+              Новокузнецк
+            </TreeItem>,
+          },
+          {
+            "id": "ae37238f-9342-4607-baac-787dccb29bff_a3abcb4d-b094-420f-bb7f-002949600a6c",
+            "title": <TreeItem>
+              Новосибирск
+            </TreeItem>,
+          },
+          {
+            "id": "d6b70206-796b-496d-88d0-2ca894658ff8_a3abcb4d-b094-420f-bb7f-002949600a6c",
+            "title": <TreeItem>
+              Омск
+            </TreeItem>,
+          },
+          {
+            "id": "e494c631-3007-48d6-add5-9d8479bfd754_a3abcb4d-b094-420f-bb7f-002949600a6c",
+            "title": <TreeItem>
+              Томск
+            </TreeItem>,
+          },
+        ],
+        "count": <DistributorBadges
+          distributors={
+            [
+              {
+                "code": "smkt",
+              },
+            ]
+          }
+        />,
+        "id": "ae37238f-9342-4607-baac-787dccb29bff_dd475a69-9903-4f6c-9f99-c3d7e2cdca14",
+        "isDisabled": false,
+        "state": "off",
+        "title": <TreeItem>
+          <DistributionCenterCityName
+            cityName="Новосибирск"
+            isTransit={false}
+          />
+        </TreeItem>,
+      },
+      {
+        "children": [
+          {
+            "id": "ca4c2d33-ab60-4e18-aa0c-65a97c644467_4a2f1cca-9ff1-4efe-8cb4-be8844a6d612",
+            "title": <TreeItem>
+              Ростов-на-Дону
+            </TreeItem>,
+          },
+          {
+            "id": "66cb258c-ec7a-4fe1-93d7-e8df112bacf0_4a2f1cca-9ff1-4efe-8cb4-be8844a6d612",
+            "title": <TreeItem>
+              Таганрог
+            </TreeItem>,
+          },
+        ],
+        "count": <DistributorBadges
+          distributors={
+            [
+              {
+                "code": "smkt",
+              },
+            ]
+          }
+        />,
+        "id": "ca4c2d33-ab60-4e18-aa0c-65a97c644467_dd475a69-9903-4f6c-9f99-c3d7e2cdca14",
+        "isDisabled": false,
+        "state": "off",
+        "title": <TreeItem>
+          <DistributionCenterCityName
+            cityName="Ростов-на-Дону"
+            isTransit={false}
+          />
+        </TreeItem>,
+      },
+      {
+        "children": [
+          {
+            "id": "f2beb6a4-9e54-4e96-bd28-3011bad246f2_7122110d-1710-475c-9b51-9387135fef85",
+            "title": <TreeItem>
+              Пенза
+            </TreeItem>,
+          },
+          {
+            "id": "600fe4f2-8ee8-46ac-9d3d-7b904bad7d2d_7122110d-1710-475c-9b51-9387135fef85",
+            "title": <TreeItem>
+              Самара
+            </TreeItem>,
+          },
+          {
+            "id": "f86fe2c5-8f5e-418e-98f4-956e3d85df4b_7122110d-1710-475c-9b51-9387135fef85",
+            "title": <TreeItem>
+              Тольятти
+            </TreeItem>,
+          },
+          {
+            "id": "f3a43361-a0a8-4537-82a1-69c8c25a5c11_7122110d-1710-475c-9b51-9387135fef85",
+            "title": <TreeItem>
+              Ульяновск
+            </TreeItem>,
+          },
+        ],
+        "count": <DistributorBadges
+          distributors={
+            [
+              {
+                "code": "smkt",
+              },
+            ]
+          }
+        />,
+        "id": "600fe4f2-8ee8-46ac-9d3d-7b904bad7d2d_dd475a69-9903-4f6c-9f99-c3d7e2cdca14",
+        "isDisabled": false,
+        "state": "off",
+        "title": <TreeItem>
+          <DistributionCenterCityName
+            cityName="Самара"
+            isTransit={false}
+          />
+        </TreeItem>,
+      },
+      {
+        "children": [
+          {
+            "id": "37e0b76a-e2cd-4d67-8838-380cd6bc4f1b_6e555417-68b5-426a-ae81-af525bfb4659",
+            "title": <TreeItem>
+              Великий Новгород
+            </TreeItem>,
+          },
+          {
+            "id": "efd31898-7035-40e4-87c1-19f53ccfef72_6e555417-68b5-426a-ae81-af525bfb4659",
+            "title": <TreeItem>
+              Санкт-Петербург
+            </TreeItem>,
+          },
+        ],
+        "count": <DistributorBadges
+          distributors={
+            [
+              {
+                "code": "smkt",
+              },
+            ]
+          }
+        />,
+        "id": "efd31898-7035-40e4-87c1-19f53ccfef72_dd475a69-9903-4f6c-9f99-c3d7e2cdca14",
+        "isDisabled": false,
+        "state": "off",
+        "title": <TreeItem>
+          <DistributionCenterCityName
+            cityName="Санкт-Петербург"
+            isTransit={false}
+          />
+        </TreeItem>,
+      },
+      {
+        "children": [
+          {
+            "id": "c0085a2d-8eb0-41d6-9343-a948e03f3fbd_262aa3c5-c182-4fbc-bb00-a82613bf5f8c",
+            "title": <TreeItem>
+              Ижевск
+            </TreeItem>,
+          },
+          {
+            "id": "c2f9f5c9-c557-4dfc-9cc2-20d982fe5e82_262aa3c5-c182-4fbc-bb00-a82613bf5f8c",
+            "title": <TreeItem>
+              Магнитогорск
+            </TreeItem>,
+          },
+          {
+            "id": "95c4301b-b862-4c7b-ae0e-bede59ab9ae4_262aa3c5-c182-4fbc-bb00-a82613bf5f8c",
+            "title": <TreeItem>
+              Оренбург
+            </TreeItem>,
+          },
+          {
+            "id": "8419c7dd-93cc-432c-8211-5939b0eab3e0_262aa3c5-c182-4fbc-bb00-a82613bf5f8c",
+            "title": <TreeItem>
+              Стерлитамак
+            </TreeItem>,
+          },
+          {
+            "id": "f5298c15-18b0-4139-a28e-3cc89c8208b8_262aa3c5-c182-4fbc-bb00-a82613bf5f8c",
+            "title": <TreeItem>
+              Уфа
+            </TreeItem>,
+          },
+        ],
+        "count": <DistributorBadges
+          distributors={
+            [
+              {
+                "code": "smkt",
+              },
+            ]
+          }
+        />,
+        "id": "f5298c15-18b0-4139-a28e-3cc89c8208b8_dd475a69-9903-4f6c-9f99-c3d7e2cdca14",
+        "isDisabled": false,
+        "state": "off",
+        "title": <TreeItem>
+          <DistributionCenterCityName
+            cityName="Уфа"
+            isTransit={false}
+          />
+        </TreeItem>,
+      },
+      {
+        "children": [
+          {
+            "id": "98ab2468-6754-41dd-a52b-1be050419f46_6b39c2ff-1180-4af3-aee6-574e56b50e75",
+            "title": <TreeItem>
+              Вологда
+            </TreeItem>,
+          },
+          {
+            "id": "8618f553-e48e-40e0-bc11-e4d75b2e29c8_6b39c2ff-1180-4af3-aee6-574e56b50e75",
+            "title": <TreeItem>
+              Иваново
+            </TreeItem>,
+          },
+          {
+            "id": "21ab3606-5524-42e7-89c6-32dc63ceea0b_6b39c2ff-1180-4af3-aee6-574e56b50e75",
+            "title": <TreeItem>
+              Череповец
+            </TreeItem>,
+          },
+          {
+            "id": "75a0f3db-60f6-48bd-9a44-f808c7a79aea_6b39c2ff-1180-4af3-aee6-574e56b50e75",
+            "title": <TreeItem>
+              Ярославль
+            </TreeItem>,
+          },
+        ],
+        "count": <DistributorBadges
+          distributors={
+            [
+              {
+                "code": "smkt",
+              },
+            ]
+          }
+        />,
+        "id": "75a0f3db-60f6-48bd-9a44-f808c7a79aea_dd475a69-9903-4f6c-9f99-c3d7e2cdca14",
+        "isDisabled": false,
+        "state": "off",
+        "title": <TreeItem>
+          <DistributionCenterCityName
+            cityName="Ярославль"
+            isTransit={false}
+          />
+        </TreeItem>,
+      },
+    ],
+    "count": <DistributorBadges
+      distributors={
+        [
+          {
+            "code": "smkt",
+          },
+        ]
+      }
+    />,
+    "id": "dd475a69-9903-4f6c-9f99-c3d7e2cdca14",
+    "isDisabled": false,
+    "state": "off",
+    "title": <DistributionCenterCityName
+      cityName="Альметьевск"
+      isTransit={true}
+    />,
+  },
+  {
+    "children": [
+      {
+        "children": [
+          {
+            "id": "dd475a69-9903-4f6c-9f99-c3d7e2cdca14_c2f9f5c9-c557-4dfc-9cc2-20d982fe5e83",
+            "title": <TreeItem>
+              Альметьевск
+            </TreeItem>,
+          },
+          {
+            "id": "3c44397d-3131-411a-b829-c86b0123a497_c2f9f5c9-c557-4dfc-9cc2-20d982fe5e83",
+            "title": <TreeItem>
+              Пермь
+            </TreeItem>,
+          },
+        ],
+        "count": <DistributorBadges
+          distributors={
+            [
+              {
+                "code": "smkt",
+              },
+            ]
+          }
+        />,
+        "id": "dd475a69-9903-4f6c-9f99-c3d7e2cdca14_a034bb18-a3e8-4f3b-a936-66ddb0ec0fc1",
+        "isDisabled": true,
+        "state": "off",
+        "title": <TreeItem
+          subText="Выбран в РЦ транзит Липецк"
+        >
+          <DistributionCenterCityName
+            cityName="Альметьевск"
+            isTransit={false}
+          />
+        </TreeItem>,
+      },
+      {
+        "children": [
+          {
+            "id": "e5bb67b5-42e8-47be-a700-1a67696d4321_3fad1d60-f951-4539-a48d-c648703dcd1c",
+            "title": <TreeItem>
+              Астрахань
+            </TreeItem>,
+          },
+          {
+            "id": "9d221c67-3579-4868-a3ec-69296c00df3a_3fad1d60-f951-4539-a48d-c648703dcd1c",
+            "title": <TreeItem>
+              Белгород
+            </TreeItem>,
+          },
+          {
+            "id": "511e8115-471c-41fe-a557-c99e8f5015ce_3fad1d60-f951-4539-a48d-c648703dcd1c",
+            "title": <TreeItem>
+              Липецк
+            </TreeItem>,
+          },
+        ],
+        "count": <DistributorBadges
+          distributors={
+            [
+              {
+                "code": "smkt",
+              },
+            ]
+          }
+        />,
+        "id": "e5bb67b5-42e8-47be-a700-1a67696d4321_a034bb18-a3e8-4f3b-a936-66ddb0ec0fc1",
+        "isDisabled": true,
+        "state": "off",
+        "title": <TreeItem
+          subText="Выбран в РЦ транзит Липецк"
+        >
+          <DistributionCenterCityName
+            cityName="Астрахань"
+            isTransit={false}
+          />
+        </TreeItem>,
+      },
+      {
+        "children": [
+          {
+            "id": "e5bb67b5-42e8-47be-a700-1a67696d4321_ad61ebd8-fe36-46e6-8bc3-79863afa192c",
+            "title": <TreeItem>
+              Астрахань
+            </TreeItem>,
+          },
+          {
+            "id": "28db5875-6047-4681-8a36-2c2b65fbd4c9_ad61ebd8-fe36-46e6-8bc3-79863afa192c",
+            "title": <TreeItem>
+              Волгоград
+            </TreeItem>,
+          },
+          {
+            "id": "47383f26-d4aa-4704-8443-bdaecab4d385_ad61ebd8-fe36-46e6-8bc3-79863afa192c",
+            "title": <TreeItem>
+              Саратов
+            </TreeItem>,
+          },
+          {
+            "id": "28de60a6-3e20-4a3a-b3b0-8b6444bc4908_ad61ebd8-fe36-46e6-8bc3-79863afa192c",
+            "title": <TreeItem>
+              Энгельс
+            </TreeItem>,
+          },
+        ],
+        "count": <DistributorBadges
+          distributors={
+            [
+              {
+                "code": "smkt",
+              },
+            ]
+          }
+        />,
+        "id": "28db5875-6047-4681-8a36-2c2b65fbd4c9_a034bb18-a3e8-4f3b-a936-66ddb0ec0fc1",
+        "isDisabled": false,
+        "state": "off",
+        "title": <TreeItem>
+          <DistributionCenterCityName
+            cityName="Волгоград"
+            isTransit={false}
+          />
+        </TreeItem>,
+      },
+      {
+        "children": [
+          {
+            "id": "9d221c67-3579-4868-a3ec-69296c00df3a_59a4e0ab-0e1e-4d3d-89ef-7cc8faf41add",
+            "title": <TreeItem>
+              Белгород
+            </TreeItem>,
+          },
+          {
+            "id": "af32eab3-8a55-40db-abec-42c6fec4f008_59a4e0ab-0e1e-4d3d-89ef-7cc8faf41add",
+            "title": <TreeItem>
+              Воронеж
+            </TreeItem>,
+          },
+          {
+            "id": "511e8115-471c-41fe-a557-c99e8f5015ce_59a4e0ab-0e1e-4d3d-89ef-7cc8faf41add",
+            "title": <TreeItem>
+              Липецк
+            </TreeItem>,
+          },
+          {
+            "id": "721d57f0-89b9-48d0-873f-0d225130f08e_59a4e0ab-0e1e-4d3d-89ef-7cc8faf41add",
+            "title": <TreeItem>
+              Орел
+            </TreeItem>,
+          },
+          {
+            "id": "37cb910c-c41f-4824-b869-342f4ba2f92b_59a4e0ab-0e1e-4d3d-89ef-7cc8faf41add",
+            "title": <TreeItem>
+              Тамбов
+            </TreeItem>,
+          },
+        ],
+        "count": <DistributorBadges
+          distributors={
+            [
+              {
+                "code": "smkt",
+              },
+            ]
+          }
+        />,
+        "id": "af32eab3-8a55-40db-abec-42c6fec4f008_a034bb18-a3e8-4f3b-a936-66ddb0ec0fc1",
+        "isDisabled": false,
+        "state": "off",
+        "title": <TreeItem>
+          <DistributionCenterCityName
+            cityName="Воронеж"
+            isTransit={false}
+          />
+        </TreeItem>,
+      },
+      {
+        "children": [
+          {
+            "id": "a034bb18-a3e8-4f3b-a936-66ddb0ec0fc1_0f12986b-70e0-46ec-acef-d03385b3b17a",
+            "title": <TreeItem>
+              Екатеринбург
+            </TreeItem>,
+          },
+          {
+            "id": "4be0972a-7a10-4926-a85e-e8bf46dbd9cd_0f12986b-70e0-46ec-acef-d03385b3b17a",
+            "title": <TreeItem>
+              Нижний Тагил
+            </TreeItem>,
+          },
+          {
+            "id": "3c44397d-3131-411a-b829-c86b0123a497_0f12986b-70e0-46ec-acef-d03385b3b17a",
+            "title": <TreeItem>
+              Пермь
+            </TreeItem>,
+          },
+          {
+            "id": "83ac65e4-ecee-4196-a0ca-71e3d0e354e8_0f12986b-70e0-46ec-acef-d03385b3b17a",
+            "title": <TreeItem>
+              Тюмень
+            </TreeItem>,
+          },
+          {
+            "id": "19c0afed-b435-4c36-a47f-8a0a732fc374_0f12986b-70e0-46ec-acef-d03385b3b17a",
+            "title": <TreeItem>
+              Челябинск
+            </TreeItem>,
+          },
+        ],
+        "count": <DistributorBadges
+          distributors={
+            [
+              {
+                "code": "smkt",
+              },
+            ]
+          }
+        />,
+        "id": "a034bb18-a3e8-4f3b-a936-66ddb0ec0fc1_a034bb18-a3e8-4f3b-a936-66ddb0ec0fc1",
+        "isDisabled": false,
+        "state": "off",
+        "title": <TreeItem>
+          <DistributionCenterCityName
+            cityName="Екатеринбург"
+            isTransit={false}
+          />
+        </TreeItem>,
+      },
+      {
+        "children": [
+          {
+            "id": "dd475a69-9903-4f6c-9f99-c3d7e2cdca14_50602b32-ce73-4ed1-ad47-b2c79490815a",
+            "title": <TreeItem>
+              Альметьевск
+            </TreeItem>,
+          },
+          {
+            "id": "78ce4650-7bf4-4d75-aeff-cf8846c3e404_50602b32-ce73-4ed1-ad47-b2c79490815a",
+            "title": <TreeItem>
+              Казань
+            </TreeItem>,
+          },
+          {
+            "id": "4a5b6135-a52e-4bb8-9e54-0ede4ac35f17_50602b32-ce73-4ed1-ad47-b2c79490815a",
+            "title": <TreeItem>
+              Киров
+            </TreeItem>,
+          },
+          {
+            "id": "684b02c2-69d9-4843-9c08-e465414e7270_50602b32-ce73-4ed1-ad47-b2c79490815a",
+            "title": <TreeItem>
+              Набережные Челны
+            </TreeItem>,
+          },
+          {
+            "id": "76623012-5c35-4fb9-9b03-80a1af3c0b2c_50602b32-ce73-4ed1-ad47-b2c79490815a",
+            "title": <TreeItem>
+              Нижнекамск
+            </TreeItem>,
+          },
+          {
+            "id": "4d4c5cad-c14f-4cfd-9578-eb764cc35124_50602b32-ce73-4ed1-ad47-b2c79490815a",
+            "title": <TreeItem>
+              Новочебоксарск
+            </TreeItem>,
+          },
+          {
+            "id": "2d011966-99b7-4c6a-bf94-dfec9283e969_50602b32-ce73-4ed1-ad47-b2c79490815a",
+            "title": <TreeItem>
+              Чебоксары
+            </TreeItem>,
+          },
+        ],
+        "count": <DistributorBadges
+          distributors={
+            [
+              {
+                "code": "smkt",
+              },
+            ]
+          }
+        />,
+        "id": "78ce4650-7bf4-4d75-aeff-cf8846c3e404_a034bb18-a3e8-4f3b-a936-66ddb0ec0fc1",
+        "isDisabled": false,
+        "state": "off",
+        "title": <TreeItem>
+          <DistributionCenterCityName
+            cityName="Казань"
+            isTransit={false}
+          />
+        </TreeItem>,
+      },
+      {
+        "children": [
+          {
+            "id": "9753f709-b897-4c86-a5d5-bcdacf5677f5_b1dcbc6f-4f99-4c8c-90c3-5821a1de01a0",
+            "title": <TreeItem>
+              Москва
+            </TreeItem>,
+          },
+        ],
+        "count": <DistributorBadges
+          distributors={
+            [
+              {
+                "code": "smkt",
+              },
+            ]
+          }
+        />,
+        "id": "39b508ba-6f17-4784-ad90-e4fc6d0cbfd7_a034bb18-a3e8-4f3b-a936-66ddb0ec0fc1",
+        "isDisabled": true,
+        "state": "off",
+        "title": <TreeItem
+          subText="Выбран в РЦ транзит "
+        >
+          <DistributionCenterCityName
+            cityName="Коломна"
+            isTransit={false}
+          />
+        </TreeItem>,
+      },
+      {
+        "children": [
+          {
+            "id": "c4c73f13-a6fd-4362-a314-5e7e00f0c123_c622eeba-8b73-4881-b2bf-c18651c5074d",
+            "title": <TreeItem>
+              Краснодар
+            </TreeItem>,
+          },
+          {
+            "id": "a3e0f579-3ca4-4b56-8ab4-fe0ce71ee30c_c622eeba-8b73-4881-b2bf-c18651c5074d",
+            "title": <TreeItem>
+              Сочи
+            </TreeItem>,
+          },
+          {
+            "id": "254bb5af-19f7-4b60-a1d1-89581fd804c6_c622eeba-8b73-4881-b2bf-c18651c5074d",
+            "title": <TreeItem>
+              Ставрополь
+            </TreeItem>,
+          },
+        ],
+        "count": <DistributorBadges
+          distributors={
+            [
+              {
+                "code": "smkt",
+              },
+            ]
+          }
+        />,
+        "id": "c4c73f13-a6fd-4362-a314-5e7e00f0c123_a034bb18-a3e8-4f3b-a936-66ddb0ec0fc1",
+        "isDisabled": false,
+        "state": "off",
+        "title": <TreeItem>
+          <DistributionCenterCityName
+            cityName="Краснодар"
+            isTransit={false}
+          />
+        </TreeItem>,
+      },
+      {
+        "children": [
+          {
+            "id": "15c3651a-f708-41ea-acd1-ff182435d744_a48606d1-8295-4604-9035-826b837c0e5e",
+            "title": <TreeItem>
+              Красноярск
+            </TreeItem>,
+          },
+        ],
+        "count": <DistributorBadges
+          distributors={
+            [
+              {
+                "code": "smkt",
+              },
+            ]
+          }
+        />,
+        "id": "15c3651a-f708-41ea-acd1-ff182435d744_a034bb18-a3e8-4f3b-a936-66ddb0ec0fc1",
+        "isDisabled": false,
+        "state": "off",
+        "title": <TreeItem>
+          <DistributionCenterCityName
+            cityName="Красноярск"
+            isTransit={false}
+          />
+        </TreeItem>,
+      },
+      {
+        "children": [
+          {
+            "id": "0dc43ef2-c743-4c62-8b2a-f90743d02e9a_00409333-aa85-45b1-a1a4-f3f07c0fff1b",
+            "title": <TreeItem>
+              Брянск
+            </TreeItem>,
+          },
+          {
+            "id": "266cab21-f075-41e7-bdb1-3ebedc49a1f3_00409333-aa85-45b1-a1a4-f3f07c0fff1b",
+            "title": <TreeItem>
+              Калуга
+            </TreeItem>,
+          },
+          {
+            "id": "39b508ba-6f17-4784-ad90-e4fc6d0cbfd7_00409333-aa85-45b1-a1a4-f3f07c0fff1b",
+            "title": <TreeItem>
+              Коломна
+            </TreeItem>,
+          },
+          {
+            "id": "3162fe29-543c-4f1b-aaaa-08140a6f7916_00409333-aa85-45b1-a1a4-f3f07c0fff1b",
+            "title": <TreeItem>
+              Кременчуг-Константиновское
+            </TreeItem>,
+          },
+          {
+            "id": "9753f709-b897-4c86-a5d5-bcdacf5677f5_00409333-aa85-45b1-a1a4-f3f07c0fff1b",
+            "title": <TreeItem>
+              Москва
+            </TreeItem>,
+          },
+          {
+            "id": "f917f6d1-3e66-4d12-a5ca-381048d9c6a7_00409333-aa85-45b1-a1a4-f3f07c0fff1b",
+            "title": <TreeItem>
+              Ногинск
+            </TreeItem>,
+          },
+          {
+            "id": "82c32426-982a-4654-92ec-f1cbd6be9d45_00409333-aa85-45b1-a1a4-f3f07c0fff1b",
+            "title": <TreeItem>
+              Рязань
+            </TreeItem>,
+          },
+          {
+            "id": "d798d33f-00ee-4941-9f46-f5f4b84f810b_00409333-aa85-45b1-a1a4-f3f07c0fff1b",
+            "title": <TreeItem>
+              Смоленск
+            </TreeItem>,
+          },
+          {
+            "id": "199750fb-1ed2-444e-bc10-0c85f2ac81ff_00409333-aa85-45b1-a1a4-f3f07c0fff1b",
+            "title": <TreeItem>
+              Тверь
+            </TreeItem>,
+          },
+          {
+            "id": "cded4eb3-3c3e-4dd6-9776-3f726c3b98fa_00409333-aa85-45b1-a1a4-f3f07c0fff1b",
+            "title": <TreeItem>
+              Тула
+            </TreeItem>,
+          },
+        ],
+        "count": <DistributorBadges
+          distributors={
+            [
+              {
+                "code": "smkt",
+              },
+            ]
+          }
+        />,
+        "id": "9753f709-b897-4c86-a5d5-bcdacf5677f5_a034bb18-a3e8-4f3b-a936-66ddb0ec0fc1",
+        "isDisabled": false,
+        "state": "off",
+        "title": <TreeItem>
+          <DistributionCenterCityName
+            cityName="Москва"
+            isTransit={false}
+          />
+        </TreeItem>,
+      },
+      {
+        "children": [
+          {
+            "id": "34fe8aff-2870-41c3-93a9-e8a189bfc49b_f7dd63ed-01e9-4c18-8354-a4ac6ec661da",
+            "title": <TreeItem>
+              Владимир
+            </TreeItem>,
+          },
+          {
+            "id": "11162ab1-6c69-4b88-a009-cb8a3114641c_f7dd63ed-01e9-4c18-8354-a4ac6ec661da",
+            "title": <TreeItem>
+              Нижний Новгород
+            </TreeItem>,
+          },
+          {
+            "id": "2558cf68-487d-4a11-82d7-9d164fb45dd9_f7dd63ed-01e9-4c18-8354-a4ac6ec661da",
+            "title": <TreeItem>
+              Саранск
+            </TreeItem>,
+          },
+        ],
+        "count": <DistributorBadges
+          distributors={
+            [
+              {
+                "code": "smkt",
+              },
+            ]
+          }
+        />,
+        "id": "11162ab1-6c69-4b88-a009-cb8a3114641c_a034bb18-a3e8-4f3b-a936-66ddb0ec0fc1",
+        "isDisabled": false,
+        "state": "off",
+        "title": <TreeItem>
+          <DistributionCenterCityName
+            cityName="Нижний Новгород"
+            isTransit={false}
+          />
+        </TreeItem>,
+      },
+      {
+        "children": [
+          {
+            "id": "da1a9dae-f7c5-41fb-98dd-162037ddb866_a3abcb4d-b094-420f-bb7f-002949600a6c",
+            "title": <TreeItem>
+              Барнаул
+            </TreeItem>,
+          },
+          {
+            "id": "f7ff4482-01cb-49d9-8318-e0af4dcddb36_a3abcb4d-b094-420f-bb7f-002949600a6c",
+            "title": <TreeItem>
+              Кемерово
+            </TreeItem>,
+          },
+          {
+            "id": "ce13bf30-bc23-441c-be47-fd2c5e04f1ef_a3abcb4d-b094-420f-bb7f-002949600a6c",
+            "title": <TreeItem>
+              Новокузнецк
+            </TreeItem>,
+          },
+          {
+            "id": "ae37238f-9342-4607-baac-787dccb29bff_a3abcb4d-b094-420f-bb7f-002949600a6c",
+            "title": <TreeItem>
+              Новосибирск
+            </TreeItem>,
+          },
+          {
+            "id": "d6b70206-796b-496d-88d0-2ca894658ff8_a3abcb4d-b094-420f-bb7f-002949600a6c",
+            "title": <TreeItem>
+              Омск
+            </TreeItem>,
+          },
+          {
+            "id": "e494c631-3007-48d6-add5-9d8479bfd754_a3abcb4d-b094-420f-bb7f-002949600a6c",
+            "title": <TreeItem>
+              Томск
+            </TreeItem>,
+          },
+        ],
+        "count": <DistributorBadges
+          distributors={
+            [
+              {
+                "code": "smkt",
+              },
+            ]
+          }
+        />,
+        "id": "ae37238f-9342-4607-baac-787dccb29bff_a034bb18-a3e8-4f3b-a936-66ddb0ec0fc1",
+        "isDisabled": false,
+        "state": "off",
+        "title": <TreeItem>
+          <DistributionCenterCityName
+            cityName="Новосибирск"
+            isTransit={false}
+          />
+        </TreeItem>,
+      },
+      {
+        "children": [
+          {
+            "id": "ca4c2d33-ab60-4e18-aa0c-65a97c644467_4a2f1cca-9ff1-4efe-8cb4-be8844a6d612",
+            "title": <TreeItem>
+              Ростов-на-Дону
+            </TreeItem>,
+          },
+          {
+            "id": "66cb258c-ec7a-4fe1-93d7-e8df112bacf0_4a2f1cca-9ff1-4efe-8cb4-be8844a6d612",
+            "title": <TreeItem>
+              Таганрог
+            </TreeItem>,
+          },
+        ],
+        "count": <DistributorBadges
+          distributors={
+            [
+              {
+                "code": "smkt",
+              },
+            ]
+          }
+        />,
+        "id": "ca4c2d33-ab60-4e18-aa0c-65a97c644467_a034bb18-a3e8-4f3b-a936-66ddb0ec0fc1",
+        "isDisabled": false,
+        "state": "off",
+        "title": <TreeItem>
+          <DistributionCenterCityName
+            cityName="Ростов-на-Дону"
+            isTransit={false}
+          />
+        </TreeItem>,
+      },
+      {
+        "children": [
+          {
+            "id": "f2beb6a4-9e54-4e96-bd28-3011bad246f2_7122110d-1710-475c-9b51-9387135fef85",
+            "title": <TreeItem>
+              Пенза
+            </TreeItem>,
+          },
+          {
+            "id": "600fe4f2-8ee8-46ac-9d3d-7b904bad7d2d_7122110d-1710-475c-9b51-9387135fef85",
+            "title": <TreeItem>
+              Самара
+            </TreeItem>,
+          },
+          {
+            "id": "f86fe2c5-8f5e-418e-98f4-956e3d85df4b_7122110d-1710-475c-9b51-9387135fef85",
+            "title": <TreeItem>
+              Тольятти
+            </TreeItem>,
+          },
+          {
+            "id": "f3a43361-a0a8-4537-82a1-69c8c25a5c11_7122110d-1710-475c-9b51-9387135fef85",
+            "title": <TreeItem>
+              Ульяновск
+            </TreeItem>,
+          },
+        ],
+        "count": <DistributorBadges
+          distributors={
+            [
+              {
+                "code": "smkt",
+              },
+            ]
+          }
+        />,
+        "id": "600fe4f2-8ee8-46ac-9d3d-7b904bad7d2d_a034bb18-a3e8-4f3b-a936-66ddb0ec0fc1",
+        "isDisabled": false,
+        "state": "off",
+        "title": <TreeItem>
+          <DistributionCenterCityName
+            cityName="Самара"
+            isTransit={false}
+          />
+        </TreeItem>,
+      },
+      {
+        "children": [
+          {
+            "id": "37e0b76a-e2cd-4d67-8838-380cd6bc4f1b_6e555417-68b5-426a-ae81-af525bfb4659",
+            "title": <TreeItem>
+              Великий Новгород
+            </TreeItem>,
+          },
+          {
+            "id": "efd31898-7035-40e4-87c1-19f53ccfef72_6e555417-68b5-426a-ae81-af525bfb4659",
+            "title": <TreeItem>
+              Санкт-Петербург
+            </TreeItem>,
+          },
+        ],
+        "count": <DistributorBadges
+          distributors={
+            [
+              {
+                "code": "smkt",
+              },
+            ]
+          }
+        />,
+        "id": "efd31898-7035-40e4-87c1-19f53ccfef72_a034bb18-a3e8-4f3b-a936-66ddb0ec0fc1",
+        "isDisabled": false,
+        "state": "off",
+        "title": <TreeItem>
+          <DistributionCenterCityName
+            cityName="Санкт-Петербург"
+            isTransit={false}
+          />
+        </TreeItem>,
+      },
+      {
+        "children": [
+          {
+            "id": "c0085a2d-8eb0-41d6-9343-a948e03f3fbd_262aa3c5-c182-4fbc-bb00-a82613bf5f8c",
+            "title": <TreeItem>
+              Ижевск
+            </TreeItem>,
+          },
+          {
+            "id": "c2f9f5c9-c557-4dfc-9cc2-20d982fe5e82_262aa3c5-c182-4fbc-bb00-a82613bf5f8c",
+            "title": <TreeItem>
+              Магнитогорск
+            </TreeItem>,
+          },
+          {
+            "id": "95c4301b-b862-4c7b-ae0e-bede59ab9ae4_262aa3c5-c182-4fbc-bb00-a82613bf5f8c",
+            "title": <TreeItem>
+              Оренбург
+            </TreeItem>,
+          },
+          {
+            "id": "8419c7dd-93cc-432c-8211-5939b0eab3e0_262aa3c5-c182-4fbc-bb00-a82613bf5f8c",
+            "title": <TreeItem>
+              Стерлитамак
+            </TreeItem>,
+          },
+          {
+            "id": "f5298c15-18b0-4139-a28e-3cc89c8208b8_262aa3c5-c182-4fbc-bb00-a82613bf5f8c",
+            "title": <TreeItem>
+              Уфа
+            </TreeItem>,
+          },
+        ],
+        "count": <DistributorBadges
+          distributors={
+            [
+              {
+                "code": "smkt",
+              },
+            ]
+          }
+        />,
+        "id": "f5298c15-18b0-4139-a28e-3cc89c8208b8_a034bb18-a3e8-4f3b-a936-66ddb0ec0fc1",
+        "isDisabled": false,
+        "state": "off",
+        "title": <TreeItem>
+          <DistributionCenterCityName
+            cityName="Уфа"
+            isTransit={false}
+          />
+        </TreeItem>,
+      },
+      {
+        "children": [
+          {
+            "id": "98ab2468-6754-41dd-a52b-1be050419f46_6b39c2ff-1180-4af3-aee6-574e56b50e75",
+            "title": <TreeItem>
+              Вологда
+            </TreeItem>,
+          },
+          {
+            "id": "8618f553-e48e-40e0-bc11-e4d75b2e29c8_6b39c2ff-1180-4af3-aee6-574e56b50e75",
+            "title": <TreeItem>
+              Иваново
+            </TreeItem>,
+          },
+          {
+            "id": "21ab3606-5524-42e7-89c6-32dc63ceea0b_6b39c2ff-1180-4af3-aee6-574e56b50e75",
+            "title": <TreeItem>
+              Череповец
+            </TreeItem>,
+          },
+          {
+            "id": "75a0f3db-60f6-48bd-9a44-f808c7a79aea_6b39c2ff-1180-4af3-aee6-574e56b50e75",
+            "title": <TreeItem>
+              Ярославль
+            </TreeItem>,
+          },
+        ],
+        "count": <DistributorBadges
+          distributors={
+            [
+              {
+                "code": "smkt",
+              },
+            ]
+          }
+        />,
+        "id": "75a0f3db-60f6-48bd-9a44-f808c7a79aea_a034bb18-a3e8-4f3b-a936-66ddb0ec0fc1",
+        "isDisabled": false,
+        "state": "off",
+        "title": <TreeItem>
+          <DistributionCenterCityName
+            cityName="Ярославль"
+            isTransit={false}
+          />
+        </TreeItem>,
+      },
+    ],
+    "count": <DistributorBadges
+      distributors={
+        [
+          {
+            "code": "smkt",
+          },
+        ]
+      }
+    />,
+    "id": "a034bb18-a3e8-4f3b-a936-66ddb0ec0fc1",
+    "isDisabled": false,
+    "state": "off",
+    "title": <DistributionCenterCityName
+      cityName="Екатеринбург"
+      isTransit={true}
+    />,
+  },
+  {
+    "children": [
+      {
+        "children": [
+          {
+            "id": "dd475a69-9903-4f6c-9f99-c3d7e2cdca14_c2f9f5c9-c557-4dfc-9cc2-20d982fe5e83",
+            "title": <TreeItem>
+              Альметьевск
+            </TreeItem>,
+          },
+          {
+            "id": "3c44397d-3131-411a-b829-c86b0123a497_c2f9f5c9-c557-4dfc-9cc2-20d982fe5e83",
+            "title": <TreeItem>
+              Пермь
+            </TreeItem>,
+          },
+        ],
+        "count": <DistributorBadges
+          distributors={
+            [
+              {
+                "code": "smkt",
+              },
+            ]
+          }
+        />,
+        "id": "dd475a69-9903-4f6c-9f99-c3d7e2cdca14_4ed721ba-c8d0-49cb-9b75-3ceb16e837fc",
+        "isDisabled": true,
+        "state": "off",
+        "title": <TreeItem
+          subText="Выбран в РЦ транзит Липецк"
+        >
+          <DistributionCenterCityName
+            cityName="Альметьевск"
+            isTransit={false}
+          />
+        </TreeItem>,
+      },
+      {
+        "children": [
+          {
+            "id": "e5bb67b5-42e8-47be-a700-1a67696d4321_3fad1d60-f951-4539-a48d-c648703dcd1c",
+            "title": <TreeItem>
+              Астрахань
+            </TreeItem>,
+          },
+          {
+            "id": "9d221c67-3579-4868-a3ec-69296c00df3a_3fad1d60-f951-4539-a48d-c648703dcd1c",
+            "title": <TreeItem>
+              Белгород
+            </TreeItem>,
+          },
+          {
+            "id": "511e8115-471c-41fe-a557-c99e8f5015ce_3fad1d60-f951-4539-a48d-c648703dcd1c",
+            "title": <TreeItem>
+              Липецк
+            </TreeItem>,
+          },
+        ],
+        "count": <DistributorBadges
+          distributors={
+            [
+              {
+                "code": "smkt",
+              },
+            ]
+          }
+        />,
+        "id": "e5bb67b5-42e8-47be-a700-1a67696d4321_4ed721ba-c8d0-49cb-9b75-3ceb16e837fc",
+        "isDisabled": true,
+        "state": "off",
+        "title": <TreeItem
+          subText="Выбран в РЦ транзит Липецк"
+        >
+          <DistributionCenterCityName
+            cityName="Астрахань"
+            isTransit={false}
+          />
+        </TreeItem>,
+      },
+      {
+        "children": [
+          {
+            "id": "e5bb67b5-42e8-47be-a700-1a67696d4321_ad61ebd8-fe36-46e6-8bc3-79863afa192c",
+            "title": <TreeItem>
+              Астрахань
+            </TreeItem>,
+          },
+          {
+            "id": "28db5875-6047-4681-8a36-2c2b65fbd4c9_ad61ebd8-fe36-46e6-8bc3-79863afa192c",
+            "title": <TreeItem>
+              Волгоград
+            </TreeItem>,
+          },
+          {
+            "id": "47383f26-d4aa-4704-8443-bdaecab4d385_ad61ebd8-fe36-46e6-8bc3-79863afa192c",
+            "title": <TreeItem>
+              Саратов
+            </TreeItem>,
+          },
+          {
+            "id": "28de60a6-3e20-4a3a-b3b0-8b6444bc4908_ad61ebd8-fe36-46e6-8bc3-79863afa192c",
+            "title": <TreeItem>
+              Энгельс
+            </TreeItem>,
+          },
+        ],
+        "count": <DistributorBadges
+          distributors={
+            [
+              {
+                "code": "smkt",
+              },
+            ]
+          }
+        />,
+        "id": "28db5875-6047-4681-8a36-2c2b65fbd4c9_4ed721ba-c8d0-49cb-9b75-3ceb16e837fc",
+        "isDisabled": false,
+        "state": "off",
+        "title": <TreeItem>
+          <DistributionCenterCityName
+            cityName="Волгоград"
+            isTransit={false}
+          />
+        </TreeItem>,
+      },
+      {
+        "children": [
+          {
+            "id": "9d221c67-3579-4868-a3ec-69296c00df3a_59a4e0ab-0e1e-4d3d-89ef-7cc8faf41add",
+            "title": <TreeItem>
+              Белгород
+            </TreeItem>,
+          },
+          {
+            "id": "af32eab3-8a55-40db-abec-42c6fec4f008_59a4e0ab-0e1e-4d3d-89ef-7cc8faf41add",
+            "title": <TreeItem>
+              Воронеж
+            </TreeItem>,
+          },
+          {
+            "id": "511e8115-471c-41fe-a557-c99e8f5015ce_59a4e0ab-0e1e-4d3d-89ef-7cc8faf41add",
+            "title": <TreeItem>
+              Липецк
+            </TreeItem>,
+          },
+          {
+            "id": "721d57f0-89b9-48d0-873f-0d225130f08e_59a4e0ab-0e1e-4d3d-89ef-7cc8faf41add",
+            "title": <TreeItem>
+              Орел
+            </TreeItem>,
+          },
+          {
+            "id": "37cb910c-c41f-4824-b869-342f4ba2f92b_59a4e0ab-0e1e-4d3d-89ef-7cc8faf41add",
+            "title": <TreeItem>
+              Тамбов
+            </TreeItem>,
+          },
+        ],
+        "count": <DistributorBadges
+          distributors={
+            [
+              {
+                "code": "smkt",
+              },
+            ]
+          }
+        />,
+        "id": "af32eab3-8a55-40db-abec-42c6fec4f008_4ed721ba-c8d0-49cb-9b75-3ceb16e837fc",
+        "isDisabled": false,
+        "state": "off",
+        "title": <TreeItem>
+          <DistributionCenterCityName
+            cityName="Воронеж"
+            isTransit={false}
+          />
+        </TreeItem>,
+      },
+      {
+        "children": [
+          {
+            "id": "a034bb18-a3e8-4f3b-a936-66ddb0ec0fc1_0f12986b-70e0-46ec-acef-d03385b3b17a",
+            "title": <TreeItem>
+              Екатеринбург
+            </TreeItem>,
+          },
+          {
+            "id": "4be0972a-7a10-4926-a85e-e8bf46dbd9cd_0f12986b-70e0-46ec-acef-d03385b3b17a",
+            "title": <TreeItem>
+              Нижний Тагил
+            </TreeItem>,
+          },
+          {
+            "id": "3c44397d-3131-411a-b829-c86b0123a497_0f12986b-70e0-46ec-acef-d03385b3b17a",
+            "title": <TreeItem>
+              Пермь
+            </TreeItem>,
+          },
+          {
+            "id": "83ac65e4-ecee-4196-a0ca-71e3d0e354e8_0f12986b-70e0-46ec-acef-d03385b3b17a",
+            "title": <TreeItem>
+              Тюмень
+            </TreeItem>,
+          },
+          {
+            "id": "19c0afed-b435-4c36-a47f-8a0a732fc374_0f12986b-70e0-46ec-acef-d03385b3b17a",
+            "title": <TreeItem>
+              Челябинск
+            </TreeItem>,
+          },
+        ],
+        "count": <DistributorBadges
+          distributors={
+            [
+              {
+                "code": "smkt",
+              },
+            ]
+          }
+        />,
+        "id": "a034bb18-a3e8-4f3b-a936-66ddb0ec0fc1_4ed721ba-c8d0-49cb-9b75-3ceb16e837fc",
+        "isDisabled": false,
+        "state": "off",
+        "title": <TreeItem>
+          <DistributionCenterCityName
+            cityName="Екатеринбург"
+            isTransit={false}
+          />
+        </TreeItem>,
+      },
+      {
+        "children": [
+          {
+            "id": "dd475a69-9903-4f6c-9f99-c3d7e2cdca14_50602b32-ce73-4ed1-ad47-b2c79490815a",
+            "title": <TreeItem>
+              Альметьевск
+            </TreeItem>,
+          },
+          {
+            "id": "78ce4650-7bf4-4d75-aeff-cf8846c3e404_50602b32-ce73-4ed1-ad47-b2c79490815a",
+            "title": <TreeItem>
+              Казань
+            </TreeItem>,
+          },
+          {
+            "id": "4a5b6135-a52e-4bb8-9e54-0ede4ac35f17_50602b32-ce73-4ed1-ad47-b2c79490815a",
+            "title": <TreeItem>
+              Киров
+            </TreeItem>,
+          },
+          {
+            "id": "684b02c2-69d9-4843-9c08-e465414e7270_50602b32-ce73-4ed1-ad47-b2c79490815a",
+            "title": <TreeItem>
+              Набережные Челны
+            </TreeItem>,
+          },
+          {
+            "id": "76623012-5c35-4fb9-9b03-80a1af3c0b2c_50602b32-ce73-4ed1-ad47-b2c79490815a",
+            "title": <TreeItem>
+              Нижнекамск
+            </TreeItem>,
+          },
+          {
+            "id": "4d4c5cad-c14f-4cfd-9578-eb764cc35124_50602b32-ce73-4ed1-ad47-b2c79490815a",
+            "title": <TreeItem>
+              Новочебоксарск
+            </TreeItem>,
+          },
+          {
+            "id": "2d011966-99b7-4c6a-bf94-dfec9283e969_50602b32-ce73-4ed1-ad47-b2c79490815a",
+            "title": <TreeItem>
+              Чебоксары
+            </TreeItem>,
+          },
+        ],
+        "count": <DistributorBadges
+          distributors={
+            [
+              {
+                "code": "smkt",
+              },
+            ]
+          }
+        />,
+        "id": "78ce4650-7bf4-4d75-aeff-cf8846c3e404_4ed721ba-c8d0-49cb-9b75-3ceb16e837fc",
+        "isDisabled": false,
+        "state": "off",
+        "title": <TreeItem>
+          <DistributionCenterCityName
+            cityName="Казань"
+            isTransit={false}
+          />
+        </TreeItem>,
+      },
+      {
+        "children": [
+          {
+            "id": "9753f709-b897-4c86-a5d5-bcdacf5677f5_b1dcbc6f-4f99-4c8c-90c3-5821a1de01a0",
+            "title": <TreeItem>
+              Москва
+            </TreeItem>,
+          },
+        ],
+        "count": <DistributorBadges
+          distributors={
+            [
+              {
+                "code": "smkt",
+              },
+            ]
+          }
+        />,
+        "id": "39b508ba-6f17-4784-ad90-e4fc6d0cbfd7_4ed721ba-c8d0-49cb-9b75-3ceb16e837fc",
+        "isDisabled": true,
+        "state": "off",
+        "title": <TreeItem
+          subText="Выбран в РЦ транзит "
+        >
+          <DistributionCenterCityName
+            cityName="Коломна"
+            isTransit={false}
+          />
+        </TreeItem>,
+      },
+      {
+        "children": [
+          {
+            "id": "c4c73f13-a6fd-4362-a314-5e7e00f0c123_c622eeba-8b73-4881-b2bf-c18651c5074d",
+            "title": <TreeItem>
+              Краснодар
+            </TreeItem>,
+          },
+          {
+            "id": "a3e0f579-3ca4-4b56-8ab4-fe0ce71ee30c_c622eeba-8b73-4881-b2bf-c18651c5074d",
+            "title": <TreeItem>
+              Сочи
+            </TreeItem>,
+          },
+          {
+            "id": "254bb5af-19f7-4b60-a1d1-89581fd804c6_c622eeba-8b73-4881-b2bf-c18651c5074d",
+            "title": <TreeItem>
+              Ставрополь
+            </TreeItem>,
+          },
+        ],
+        "count": <DistributorBadges
+          distributors={
+            [
+              {
+                "code": "smkt",
+              },
+            ]
+          }
+        />,
+        "id": "c4c73f13-a6fd-4362-a314-5e7e00f0c123_4ed721ba-c8d0-49cb-9b75-3ceb16e837fc",
+        "isDisabled": false,
+        "state": "off",
+        "title": <TreeItem>
+          <DistributionCenterCityName
+            cityName="Краснодар"
+            isTransit={false}
+          />
+        </TreeItem>,
+      },
+      {
+        "children": [
+          {
+            "id": "15c3651a-f708-41ea-acd1-ff182435d744_a48606d1-8295-4604-9035-826b837c0e5e",
+            "title": <TreeItem>
+              Красноярск
+            </TreeItem>,
+          },
+        ],
+        "count": <DistributorBadges
+          distributors={
+            [
+              {
+                "code": "smkt",
+              },
+            ]
+          }
+        />,
+        "id": "15c3651a-f708-41ea-acd1-ff182435d744_4ed721ba-c8d0-49cb-9b75-3ceb16e837fc",
+        "isDisabled": false,
+        "state": "off",
+        "title": <TreeItem>
+          <DistributionCenterCityName
+            cityName="Красноярск"
+            isTransit={false}
+          />
+        </TreeItem>,
+      },
+      {
+        "children": [
+          {
+            "id": "0dc43ef2-c743-4c62-8b2a-f90743d02e9a_00409333-aa85-45b1-a1a4-f3f07c0fff1b",
+            "title": <TreeItem>
+              Брянск
+            </TreeItem>,
+          },
+          {
+            "id": "266cab21-f075-41e7-bdb1-3ebedc49a1f3_00409333-aa85-45b1-a1a4-f3f07c0fff1b",
+            "title": <TreeItem>
+              Калуга
+            </TreeItem>,
+          },
+          {
+            "id": "39b508ba-6f17-4784-ad90-e4fc6d0cbfd7_00409333-aa85-45b1-a1a4-f3f07c0fff1b",
+            "title": <TreeItem>
+              Коломна
+            </TreeItem>,
+          },
+          {
+            "id": "3162fe29-543c-4f1b-aaaa-08140a6f7916_00409333-aa85-45b1-a1a4-f3f07c0fff1b",
+            "title": <TreeItem>
+              Кременчуг-Константиновское
+            </TreeItem>,
+          },
+          {
+            "id": "9753f709-b897-4c86-a5d5-bcdacf5677f5_00409333-aa85-45b1-a1a4-f3f07c0fff1b",
+            "title": <TreeItem>
+              Москва
+            </TreeItem>,
+          },
+          {
+            "id": "f917f6d1-3e66-4d12-a5ca-381048d9c6a7_00409333-aa85-45b1-a1a4-f3f07c0fff1b",
+            "title": <TreeItem>
+              Ногинск
+            </TreeItem>,
+          },
+          {
+            "id": "82c32426-982a-4654-92ec-f1cbd6be9d45_00409333-aa85-45b1-a1a4-f3f07c0fff1b",
+            "title": <TreeItem>
+              Рязань
+            </TreeItem>,
+          },
+          {
+            "id": "d798d33f-00ee-4941-9f46-f5f4b84f810b_00409333-aa85-45b1-a1a4-f3f07c0fff1b",
+            "title": <TreeItem>
+              Смоленск
+            </TreeItem>,
+          },
+          {
+            "id": "199750fb-1ed2-444e-bc10-0c85f2ac81ff_00409333-aa85-45b1-a1a4-f3f07c0fff1b",
+            "title": <TreeItem>
+              Тверь
+            </TreeItem>,
+          },
+          {
+            "id": "cded4eb3-3c3e-4dd6-9776-3f726c3b98fa_00409333-aa85-45b1-a1a4-f3f07c0fff1b",
+            "title": <TreeItem>
+              Тула
+            </TreeItem>,
+          },
+        ],
+        "count": <DistributorBadges
+          distributors={
+            [
+              {
+                "code": "smkt",
+              },
+            ]
+          }
+        />,
+        "id": "9753f709-b897-4c86-a5d5-bcdacf5677f5_4ed721ba-c8d0-49cb-9b75-3ceb16e837fc",
+        "isDisabled": false,
+        "state": "off",
+        "title": <TreeItem>
+          <DistributionCenterCityName
+            cityName="Москва"
+            isTransit={false}
+          />
+        </TreeItem>,
+      },
+      {
+        "children": [
+          {
+            "id": "34fe8aff-2870-41c3-93a9-e8a189bfc49b_f7dd63ed-01e9-4c18-8354-a4ac6ec661da",
+            "title": <TreeItem>
+              Владимир
+            </TreeItem>,
+          },
+          {
+            "id": "11162ab1-6c69-4b88-a009-cb8a3114641c_f7dd63ed-01e9-4c18-8354-a4ac6ec661da",
+            "title": <TreeItem>
+              Нижний Новгород
+            </TreeItem>,
+          },
+          {
+            "id": "2558cf68-487d-4a11-82d7-9d164fb45dd9_f7dd63ed-01e9-4c18-8354-a4ac6ec661da",
+            "title": <TreeItem>
+              Саранск
+            </TreeItem>,
+          },
+        ],
+        "count": <DistributorBadges
+          distributors={
+            [
+              {
+                "code": "smkt",
+              },
+            ]
+          }
+        />,
+        "id": "11162ab1-6c69-4b88-a009-cb8a3114641c_4ed721ba-c8d0-49cb-9b75-3ceb16e837fc",
+        "isDisabled": false,
+        "state": "off",
+        "title": <TreeItem>
+          <DistributionCenterCityName
+            cityName="Нижний Новгород"
+            isTransit={false}
+          />
+        </TreeItem>,
+      },
+      {
+        "children": [
+          {
+            "id": "da1a9dae-f7c5-41fb-98dd-162037ddb866_a3abcb4d-b094-420f-bb7f-002949600a6c",
+            "title": <TreeItem>
+              Барнаул
+            </TreeItem>,
+          },
+          {
+            "id": "f7ff4482-01cb-49d9-8318-e0af4dcddb36_a3abcb4d-b094-420f-bb7f-002949600a6c",
+            "title": <TreeItem>
+              Кемерово
+            </TreeItem>,
+          },
+          {
+            "id": "ce13bf30-bc23-441c-be47-fd2c5e04f1ef_a3abcb4d-b094-420f-bb7f-002949600a6c",
+            "title": <TreeItem>
+              Новокузнецк
+            </TreeItem>,
+          },
+          {
+            "id": "ae37238f-9342-4607-baac-787dccb29bff_a3abcb4d-b094-420f-bb7f-002949600a6c",
+            "title": <TreeItem>
+              Новосибирск
+            </TreeItem>,
+          },
+          {
+            "id": "d6b70206-796b-496d-88d0-2ca894658ff8_a3abcb4d-b094-420f-bb7f-002949600a6c",
+            "title": <TreeItem>
+              Омск
+            </TreeItem>,
+          },
+          {
+            "id": "e494c631-3007-48d6-add5-9d8479bfd754_a3abcb4d-b094-420f-bb7f-002949600a6c",
+            "title": <TreeItem>
+              Томск
+            </TreeItem>,
+          },
+        ],
+        "count": <DistributorBadges
+          distributors={
+            [
+              {
+                "code": "smkt",
+              },
+            ]
+          }
+        />,
+        "id": "ae37238f-9342-4607-baac-787dccb29bff_4ed721ba-c8d0-49cb-9b75-3ceb16e837fc",
+        "isDisabled": false,
+        "state": "off",
+        "title": <TreeItem>
+          <DistributionCenterCityName
+            cityName="Новосибирск"
+            isTransit={false}
+          />
+        </TreeItem>,
+      },
+      {
+        "children": [
+          {
+            "id": "ca4c2d33-ab60-4e18-aa0c-65a97c644467_4a2f1cca-9ff1-4efe-8cb4-be8844a6d612",
+            "title": <TreeItem>
+              Ростов-на-Дону
+            </TreeItem>,
+          },
+          {
+            "id": "66cb258c-ec7a-4fe1-93d7-e8df112bacf0_4a2f1cca-9ff1-4efe-8cb4-be8844a6d612",
+            "title": <TreeItem>
+              Таганрог
+            </TreeItem>,
+          },
+        ],
+        "count": <DistributorBadges
+          distributors={
+            [
+              {
+                "code": "smkt",
+              },
+            ]
+          }
+        />,
+        "id": "ca4c2d33-ab60-4e18-aa0c-65a97c644467_4ed721ba-c8d0-49cb-9b75-3ceb16e837fc",
+        "isDisabled": false,
+        "state": "off",
+        "title": <TreeItem>
+          <DistributionCenterCityName
+            cityName="Ростов-на-Дону"
+            isTransit={false}
+          />
+        </TreeItem>,
+      },
+      {
+        "children": [
+          {
+            "id": "f2beb6a4-9e54-4e96-bd28-3011bad246f2_7122110d-1710-475c-9b51-9387135fef85",
+            "title": <TreeItem>
+              Пенза
+            </TreeItem>,
+          },
+          {
+            "id": "600fe4f2-8ee8-46ac-9d3d-7b904bad7d2d_7122110d-1710-475c-9b51-9387135fef85",
+            "title": <TreeItem>
+              Самара
+            </TreeItem>,
+          },
+          {
+            "id": "f86fe2c5-8f5e-418e-98f4-956e3d85df4b_7122110d-1710-475c-9b51-9387135fef85",
+            "title": <TreeItem>
+              Тольятти
+            </TreeItem>,
+          },
+          {
+            "id": "f3a43361-a0a8-4537-82a1-69c8c25a5c11_7122110d-1710-475c-9b51-9387135fef85",
+            "title": <TreeItem>
+              Ульяновск
+            </TreeItem>,
+          },
+        ],
+        "count": <DistributorBadges
+          distributors={
+            [
+              {
+                "code": "smkt",
+              },
+            ]
+          }
+        />,
+        "id": "600fe4f2-8ee8-46ac-9d3d-7b904bad7d2d_4ed721ba-c8d0-49cb-9b75-3ceb16e837fc",
+        "isDisabled": false,
+        "state": "off",
+        "title": <TreeItem>
+          <DistributionCenterCityName
+            cityName="Самара"
+            isTransit={false}
+          />
+        </TreeItem>,
+      },
+      {
+        "children": [
+          {
+            "id": "37e0b76a-e2cd-4d67-8838-380cd6bc4f1b_6e555417-68b5-426a-ae81-af525bfb4659",
+            "title": <TreeItem>
+              Великий Новгород
+            </TreeItem>,
+          },
+          {
+            "id": "efd31898-7035-40e4-87c1-19f53ccfef72_6e555417-68b5-426a-ae81-af525bfb4659",
+            "title": <TreeItem>
+              Санкт-Петербург
+            </TreeItem>,
+          },
+        ],
+        "count": <DistributorBadges
+          distributors={
+            [
+              {
+                "code": "smkt",
+              },
+            ]
+          }
+        />,
+        "id": "efd31898-7035-40e4-87c1-19f53ccfef72_4ed721ba-c8d0-49cb-9b75-3ceb16e837fc",
+        "isDisabled": false,
+        "state": "off",
+        "title": <TreeItem>
+          <DistributionCenterCityName
+            cityName="Санкт-Петербург"
+            isTransit={false}
+          />
+        </TreeItem>,
+      },
+      {
+        "children": [
+          {
+            "id": "c0085a2d-8eb0-41d6-9343-a948e03f3fbd_262aa3c5-c182-4fbc-bb00-a82613bf5f8c",
+            "title": <TreeItem>
+              Ижевск
+            </TreeItem>,
+          },
+          {
+            "id": "c2f9f5c9-c557-4dfc-9cc2-20d982fe5e82_262aa3c5-c182-4fbc-bb00-a82613bf5f8c",
+            "title": <TreeItem>
+              Магнитогорск
+            </TreeItem>,
+          },
+          {
+            "id": "95c4301b-b862-4c7b-ae0e-bede59ab9ae4_262aa3c5-c182-4fbc-bb00-a82613bf5f8c",
+            "title": <TreeItem>
+              Оренбург
+            </TreeItem>,
+          },
+          {
+            "id": "8419c7dd-93cc-432c-8211-5939b0eab3e0_262aa3c5-c182-4fbc-bb00-a82613bf5f8c",
+            "title": <TreeItem>
+              Стерлитамак
+            </TreeItem>,
+          },
+          {
+            "id": "f5298c15-18b0-4139-a28e-3cc89c8208b8_262aa3c5-c182-4fbc-bb00-a82613bf5f8c",
+            "title": <TreeItem>
+              Уфа
+            </TreeItem>,
+          },
+        ],
+        "count": <DistributorBadges
+          distributors={
+            [
+              {
+                "code": "smkt",
+              },
+            ]
+          }
+        />,
+        "id": "f5298c15-18b0-4139-a28e-3cc89c8208b8_4ed721ba-c8d0-49cb-9b75-3ceb16e837fc",
+        "isDisabled": false,
+        "state": "off",
+        "title": <TreeItem>
+          <DistributionCenterCityName
+            cityName="Уфа"
+            isTransit={false}
+          />
+        </TreeItem>,
+      },
+      {
+        "children": [
+          {
+            "id": "98ab2468-6754-41dd-a52b-1be050419f46_6b39c2ff-1180-4af3-aee6-574e56b50e75",
+            "title": <TreeItem>
+              Вологда
+            </TreeItem>,
+          },
+          {
+            "id": "8618f553-e48e-40e0-bc11-e4d75b2e29c8_6b39c2ff-1180-4af3-aee6-574e56b50e75",
+            "title": <TreeItem>
+              Иваново
+            </TreeItem>,
+          },
+          {
+            "id": "21ab3606-5524-42e7-89c6-32dc63ceea0b_6b39c2ff-1180-4af3-aee6-574e56b50e75",
+            "title": <TreeItem>
+              Череповец
+            </TreeItem>,
+          },
+          {
+            "id": "75a0f3db-60f6-48bd-9a44-f808c7a79aea_6b39c2ff-1180-4af3-aee6-574e56b50e75",
+            "title": <TreeItem>
+              Ярославль
+            </TreeItem>,
+          },
+        ],
+        "count": <DistributorBadges
+          distributors={
+            [
+              {
+                "code": "smkt",
+              },
+            ]
+          }
+        />,
+        "id": "75a0f3db-60f6-48bd-9a44-f808c7a79aea_4ed721ba-c8d0-49cb-9b75-3ceb16e837fc",
+        "isDisabled": false,
+        "state": "off",
+        "title": <TreeItem>
+          <DistributionCenterCityName
+            cityName="Ярославль"
+            isTransit={false}
+          />
+        </TreeItem>,
+      },
+    ],
+    "count": <DistributorBadges
+      distributors={
+        [
+          {
+            "code": "smkt",
+          },
+        ]
+      }
+    />,
+    "id": "4ed721ba-c8d0-49cb-9b75-3ceb16e837fc",
+    "isDisabled": false,
+    "state": "off",
+    "title": <DistributionCenterCityName
+      cityName="Курск"
+      isTransit={true}
+    />,
+  },
+  {
+    "children": [
+      {
+        "children": [
+          {
+            "id": "dd475a69-9903-4f6c-9f99-c3d7e2cdca14_c2f9f5c9-c557-4dfc-9cc2-20d982fe5e83",
+            "title": <TreeItem>
+              Альметьевск
+            </TreeItem>,
+          },
+          {
+            "id": "3c44397d-3131-411a-b829-c86b0123a497_c2f9f5c9-c557-4dfc-9cc2-20d982fe5e83",
+            "title": <TreeItem>
+              Пермь
+            </TreeItem>,
+          },
+        ],
+        "count": <DistributorBadges
+          distributors={
+            [
+              {
+                "code": "smkt",
+              },
+            ]
+          }
+        />,
+        "id": "dd475a69-9903-4f6c-9f99-c3d7e2cdca14_9753f709-b897-4c86-a5d5-bcdacf5677f5",
+        "isDisabled": true,
+        "state": "off",
+        "title": <TreeItem
+          subText="Выбран в РЦ транзит Липецк"
+        >
+          <DistributionCenterCityName
+            cityName="Альметьевск"
+            isTransit={false}
+          />
+        </TreeItem>,
+      },
+      {
+        "children": [
+          {
+            "id": "e5bb67b5-42e8-47be-a700-1a67696d4321_3fad1d60-f951-4539-a48d-c648703dcd1c",
+            "title": <TreeItem>
+              Астрахань
+            </TreeItem>,
+          },
+          {
+            "id": "9d221c67-3579-4868-a3ec-69296c00df3a_3fad1d60-f951-4539-a48d-c648703dcd1c",
+            "title": <TreeItem>
+              Белгород
+            </TreeItem>,
+          },
+          {
+            "id": "511e8115-471c-41fe-a557-c99e8f5015ce_3fad1d60-f951-4539-a48d-c648703dcd1c",
+            "title": <TreeItem>
+              Липецк
+            </TreeItem>,
+          },
+        ],
+        "count": <DistributorBadges
+          distributors={
+            [
+              {
+                "code": "smkt",
+              },
+            ]
+          }
+        />,
+        "id": "e5bb67b5-42e8-47be-a700-1a67696d4321_9753f709-b897-4c86-a5d5-bcdacf5677f5",
+        "isDisabled": true,
+        "state": "off",
+        "title": <TreeItem
+          subText="Выбран в РЦ транзит Липецк"
+        >
+          <DistributionCenterCityName
+            cityName="Астрахань"
+            isTransit={false}
+          />
+        </TreeItem>,
+      },
+      {
+        "children": [
+          {
+            "id": "e5bb67b5-42e8-47be-a700-1a67696d4321_ad61ebd8-fe36-46e6-8bc3-79863afa192c",
+            "title": <TreeItem>
+              Астрахань
+            </TreeItem>,
+          },
+          {
+            "id": "28db5875-6047-4681-8a36-2c2b65fbd4c9_ad61ebd8-fe36-46e6-8bc3-79863afa192c",
+            "title": <TreeItem>
+              Волгоград
+            </TreeItem>,
+          },
+          {
+            "id": "47383f26-d4aa-4704-8443-bdaecab4d385_ad61ebd8-fe36-46e6-8bc3-79863afa192c",
+            "title": <TreeItem>
+              Саратов
+            </TreeItem>,
+          },
+          {
+            "id": "28de60a6-3e20-4a3a-b3b0-8b6444bc4908_ad61ebd8-fe36-46e6-8bc3-79863afa192c",
+            "title": <TreeItem>
+              Энгельс
+            </TreeItem>,
+          },
+        ],
+        "count": <DistributorBadges
+          distributors={
+            [
+              {
+                "code": "smkt",
+              },
+            ]
+          }
+        />,
+        "id": "28db5875-6047-4681-8a36-2c2b65fbd4c9_9753f709-b897-4c86-a5d5-bcdacf5677f5",
+        "isDisabled": false,
+        "state": "off",
+        "title": <TreeItem>
+          <DistributionCenterCityName
+            cityName="Волгоград"
+            isTransit={false}
+          />
+        </TreeItem>,
+      },
+      {
+        "children": [
+          {
+            "id": "9d221c67-3579-4868-a3ec-69296c00df3a_59a4e0ab-0e1e-4d3d-89ef-7cc8faf41add",
+            "title": <TreeItem>
+              Белгород
+            </TreeItem>,
+          },
+          {
+            "id": "af32eab3-8a55-40db-abec-42c6fec4f008_59a4e0ab-0e1e-4d3d-89ef-7cc8faf41add",
+            "title": <TreeItem>
+              Воронеж
+            </TreeItem>,
+          },
+          {
+            "id": "511e8115-471c-41fe-a557-c99e8f5015ce_59a4e0ab-0e1e-4d3d-89ef-7cc8faf41add",
+            "title": <TreeItem>
+              Липецк
+            </TreeItem>,
+          },
+          {
+            "id": "721d57f0-89b9-48d0-873f-0d225130f08e_59a4e0ab-0e1e-4d3d-89ef-7cc8faf41add",
+            "title": <TreeItem>
+              Орел
+            </TreeItem>,
+          },
+          {
+            "id": "37cb910c-c41f-4824-b869-342f4ba2f92b_59a4e0ab-0e1e-4d3d-89ef-7cc8faf41add",
+            "title": <TreeItem>
+              Тамбов
+            </TreeItem>,
+          },
+        ],
+        "count": <DistributorBadges
+          distributors={
+            [
+              {
+                "code": "smkt",
+              },
+            ]
+          }
+        />,
+        "id": "af32eab3-8a55-40db-abec-42c6fec4f008_9753f709-b897-4c86-a5d5-bcdacf5677f5",
+        "isDisabled": false,
+        "state": "off",
+        "title": <TreeItem>
+          <DistributionCenterCityName
+            cityName="Воронеж"
+            isTransit={false}
+          />
+        </TreeItem>,
+      },
+      {
+        "children": [
+          {
+            "id": "a034bb18-a3e8-4f3b-a936-66ddb0ec0fc1_0f12986b-70e0-46ec-acef-d03385b3b17a",
+            "title": <TreeItem>
+              Екатеринбург
+            </TreeItem>,
+          },
+          {
+            "id": "4be0972a-7a10-4926-a85e-e8bf46dbd9cd_0f12986b-70e0-46ec-acef-d03385b3b17a",
+            "title": <TreeItem>
+              Нижний Тагил
+            </TreeItem>,
+          },
+          {
+            "id": "3c44397d-3131-411a-b829-c86b0123a497_0f12986b-70e0-46ec-acef-d03385b3b17a",
+            "title": <TreeItem>
+              Пермь
+            </TreeItem>,
+          },
+          {
+            "id": "83ac65e4-ecee-4196-a0ca-71e3d0e354e8_0f12986b-70e0-46ec-acef-d03385b3b17a",
+            "title": <TreeItem>
+              Тюмень
+            </TreeItem>,
+          },
+          {
+            "id": "19c0afed-b435-4c36-a47f-8a0a732fc374_0f12986b-70e0-46ec-acef-d03385b3b17a",
+            "title": <TreeItem>
+              Челябинск
+            </TreeItem>,
+          },
+        ],
+        "count": <DistributorBadges
+          distributors={
+            [
+              {
+                "code": "smkt",
+              },
+            ]
+          }
+        />,
+        "id": "a034bb18-a3e8-4f3b-a936-66ddb0ec0fc1_9753f709-b897-4c86-a5d5-bcdacf5677f5",
+        "isDisabled": false,
+        "state": "off",
+        "title": <TreeItem>
+          <DistributionCenterCityName
+            cityName="Екатеринбург"
+            isTransit={false}
+          />
+        </TreeItem>,
+      },
+      {
+        "children": [
+          {
+            "id": "dd475a69-9903-4f6c-9f99-c3d7e2cdca14_50602b32-ce73-4ed1-ad47-b2c79490815a",
+            "title": <TreeItem>
+              Альметьевск
+            </TreeItem>,
+          },
+          {
+            "id": "78ce4650-7bf4-4d75-aeff-cf8846c3e404_50602b32-ce73-4ed1-ad47-b2c79490815a",
+            "title": <TreeItem>
+              Казань
+            </TreeItem>,
+          },
+          {
+            "id": "4a5b6135-a52e-4bb8-9e54-0ede4ac35f17_50602b32-ce73-4ed1-ad47-b2c79490815a",
+            "title": <TreeItem>
+              Киров
+            </TreeItem>,
+          },
+          {
+            "id": "684b02c2-69d9-4843-9c08-e465414e7270_50602b32-ce73-4ed1-ad47-b2c79490815a",
+            "title": <TreeItem>
+              Набережные Челны
+            </TreeItem>,
+          },
+          {
+            "id": "76623012-5c35-4fb9-9b03-80a1af3c0b2c_50602b32-ce73-4ed1-ad47-b2c79490815a",
+            "title": <TreeItem>
+              Нижнекамск
+            </TreeItem>,
+          },
+          {
+            "id": "4d4c5cad-c14f-4cfd-9578-eb764cc35124_50602b32-ce73-4ed1-ad47-b2c79490815a",
+            "title": <TreeItem>
+              Новочебоксарск
+            </TreeItem>,
+          },
+          {
+            "id": "2d011966-99b7-4c6a-bf94-dfec9283e969_50602b32-ce73-4ed1-ad47-b2c79490815a",
+            "title": <TreeItem>
+              Чебоксары
+            </TreeItem>,
+          },
+        ],
+        "count": <DistributorBadges
+          distributors={
+            [
+              {
+                "code": "smkt",
+              },
+            ]
+          }
+        />,
+        "id": "78ce4650-7bf4-4d75-aeff-cf8846c3e404_9753f709-b897-4c86-a5d5-bcdacf5677f5",
+        "isDisabled": false,
+        "state": "off",
+        "title": <TreeItem>
+          <DistributionCenterCityName
+            cityName="Казань"
+            isTransit={false}
+          />
+        </TreeItem>,
+      },
+      {
+        "children": [
+          {
+            "id": "9753f709-b897-4c86-a5d5-bcdacf5677f5_b1dcbc6f-4f99-4c8c-90c3-5821a1de01a0",
+            "title": <TreeItem>
+              Москва
+            </TreeItem>,
+          },
+        ],
+        "count": <DistributorBadges
+          distributors={
+            [
+              {
+                "code": "smkt",
+              },
+            ]
+          }
+        />,
+        "id": "39b508ba-6f17-4784-ad90-e4fc6d0cbfd7_9753f709-b897-4c86-a5d5-bcdacf5677f5",
+        "isDisabled": true,
+        "state": "off",
+        "title": <TreeItem
+          subText="Выбран в РЦ транзит "
+        >
+          <DistributionCenterCityName
+            cityName="Коломна"
+            isTransit={false}
+          />
+        </TreeItem>,
+      },
+      {
+        "children": [
+          {
+            "id": "c4c73f13-a6fd-4362-a314-5e7e00f0c123_c622eeba-8b73-4881-b2bf-c18651c5074d",
+            "title": <TreeItem>
+              Краснодар
+            </TreeItem>,
+          },
+          {
+            "id": "a3e0f579-3ca4-4b56-8ab4-fe0ce71ee30c_c622eeba-8b73-4881-b2bf-c18651c5074d",
+            "title": <TreeItem>
+              Сочи
+            </TreeItem>,
+          },
+          {
+            "id": "254bb5af-19f7-4b60-a1d1-89581fd804c6_c622eeba-8b73-4881-b2bf-c18651c5074d",
+            "title": <TreeItem>
+              Ставрополь
+            </TreeItem>,
+          },
+        ],
+        "count": <DistributorBadges
+          distributors={
+            [
+              {
+                "code": "smkt",
+              },
+            ]
+          }
+        />,
+        "id": "c4c73f13-a6fd-4362-a314-5e7e00f0c123_9753f709-b897-4c86-a5d5-bcdacf5677f5",
+        "isDisabled": false,
+        "state": "off",
+        "title": <TreeItem>
+          <DistributionCenterCityName
+            cityName="Краснодар"
+            isTransit={false}
+          />
+        </TreeItem>,
+      },
+      {
+        "children": [
+          {
+            "id": "15c3651a-f708-41ea-acd1-ff182435d744_a48606d1-8295-4604-9035-826b837c0e5e",
+            "title": <TreeItem>
+              Красноярск
+            </TreeItem>,
+          },
+        ],
+        "count": <DistributorBadges
+          distributors={
+            [
+              {
+                "code": "smkt",
+              },
+            ]
+          }
+        />,
+        "id": "15c3651a-f708-41ea-acd1-ff182435d744_9753f709-b897-4c86-a5d5-bcdacf5677f5",
+        "isDisabled": false,
+        "state": "off",
+        "title": <TreeItem>
+          <DistributionCenterCityName
+            cityName="Красноярск"
+            isTransit={false}
+          />
+        </TreeItem>,
+      },
+      {
+        "children": [
+          {
+            "id": "0dc43ef2-c743-4c62-8b2a-f90743d02e9a_00409333-aa85-45b1-a1a4-f3f07c0fff1b",
+            "title": <TreeItem>
+              Брянск
+            </TreeItem>,
+          },
+          {
+            "id": "266cab21-f075-41e7-bdb1-3ebedc49a1f3_00409333-aa85-45b1-a1a4-f3f07c0fff1b",
+            "title": <TreeItem>
+              Калуга
+            </TreeItem>,
+          },
+          {
+            "id": "39b508ba-6f17-4784-ad90-e4fc6d0cbfd7_00409333-aa85-45b1-a1a4-f3f07c0fff1b",
+            "title": <TreeItem>
+              Коломна
+            </TreeItem>,
+          },
+          {
+            "id": "3162fe29-543c-4f1b-aaaa-08140a6f7916_00409333-aa85-45b1-a1a4-f3f07c0fff1b",
+            "title": <TreeItem>
+              Кременчуг-Константиновское
+            </TreeItem>,
+          },
+          {
+            "id": "9753f709-b897-4c86-a5d5-bcdacf5677f5_00409333-aa85-45b1-a1a4-f3f07c0fff1b",
+            "title": <TreeItem>
+              Москва
+            </TreeItem>,
+          },
+          {
+            "id": "f917f6d1-3e66-4d12-a5ca-381048d9c6a7_00409333-aa85-45b1-a1a4-f3f07c0fff1b",
+            "title": <TreeItem>
+              Ногинск
+            </TreeItem>,
+          },
+          {
+            "id": "82c32426-982a-4654-92ec-f1cbd6be9d45_00409333-aa85-45b1-a1a4-f3f07c0fff1b",
+            "title": <TreeItem>
+              Рязань
+            </TreeItem>,
+          },
+          {
+            "id": "d798d33f-00ee-4941-9f46-f5f4b84f810b_00409333-aa85-45b1-a1a4-f3f07c0fff1b",
+            "title": <TreeItem>
+              Смоленск
+            </TreeItem>,
+          },
+          {
+            "id": "199750fb-1ed2-444e-bc10-0c85f2ac81ff_00409333-aa85-45b1-a1a4-f3f07c0fff1b",
+            "title": <TreeItem>
+              Тверь
+            </TreeItem>,
+          },
+          {
+            "id": "cded4eb3-3c3e-4dd6-9776-3f726c3b98fa_00409333-aa85-45b1-a1a4-f3f07c0fff1b",
+            "title": <TreeItem>
+              Тула
+            </TreeItem>,
+          },
+        ],
+        "count": <DistributorBadges
+          distributors={
+            [
+              {
+                "code": "smkt",
+              },
+            ]
+          }
+        />,
+        "id": "9753f709-b897-4c86-a5d5-bcdacf5677f5_9753f709-b897-4c86-a5d5-bcdacf5677f5",
+        "isDisabled": false,
+        "state": "off",
+        "title": <TreeItem>
+          <DistributionCenterCityName
+            cityName="Москва"
+            isTransit={false}
+          />
+        </TreeItem>,
+      },
+      {
+        "children": [
+          {
+            "id": "34fe8aff-2870-41c3-93a9-e8a189bfc49b_f7dd63ed-01e9-4c18-8354-a4ac6ec661da",
+            "title": <TreeItem>
+              Владимир
+            </TreeItem>,
+          },
+          {
+            "id": "11162ab1-6c69-4b88-a009-cb8a3114641c_f7dd63ed-01e9-4c18-8354-a4ac6ec661da",
+            "title": <TreeItem>
+              Нижний Новгород
+            </TreeItem>,
+          },
+          {
+            "id": "2558cf68-487d-4a11-82d7-9d164fb45dd9_f7dd63ed-01e9-4c18-8354-a4ac6ec661da",
+            "title": <TreeItem>
+              Саранск
+            </TreeItem>,
+          },
+        ],
+        "count": <DistributorBadges
+          distributors={
+            [
+              {
+                "code": "smkt",
+              },
+            ]
+          }
+        />,
+        "id": "11162ab1-6c69-4b88-a009-cb8a3114641c_9753f709-b897-4c86-a5d5-bcdacf5677f5",
+        "isDisabled": false,
+        "state": "off",
+        "title": <TreeItem>
+          <DistributionCenterCityName
+            cityName="Нижний Новгород"
+            isTransit={false}
+          />
+        </TreeItem>,
+      },
+      {
+        "children": [
+          {
+            "id": "da1a9dae-f7c5-41fb-98dd-162037ddb866_a3abcb4d-b094-420f-bb7f-002949600a6c",
+            "title": <TreeItem>
+              Барнаул
+            </TreeItem>,
+          },
+          {
+            "id": "f7ff4482-01cb-49d9-8318-e0af4dcddb36_a3abcb4d-b094-420f-bb7f-002949600a6c",
+            "title": <TreeItem>
+              Кемерово
+            </TreeItem>,
+          },
+          {
+            "id": "ce13bf30-bc23-441c-be47-fd2c5e04f1ef_a3abcb4d-b094-420f-bb7f-002949600a6c",
+            "title": <TreeItem>
+              Новокузнецк
+            </TreeItem>,
+          },
+          {
+            "id": "ae37238f-9342-4607-baac-787dccb29bff_a3abcb4d-b094-420f-bb7f-002949600a6c",
+            "title": <TreeItem>
+              Новосибирск
+            </TreeItem>,
+          },
+          {
+            "id": "d6b70206-796b-496d-88d0-2ca894658ff8_a3abcb4d-b094-420f-bb7f-002949600a6c",
+            "title": <TreeItem>
+              Омск
+            </TreeItem>,
+          },
+          {
+            "id": "e494c631-3007-48d6-add5-9d8479bfd754_a3abcb4d-b094-420f-bb7f-002949600a6c",
+            "title": <TreeItem>
+              Томск
+            </TreeItem>,
+          },
+        ],
+        "count": <DistributorBadges
+          distributors={
+            [
+              {
+                "code": "smkt",
+              },
+            ]
+          }
+        />,
+        "id": "ae37238f-9342-4607-baac-787dccb29bff_9753f709-b897-4c86-a5d5-bcdacf5677f5",
+        "isDisabled": false,
+        "state": "off",
+        "title": <TreeItem>
+          <DistributionCenterCityName
+            cityName="Новосибирск"
+            isTransit={false}
+          />
+        </TreeItem>,
+      },
+      {
+        "children": [
+          {
+            "id": "ca4c2d33-ab60-4e18-aa0c-65a97c644467_4a2f1cca-9ff1-4efe-8cb4-be8844a6d612",
+            "title": <TreeItem>
+              Ростов-на-Дону
+            </TreeItem>,
+          },
+          {
+            "id": "66cb258c-ec7a-4fe1-93d7-e8df112bacf0_4a2f1cca-9ff1-4efe-8cb4-be8844a6d612",
+            "title": <TreeItem>
+              Таганрог
+            </TreeItem>,
+          },
+        ],
+        "count": <DistributorBadges
+          distributors={
+            [
+              {
+                "code": "smkt",
+              },
+            ]
+          }
+        />,
+        "id": "ca4c2d33-ab60-4e18-aa0c-65a97c644467_9753f709-b897-4c86-a5d5-bcdacf5677f5",
+        "isDisabled": false,
+        "state": "off",
+        "title": <TreeItem>
+          <DistributionCenterCityName
+            cityName="Ростов-на-Дону"
+            isTransit={false}
+          />
+        </TreeItem>,
+      },
+      {
+        "children": [
+          {
+            "id": "f2beb6a4-9e54-4e96-bd28-3011bad246f2_7122110d-1710-475c-9b51-9387135fef85",
+            "title": <TreeItem>
+              Пенза
+            </TreeItem>,
+          },
+          {
+            "id": "600fe4f2-8ee8-46ac-9d3d-7b904bad7d2d_7122110d-1710-475c-9b51-9387135fef85",
+            "title": <TreeItem>
+              Самара
+            </TreeItem>,
+          },
+          {
+            "id": "f86fe2c5-8f5e-418e-98f4-956e3d85df4b_7122110d-1710-475c-9b51-9387135fef85",
+            "title": <TreeItem>
+              Тольятти
+            </TreeItem>,
+          },
+          {
+            "id": "f3a43361-a0a8-4537-82a1-69c8c25a5c11_7122110d-1710-475c-9b51-9387135fef85",
+            "title": <TreeItem>
+              Ульяновск
+            </TreeItem>,
+          },
+        ],
+        "count": <DistributorBadges
+          distributors={
+            [
+              {
+                "code": "smkt",
+              },
+            ]
+          }
+        />,
+        "id": "600fe4f2-8ee8-46ac-9d3d-7b904bad7d2d_9753f709-b897-4c86-a5d5-bcdacf5677f5",
+        "isDisabled": false,
+        "state": "off",
+        "title": <TreeItem>
+          <DistributionCenterCityName
+            cityName="Самара"
+            isTransit={false}
+          />
+        </TreeItem>,
+      },
+      {
+        "children": [
+          {
+            "id": "37e0b76a-e2cd-4d67-8838-380cd6bc4f1b_6e555417-68b5-426a-ae81-af525bfb4659",
+            "title": <TreeItem>
+              Великий Новгород
+            </TreeItem>,
+          },
+          {
+            "id": "efd31898-7035-40e4-87c1-19f53ccfef72_6e555417-68b5-426a-ae81-af525bfb4659",
+            "title": <TreeItem>
+              Санкт-Петербург
+            </TreeItem>,
+          },
+        ],
+        "count": <DistributorBadges
+          distributors={
+            [
+              {
+                "code": "smkt",
+              },
+            ]
+          }
+        />,
+        "id": "efd31898-7035-40e4-87c1-19f53ccfef72_9753f709-b897-4c86-a5d5-bcdacf5677f5",
+        "isDisabled": false,
+        "state": "off",
+        "title": <TreeItem>
+          <DistributionCenterCityName
+            cityName="Санкт-Петербург"
+            isTransit={false}
+          />
+        </TreeItem>,
+      },
+      {
+        "children": [
+          {
+            "id": "c0085a2d-8eb0-41d6-9343-a948e03f3fbd_262aa3c5-c182-4fbc-bb00-a82613bf5f8c",
+            "title": <TreeItem>
+              Ижевск
+            </TreeItem>,
+          },
+          {
+            "id": "c2f9f5c9-c557-4dfc-9cc2-20d982fe5e82_262aa3c5-c182-4fbc-bb00-a82613bf5f8c",
+            "title": <TreeItem>
+              Магнитогорск
+            </TreeItem>,
+          },
+          {
+            "id": "95c4301b-b862-4c7b-ae0e-bede59ab9ae4_262aa3c5-c182-4fbc-bb00-a82613bf5f8c",
+            "title": <TreeItem>
+              Оренбург
+            </TreeItem>,
+          },
+          {
+            "id": "8419c7dd-93cc-432c-8211-5939b0eab3e0_262aa3c5-c182-4fbc-bb00-a82613bf5f8c",
+            "title": <TreeItem>
+              Стерлитамак
+            </TreeItem>,
+          },
+          {
+            "id": "f5298c15-18b0-4139-a28e-3cc89c8208b8_262aa3c5-c182-4fbc-bb00-a82613bf5f8c",
+            "title": <TreeItem>
+              Уфа
+            </TreeItem>,
+          },
+        ],
+        "count": <DistributorBadges
+          distributors={
+            [
+              {
+                "code": "smkt",
+              },
+            ]
+          }
+        />,
+        "id": "f5298c15-18b0-4139-a28e-3cc89c8208b8_9753f709-b897-4c86-a5d5-bcdacf5677f5",
+        "isDisabled": false,
+        "state": "off",
+        "title": <TreeItem>
+          <DistributionCenterCityName
+            cityName="Уфа"
+            isTransit={false}
+          />
+        </TreeItem>,
+      },
+      {
+        "children": [
+          {
+            "id": "98ab2468-6754-41dd-a52b-1be050419f46_6b39c2ff-1180-4af3-aee6-574e56b50e75",
+            "title": <TreeItem>
+              Вологда
+            </TreeItem>,
+          },
+          {
+            "id": "8618f553-e48e-40e0-bc11-e4d75b2e29c8_6b39c2ff-1180-4af3-aee6-574e56b50e75",
+            "title": <TreeItem>
+              Иваново
+            </TreeItem>,
+          },
+          {
+            "id": "21ab3606-5524-42e7-89c6-32dc63ceea0b_6b39c2ff-1180-4af3-aee6-574e56b50e75",
+            "title": <TreeItem>
+              Череповец
+            </TreeItem>,
+          },
+          {
+            "id": "75a0f3db-60f6-48bd-9a44-f808c7a79aea_6b39c2ff-1180-4af3-aee6-574e56b50e75",
+            "title": <TreeItem>
+              Ярославль
+            </TreeItem>,
+          },
+        ],
+        "count": <DistributorBadges
+          distributors={
+            [
+              {
+                "code": "smkt",
+              },
+            ]
+          }
+        />,
+        "id": "75a0f3db-60f6-48bd-9a44-f808c7a79aea_9753f709-b897-4c86-a5d5-bcdacf5677f5",
+        "isDisabled": false,
+        "state": "off",
+        "title": <TreeItem>
+          <DistributionCenterCityName
+            cityName="Ярославль"
+            isTransit={false}
+          />
+        </TreeItem>,
+      },
+    ],
+    "count": <DistributorBadges
+      distributors={
+        [
+          {
+            "code": "smkt",
+          },
+        ]
+      }
+    />,
+    "id": "9753f709-b897-4c86-a5d5-bcdacf5677f5",
+    "isDisabled": false,
+    "state": "off",
+    "title": <DistributionCenterCityName
+      cityName="Москва"
+      isTransit={true}
+    />,
+  },
+  {
+    "children": [
+      {
+        "children": [
+          {
+            "id": "dd475a69-9903-4f6c-9f99-c3d7e2cdca14_c2f9f5c9-c557-4dfc-9cc2-20d982fe5e83",
+            "title": <TreeItem>
+              Альметьевск
+            </TreeItem>,
+          },
+          {
+            "id": "3c44397d-3131-411a-b829-c86b0123a497_c2f9f5c9-c557-4dfc-9cc2-20d982fe5e83",
+            "title": <TreeItem>
+              Пермь
+            </TreeItem>,
+          },
+        ],
+        "count": <DistributorBadges
+          distributors={
+            [
+              {
+                "code": "smkt",
+              },
+            ]
+          }
+        />,
+        "id": "dd475a69-9903-4f6c-9f99-c3d7e2cdca14_efd31898-7035-40e4-87c1-19f53ccfef72",
+        "isDisabled": true,
+        "state": "off",
+        "title": <TreeItem
+          subText="Выбран в РЦ транзит Липецк"
+        >
+          <DistributionCenterCityName
+            cityName="Альметьевск"
+            isTransit={false}
+          />
+        </TreeItem>,
+      },
+      {
+        "children": [
+          {
+            "id": "e5bb67b5-42e8-47be-a700-1a67696d4321_3fad1d60-f951-4539-a48d-c648703dcd1c",
+            "title": <TreeItem>
+              Астрахань
+            </TreeItem>,
+          },
+          {
+            "id": "9d221c67-3579-4868-a3ec-69296c00df3a_3fad1d60-f951-4539-a48d-c648703dcd1c",
+            "title": <TreeItem>
+              Белгород
+            </TreeItem>,
+          },
+          {
+            "id": "511e8115-471c-41fe-a557-c99e8f5015ce_3fad1d60-f951-4539-a48d-c648703dcd1c",
+            "title": <TreeItem>
+              Липецк
+            </TreeItem>,
+          },
+        ],
+        "count": <DistributorBadges
+          distributors={
+            [
+              {
+                "code": "smkt",
+              },
+            ]
+          }
+        />,
+        "id": "e5bb67b5-42e8-47be-a700-1a67696d4321_efd31898-7035-40e4-87c1-19f53ccfef72",
+        "isDisabled": true,
+        "state": "off",
+        "title": <TreeItem
+          subText="Выбран в РЦ транзит Липецк"
+        >
+          <DistributionCenterCityName
+            cityName="Астрахань"
+            isTransit={false}
+          />
+        </TreeItem>,
+      },
+      {
+        "children": [
+          {
+            "id": "e5bb67b5-42e8-47be-a700-1a67696d4321_ad61ebd8-fe36-46e6-8bc3-79863afa192c",
+            "title": <TreeItem>
+              Астрахань
+            </TreeItem>,
+          },
+          {
+            "id": "28db5875-6047-4681-8a36-2c2b65fbd4c9_ad61ebd8-fe36-46e6-8bc3-79863afa192c",
+            "title": <TreeItem>
+              Волгоград
+            </TreeItem>,
+          },
+          {
+            "id": "47383f26-d4aa-4704-8443-bdaecab4d385_ad61ebd8-fe36-46e6-8bc3-79863afa192c",
+            "title": <TreeItem>
+              Саратов
+            </TreeItem>,
+          },
+          {
+            "id": "28de60a6-3e20-4a3a-b3b0-8b6444bc4908_ad61ebd8-fe36-46e6-8bc3-79863afa192c",
+            "title": <TreeItem>
+              Энгельс
+            </TreeItem>,
+          },
+        ],
+        "count": <DistributorBadges
+          distributors={
+            [
+              {
+                "code": "smkt",
+              },
+            ]
+          }
+        />,
+        "id": "28db5875-6047-4681-8a36-2c2b65fbd4c9_efd31898-7035-40e4-87c1-19f53ccfef72",
+        "isDisabled": false,
+        "state": "off",
+        "title": <TreeItem>
+          <DistributionCenterCityName
+            cityName="Волгоград"
+            isTransit={false}
+          />
+        </TreeItem>,
+      },
+      {
+        "children": [
+          {
+            "id": "9d221c67-3579-4868-a3ec-69296c00df3a_59a4e0ab-0e1e-4d3d-89ef-7cc8faf41add",
+            "title": <TreeItem>
+              Белгород
+            </TreeItem>,
+          },
+          {
+            "id": "af32eab3-8a55-40db-abec-42c6fec4f008_59a4e0ab-0e1e-4d3d-89ef-7cc8faf41add",
+            "title": <TreeItem>
+              Воронеж
+            </TreeItem>,
+          },
+          {
+            "id": "511e8115-471c-41fe-a557-c99e8f5015ce_59a4e0ab-0e1e-4d3d-89ef-7cc8faf41add",
+            "title": <TreeItem>
+              Липецк
+            </TreeItem>,
+          },
+          {
+            "id": "721d57f0-89b9-48d0-873f-0d225130f08e_59a4e0ab-0e1e-4d3d-89ef-7cc8faf41add",
+            "title": <TreeItem>
+              Орел
+            </TreeItem>,
+          },
+          {
+            "id": "37cb910c-c41f-4824-b869-342f4ba2f92b_59a4e0ab-0e1e-4d3d-89ef-7cc8faf41add",
+            "title": <TreeItem>
+              Тамбов
+            </TreeItem>,
+          },
+        ],
+        "count": <DistributorBadges
+          distributors={
+            [
+              {
+                "code": "smkt",
+              },
+            ]
+          }
+        />,
+        "id": "af32eab3-8a55-40db-abec-42c6fec4f008_efd31898-7035-40e4-87c1-19f53ccfef72",
+        "isDisabled": false,
+        "state": "off",
+        "title": <TreeItem>
+          <DistributionCenterCityName
+            cityName="Воронеж"
+            isTransit={false}
+          />
+        </TreeItem>,
+      },
+      {
+        "children": [
+          {
+            "id": "a034bb18-a3e8-4f3b-a936-66ddb0ec0fc1_0f12986b-70e0-46ec-acef-d03385b3b17a",
+            "title": <TreeItem>
+              Екатеринбург
+            </TreeItem>,
+          },
+          {
+            "id": "4be0972a-7a10-4926-a85e-e8bf46dbd9cd_0f12986b-70e0-46ec-acef-d03385b3b17a",
+            "title": <TreeItem>
+              Нижний Тагил
+            </TreeItem>,
+          },
+          {
+            "id": "3c44397d-3131-411a-b829-c86b0123a497_0f12986b-70e0-46ec-acef-d03385b3b17a",
+            "title": <TreeItem>
+              Пермь
+            </TreeItem>,
+          },
+          {
+            "id": "83ac65e4-ecee-4196-a0ca-71e3d0e354e8_0f12986b-70e0-46ec-acef-d03385b3b17a",
+            "title": <TreeItem>
+              Тюмень
+            </TreeItem>,
+          },
+          {
+            "id": "19c0afed-b435-4c36-a47f-8a0a732fc374_0f12986b-70e0-46ec-acef-d03385b3b17a",
+            "title": <TreeItem>
+              Челябинск
+            </TreeItem>,
+          },
+        ],
+        "count": <DistributorBadges
+          distributors={
+            [
+              {
+                "code": "smkt",
+              },
+            ]
+          }
+        />,
+        "id": "a034bb18-a3e8-4f3b-a936-66ddb0ec0fc1_efd31898-7035-40e4-87c1-19f53ccfef72",
+        "isDisabled": false,
+        "state": "off",
+        "title": <TreeItem>
+          <DistributionCenterCityName
+            cityName="Екатеринбург"
+            isTransit={false}
+          />
+        </TreeItem>,
+      },
+      {
+        "children": [
+          {
+            "id": "dd475a69-9903-4f6c-9f99-c3d7e2cdca14_50602b32-ce73-4ed1-ad47-b2c79490815a",
+            "title": <TreeItem>
+              Альметьевск
+            </TreeItem>,
+          },
+          {
+            "id": "78ce4650-7bf4-4d75-aeff-cf8846c3e404_50602b32-ce73-4ed1-ad47-b2c79490815a",
+            "title": <TreeItem>
+              Казань
+            </TreeItem>,
+          },
+          {
+            "id": "4a5b6135-a52e-4bb8-9e54-0ede4ac35f17_50602b32-ce73-4ed1-ad47-b2c79490815a",
+            "title": <TreeItem>
+              Киров
+            </TreeItem>,
+          },
+          {
+            "id": "684b02c2-69d9-4843-9c08-e465414e7270_50602b32-ce73-4ed1-ad47-b2c79490815a",
+            "title": <TreeItem>
+              Набережные Челны
+            </TreeItem>,
+          },
+          {
+            "id": "76623012-5c35-4fb9-9b03-80a1af3c0b2c_50602b32-ce73-4ed1-ad47-b2c79490815a",
+            "title": <TreeItem>
+              Нижнекамск
+            </TreeItem>,
+          },
+          {
+            "id": "4d4c5cad-c14f-4cfd-9578-eb764cc35124_50602b32-ce73-4ed1-ad47-b2c79490815a",
+            "title": <TreeItem>
+              Новочебоксарск
+            </TreeItem>,
+          },
+          {
+            "id": "2d011966-99b7-4c6a-bf94-dfec9283e969_50602b32-ce73-4ed1-ad47-b2c79490815a",
+            "title": <TreeItem>
+              Чебоксары
+            </TreeItem>,
+          },
+        ],
+        "count": <DistributorBadges
+          distributors={
+            [
+              {
+                "code": "smkt",
+              },
+            ]
+          }
+        />,
+        "id": "78ce4650-7bf4-4d75-aeff-cf8846c3e404_efd31898-7035-40e4-87c1-19f53ccfef72",
+        "isDisabled": false,
+        "state": "off",
+        "title": <TreeItem>
+          <DistributionCenterCityName
+            cityName="Казань"
+            isTransit={false}
+          />
+        </TreeItem>,
+      },
+      {
+        "children": [
+          {
+            "id": "9753f709-b897-4c86-a5d5-bcdacf5677f5_b1dcbc6f-4f99-4c8c-90c3-5821a1de01a0",
+            "title": <TreeItem>
+              Москва
+            </TreeItem>,
+          },
+        ],
+        "count": <DistributorBadges
+          distributors={
+            [
+              {
+                "code": "smkt",
+              },
+            ]
+          }
+        />,
+        "id": "39b508ba-6f17-4784-ad90-e4fc6d0cbfd7_efd31898-7035-40e4-87c1-19f53ccfef72",
+        "isDisabled": true,
+        "state": "off",
+        "title": <TreeItem
+          subText="Выбран в РЦ транзит "
+        >
+          <DistributionCenterCityName
+            cityName="Коломна"
+            isTransit={false}
+          />
+        </TreeItem>,
+      },
+      {
+        "children": [
+          {
+            "id": "c4c73f13-a6fd-4362-a314-5e7e00f0c123_c622eeba-8b73-4881-b2bf-c18651c5074d",
+            "title": <TreeItem>
+              Краснодар
+            </TreeItem>,
+          },
+          {
+            "id": "a3e0f579-3ca4-4b56-8ab4-fe0ce71ee30c_c622eeba-8b73-4881-b2bf-c18651c5074d",
+            "title": <TreeItem>
+              Сочи
+            </TreeItem>,
+          },
+          {
+            "id": "254bb5af-19f7-4b60-a1d1-89581fd804c6_c622eeba-8b73-4881-b2bf-c18651c5074d",
+            "title": <TreeItem>
+              Ставрополь
+            </TreeItem>,
+          },
+        ],
+        "count": <DistributorBadges
+          distributors={
+            [
+              {
+                "code": "smkt",
+              },
+            ]
+          }
+        />,
+        "id": "c4c73f13-a6fd-4362-a314-5e7e00f0c123_efd31898-7035-40e4-87c1-19f53ccfef72",
+        "isDisabled": false,
+        "state": "off",
+        "title": <TreeItem>
+          <DistributionCenterCityName
+            cityName="Краснодар"
+            isTransit={false}
+          />
+        </TreeItem>,
+      },
+      {
+        "children": [
+          {
+            "id": "15c3651a-f708-41ea-acd1-ff182435d744_a48606d1-8295-4604-9035-826b837c0e5e",
+            "title": <TreeItem>
+              Красноярск
+            </TreeItem>,
+          },
+        ],
+        "count": <DistributorBadges
+          distributors={
+            [
+              {
+                "code": "smkt",
+              },
+            ]
+          }
+        />,
+        "id": "15c3651a-f708-41ea-acd1-ff182435d744_efd31898-7035-40e4-87c1-19f53ccfef72",
+        "isDisabled": false,
+        "state": "off",
+        "title": <TreeItem>
+          <DistributionCenterCityName
+            cityName="Красноярск"
+            isTransit={false}
+          />
+        </TreeItem>,
+      },
+      {
+        "children": [
+          {
+            "id": "0dc43ef2-c743-4c62-8b2a-f90743d02e9a_00409333-aa85-45b1-a1a4-f3f07c0fff1b",
+            "title": <TreeItem>
+              Брянск
+            </TreeItem>,
+          },
+          {
+            "id": "266cab21-f075-41e7-bdb1-3ebedc49a1f3_00409333-aa85-45b1-a1a4-f3f07c0fff1b",
+            "title": <TreeItem>
+              Калуга
+            </TreeItem>,
+          },
+          {
+            "id": "39b508ba-6f17-4784-ad90-e4fc6d0cbfd7_00409333-aa85-45b1-a1a4-f3f07c0fff1b",
+            "title": <TreeItem>
+              Коломна
+            </TreeItem>,
+          },
+          {
+            "id": "3162fe29-543c-4f1b-aaaa-08140a6f7916_00409333-aa85-45b1-a1a4-f3f07c0fff1b",
+            "title": <TreeItem>
+              Кременчуг-Константиновское
+            </TreeItem>,
+          },
+          {
+            "id": "9753f709-b897-4c86-a5d5-bcdacf5677f5_00409333-aa85-45b1-a1a4-f3f07c0fff1b",
+            "title": <TreeItem>
+              Москва
+            </TreeItem>,
+          },
+          {
+            "id": "f917f6d1-3e66-4d12-a5ca-381048d9c6a7_00409333-aa85-45b1-a1a4-f3f07c0fff1b",
+            "title": <TreeItem>
+              Ногинск
+            </TreeItem>,
+          },
+          {
+            "id": "82c32426-982a-4654-92ec-f1cbd6be9d45_00409333-aa85-45b1-a1a4-f3f07c0fff1b",
+            "title": <TreeItem>
+              Рязань
+            </TreeItem>,
+          },
+          {
+            "id": "d798d33f-00ee-4941-9f46-f5f4b84f810b_00409333-aa85-45b1-a1a4-f3f07c0fff1b",
+            "title": <TreeItem>
+              Смоленск
+            </TreeItem>,
+          },
+          {
+            "id": "199750fb-1ed2-444e-bc10-0c85f2ac81ff_00409333-aa85-45b1-a1a4-f3f07c0fff1b",
+            "title": <TreeItem>
+              Тверь
+            </TreeItem>,
+          },
+          {
+            "id": "cded4eb3-3c3e-4dd6-9776-3f726c3b98fa_00409333-aa85-45b1-a1a4-f3f07c0fff1b",
+            "title": <TreeItem>
+              Тула
+            </TreeItem>,
+          },
+        ],
+        "count": <DistributorBadges
+          distributors={
+            [
+              {
+                "code": "smkt",
+              },
+            ]
+          }
+        />,
+        "id": "9753f709-b897-4c86-a5d5-bcdacf5677f5_efd31898-7035-40e4-87c1-19f53ccfef72",
+        "isDisabled": false,
+        "state": "off",
+        "title": <TreeItem>
+          <DistributionCenterCityName
+            cityName="Москва"
+            isTransit={false}
+          />
+        </TreeItem>,
+      },
+      {
+        "children": [
+          {
+            "id": "34fe8aff-2870-41c3-93a9-e8a189bfc49b_f7dd63ed-01e9-4c18-8354-a4ac6ec661da",
+            "title": <TreeItem>
+              Владимир
+            </TreeItem>,
+          },
+          {
+            "id": "11162ab1-6c69-4b88-a009-cb8a3114641c_f7dd63ed-01e9-4c18-8354-a4ac6ec661da",
+            "title": <TreeItem>
+              Нижний Новгород
+            </TreeItem>,
+          },
+          {
+            "id": "2558cf68-487d-4a11-82d7-9d164fb45dd9_f7dd63ed-01e9-4c18-8354-a4ac6ec661da",
+            "title": <TreeItem>
+              Саранск
+            </TreeItem>,
+          },
+        ],
+        "count": <DistributorBadges
+          distributors={
+            [
+              {
+                "code": "smkt",
+              },
+            ]
+          }
+        />,
+        "id": "11162ab1-6c69-4b88-a009-cb8a3114641c_efd31898-7035-40e4-87c1-19f53ccfef72",
+        "isDisabled": false,
+        "state": "off",
+        "title": <TreeItem>
+          <DistributionCenterCityName
+            cityName="Нижний Новгород"
+            isTransit={false}
+          />
+        </TreeItem>,
+      },
+      {
+        "children": [
+          {
+            "id": "da1a9dae-f7c5-41fb-98dd-162037ddb866_a3abcb4d-b094-420f-bb7f-002949600a6c",
+            "title": <TreeItem>
+              Барнаул
+            </TreeItem>,
+          },
+          {
+            "id": "f7ff4482-01cb-49d9-8318-e0af4dcddb36_a3abcb4d-b094-420f-bb7f-002949600a6c",
+            "title": <TreeItem>
+              Кемерово
+            </TreeItem>,
+          },
+          {
+            "id": "ce13bf30-bc23-441c-be47-fd2c5e04f1ef_a3abcb4d-b094-420f-bb7f-002949600a6c",
+            "title": <TreeItem>
+              Новокузнецк
+            </TreeItem>,
+          },
+          {
+            "id": "ae37238f-9342-4607-baac-787dccb29bff_a3abcb4d-b094-420f-bb7f-002949600a6c",
+            "title": <TreeItem>
+              Новосибирск
+            </TreeItem>,
+          },
+          {
+            "id": "d6b70206-796b-496d-88d0-2ca894658ff8_a3abcb4d-b094-420f-bb7f-002949600a6c",
+            "title": <TreeItem>
+              Омск
+            </TreeItem>,
+          },
+          {
+            "id": "e494c631-3007-48d6-add5-9d8479bfd754_a3abcb4d-b094-420f-bb7f-002949600a6c",
+            "title": <TreeItem>
+              Томск
+            </TreeItem>,
+          },
+        ],
+        "count": <DistributorBadges
+          distributors={
+            [
+              {
+                "code": "smkt",
+              },
+            ]
+          }
+        />,
+        "id": "ae37238f-9342-4607-baac-787dccb29bff_efd31898-7035-40e4-87c1-19f53ccfef72",
+        "isDisabled": false,
+        "state": "off",
+        "title": <TreeItem>
+          <DistributionCenterCityName
+            cityName="Новосибирск"
+            isTransit={false}
+          />
+        </TreeItem>,
+      },
+      {
+        "children": [
+          {
+            "id": "ca4c2d33-ab60-4e18-aa0c-65a97c644467_4a2f1cca-9ff1-4efe-8cb4-be8844a6d612",
+            "title": <TreeItem>
+              Ростов-на-Дону
+            </TreeItem>,
+          },
+          {
+            "id": "66cb258c-ec7a-4fe1-93d7-e8df112bacf0_4a2f1cca-9ff1-4efe-8cb4-be8844a6d612",
+            "title": <TreeItem>
+              Таганрог
+            </TreeItem>,
+          },
+        ],
+        "count": <DistributorBadges
+          distributors={
+            [
+              {
+                "code": "smkt",
+              },
+            ]
+          }
+        />,
+        "id": "ca4c2d33-ab60-4e18-aa0c-65a97c644467_efd31898-7035-40e4-87c1-19f53ccfef72",
+        "isDisabled": false,
+        "state": "off",
+        "title": <TreeItem>
+          <DistributionCenterCityName
+            cityName="Ростов-на-Дону"
+            isTransit={false}
+          />
+        </TreeItem>,
+      },
+      {
+        "children": [
+          {
+            "id": "f2beb6a4-9e54-4e96-bd28-3011bad246f2_7122110d-1710-475c-9b51-9387135fef85",
+            "title": <TreeItem>
+              Пенза
+            </TreeItem>,
+          },
+          {
+            "id": "600fe4f2-8ee8-46ac-9d3d-7b904bad7d2d_7122110d-1710-475c-9b51-9387135fef85",
+            "title": <TreeItem>
+              Самара
+            </TreeItem>,
+          },
+          {
+            "id": "f86fe2c5-8f5e-418e-98f4-956e3d85df4b_7122110d-1710-475c-9b51-9387135fef85",
+            "title": <TreeItem>
+              Тольятти
+            </TreeItem>,
+          },
+          {
+            "id": "f3a43361-a0a8-4537-82a1-69c8c25a5c11_7122110d-1710-475c-9b51-9387135fef85",
+            "title": <TreeItem>
+              Ульяновск
+            </TreeItem>,
+          },
+        ],
+        "count": <DistributorBadges
+          distributors={
+            [
+              {
+                "code": "smkt",
+              },
+            ]
+          }
+        />,
+        "id": "600fe4f2-8ee8-46ac-9d3d-7b904bad7d2d_efd31898-7035-40e4-87c1-19f53ccfef72",
+        "isDisabled": false,
+        "state": "off",
+        "title": <TreeItem>
+          <DistributionCenterCityName
+            cityName="Самара"
+            isTransit={false}
+          />
+        </TreeItem>,
+      },
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "id": "37e0b76a-e2cd-4d67-8838-380cd6bc4f1b_6e555417-68b5-426a-ae81-af525bfb4659",
+                "title": <TreeItem>
+                  Великий Новгород
+                </TreeItem>,
+              },
+              {
+                "id": "efd31898-7035-40e4-87c1-19f53ccfef72_6e555417-68b5-426a-ae81-af525bfb4659",
+                "title": <TreeItem>
+                  Санкт-Петербург
+                </TreeItem>,
+              },
+            ],
+            "id": "6e555417-68b5-426a-ae81-af525bfb4659",
+            "title": <DistributionCenterCityName
+              cityName="СМКТ"
+              isTransit={false}
+            />,
+          },
+          {
+            "children": [
+              {
+                "id": "87d6a1e6-1223-4e43-8f20-5d0691d1402d_children",
+                "title": "Вся география покрытия РЦ ММ",
+              },
+            ],
+            "id": "87d6a1e6-1223-4e43-8f20-5d0691d1402d",
+            "title": <DistributionCenterCityName
+              cityName="ММ"
+              isTransit={false}
+            />,
+          },
+        ],
+        "count": <DistributorBadges
+          distributors={
+            [
+              {
+                "code": "smkt",
+              },
+              {
+                "code": "mm",
+              },
+            ]
+          }
+        />,
+        "id": "efd31898-7035-40e4-87c1-19f53ccfef72_efd31898-7035-40e4-87c1-19f53ccfef72",
+        "isDisabled": false,
+        "state": "off",
+        "title": <TreeItem>
+          <DistributionCenterCityName
+            cityName="Санкт-Петербург"
+            isTransit={false}
+          />
+        </TreeItem>,
+      },
+      {
+        "children": [
+          {
+            "id": "c0085a2d-8eb0-41d6-9343-a948e03f3fbd_262aa3c5-c182-4fbc-bb00-a82613bf5f8c",
+            "title": <TreeItem>
+              Ижевск
+            </TreeItem>,
+          },
+          {
+            "id": "c2f9f5c9-c557-4dfc-9cc2-20d982fe5e82_262aa3c5-c182-4fbc-bb00-a82613bf5f8c",
+            "title": <TreeItem>
+              Магнитогорск
+            </TreeItem>,
+          },
+          {
+            "id": "95c4301b-b862-4c7b-ae0e-bede59ab9ae4_262aa3c5-c182-4fbc-bb00-a82613bf5f8c",
+            "title": <TreeItem>
+              Оренбург
+            </TreeItem>,
+          },
+          {
+            "id": "8419c7dd-93cc-432c-8211-5939b0eab3e0_262aa3c5-c182-4fbc-bb00-a82613bf5f8c",
+            "title": <TreeItem>
+              Стерлитамак
+            </TreeItem>,
+          },
+          {
+            "id": "f5298c15-18b0-4139-a28e-3cc89c8208b8_262aa3c5-c182-4fbc-bb00-a82613bf5f8c",
+            "title": <TreeItem>
+              Уфа
+            </TreeItem>,
+          },
+        ],
+        "count": <DistributorBadges
+          distributors={
+            [
+              {
+                "code": "smkt",
+              },
+            ]
+          }
+        />,
+        "id": "f5298c15-18b0-4139-a28e-3cc89c8208b8_efd31898-7035-40e4-87c1-19f53ccfef72",
+        "isDisabled": false,
+        "state": "off",
+        "title": <TreeItem>
+          <DistributionCenterCityName
+            cityName="Уфа"
+            isTransit={false}
+          />
+        </TreeItem>,
+      },
+      {
+        "children": [
+          {
+            "children": [
+              {
+                "id": "98ab2468-6754-41dd-a52b-1be050419f46_6b39c2ff-1180-4af3-aee6-574e56b50e75",
+                "title": <TreeItem>
+                  Вологда
+                </TreeItem>,
+              },
+              {
+                "id": "8618f553-e48e-40e0-bc11-e4d75b2e29c8_6b39c2ff-1180-4af3-aee6-574e56b50e75",
+                "title": <TreeItem>
+                  Иваново
+                </TreeItem>,
+              },
+              {
+                "id": "21ab3606-5524-42e7-89c6-32dc63ceea0b_6b39c2ff-1180-4af3-aee6-574e56b50e75",
+                "title": <TreeItem>
+                  Череповец
+                </TreeItem>,
+              },
+              {
+                "id": "75a0f3db-60f6-48bd-9a44-f808c7a79aea_6b39c2ff-1180-4af3-aee6-574e56b50e75",
+                "title": <TreeItem>
+                  Ярославль
+                </TreeItem>,
+              },
+            ],
+            "id": "6b39c2ff-1180-4af3-aee6-574e56b50e75",
+            "title": <DistributionCenterCityName
+              cityName="СМКТ"
+              isTransit={false}
+            />,
+          },
+          {
+            "children": [
+              {
+                "id": "3f908942-b5d8-4229-bccf-52bebc179c65_children",
+                "title": "Вся география покрытия РЦ ММ",
+              },
+            ],
+            "id": "3f908942-b5d8-4229-bccf-52bebc179c65",
+            "title": <DistributionCenterCityName
+              cityName="ММ"
+              isTransit={false}
+            />,
+          },
+        ],
+        "count": <DistributorBadges
+          distributors={
+            [
+              {
+                "code": "smkt",
+              },
+              {
+                "code": "mm",
+              },
+            ]
+          }
+        />,
+        "id": "75a0f3db-60f6-48bd-9a44-f808c7a79aea_efd31898-7035-40e4-87c1-19f53ccfef72",
+        "isDisabled": false,
+        "state": "off",
+        "title": <TreeItem>
+          <DistributionCenterCityName
+            cityName="Ярославль"
+            isTransit={false}
+          />
+        </TreeItem>,
+      },
+    ],
+    "count": <DistributorBadges
+      distributors={
+        [
+          {
+            "code": "mm",
+          },
+          {
+            "code": "smkt",
+          },
+        ]
+      }
+    />,
+    "id": "efd31898-7035-40e4-87c1-19f53ccfef72",
+    "isDisabled": false,
+    "state": "off",
+    "title": <DistributionCenterCityName
+      cityName="Санкт-Петербург"
+      isTransit={true}
+    />,
+  },
+]
+`;

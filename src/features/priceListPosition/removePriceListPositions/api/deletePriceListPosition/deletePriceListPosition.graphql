@@ -1,0 +1,3 @@
+mutation deletePriceListPosition($ids: [UUID!]!, $isAllowStatusChange: Boolean!) {
+  srmDeletePriceListPosition(ids: $ids, isAllowStatusChange: $isAllowStatusChange)
+}

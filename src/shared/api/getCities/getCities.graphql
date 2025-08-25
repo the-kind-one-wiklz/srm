@@ -1,0 +1,10 @@
+fragment getCities on SrmCity {
+  id
+  name
+}
+
+query getCities {
+  srmCities {
+    ...getCities
+  }
+}

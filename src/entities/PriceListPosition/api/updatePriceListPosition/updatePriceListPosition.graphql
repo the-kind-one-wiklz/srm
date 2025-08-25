@@ -1,0 +1,5 @@
+mutation updatePriceListPosition($id: UUID!, $purchasePrice: Float!) {
+  srmUpdatePriceListPosition(id: $id, purchasePrice: $purchasePrice) {
+    ...priceListPosition
+  }
+}

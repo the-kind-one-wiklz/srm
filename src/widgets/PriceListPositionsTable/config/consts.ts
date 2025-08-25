@@ -1,0 +1,3 @@
+export const I18N_ROOT_KEY = 'widgets.PriceListPositionsTable'
+
+export const PRICE_LIST_POSITIONS_TABLE_COLUMNS_STATE = 'PRICE_LIST_POSITIONS_TABLE_COLUMNS_STATE'

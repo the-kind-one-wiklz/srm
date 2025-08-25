@@ -1,0 +1,5 @@
+mutation cancelDownloadTask($id: UUID!) {
+  srmCancelDownloadTask(id: $id) {
+    ...downloadTask
+  }
+}

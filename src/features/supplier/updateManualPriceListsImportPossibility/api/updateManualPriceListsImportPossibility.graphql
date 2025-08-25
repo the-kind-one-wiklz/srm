@@ -1,0 +1,6 @@
+mutation updateManualPriceListsImportPossibility($forbid: Boolean!, $supplierId: UUID!) {
+  srmUpdateManualPriceListsImportPossibility(forbid: $forbid, supplierId: $supplierId) {
+    id
+    isManualPriceListsImportForbidden
+  }
+}

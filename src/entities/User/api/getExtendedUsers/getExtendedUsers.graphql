@@ -1,0 +1,33 @@
+fragment extendedUser on SrmExtendedUser {
+  id
+  email
+  firstName
+  middleName
+  lastName
+  productCategories {
+    id
+    name
+  }
+  statusCode
+  roleCode
+  createdAt
+}
+
+query getExtendedUsers(
+  $first: Int
+  $after: String
+  $filterSet: SrmExtendedUsersFilterSetInput!
+  $sortBy: SrmSortByExtendedUsersInput!
+) {
+  srmExtendedUsers(first: $first, after: $after, filterSet: $filterSet, sortBy: $sortBy) {
+    pageInfo {
+      ...pageInfo
+    }
+    totalCount
+    edges {
+      node {
+        ...extendedUser
+      }
+    }
+  }
+}

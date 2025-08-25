@@ -1,0 +1,12 @@
+body {
+  min-width: 100%;
+}
+
+/* stylelint-disable */
+:global {
+  #root, 
+  #storybook-root {
+    height: 100%;
+  }
+}
+/* stylelint-enable */

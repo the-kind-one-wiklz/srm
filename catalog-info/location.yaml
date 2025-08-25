@@ -1,0 +1,7 @@
+apiVersion: backstage.io/v1alpha1
+kind: Location
+metadata:
+  name: srm-client-web-docs-location
+spec:
+  targets:
+    - ./components-info.yaml

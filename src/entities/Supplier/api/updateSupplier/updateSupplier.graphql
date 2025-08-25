@@ -1,0 +1,3 @@
+mutation updateSupplier($id: UUID!, $supplierParams: SrmSupplierInput!) {
+  srmUpdateSupplier(id: $id, supplierParams: $supplierParams)
+}

@@ -1,0 +1,36 @@
+fragment getContracts on SrmContract {
+  name
+  supplier {
+    name
+  }
+  cities {
+    name
+  }
+  status
+  startDate
+  endDate
+  id
+  productCategories {
+    name
+  }
+  hasWarnings
+}
+
+query getContracts(
+  $first: Int
+  $after: String
+  $sortBy: SrmSortByContractsInput
+  $filterSet: SrmContractsFilterSetInput!
+) {
+  srmContracts(first: $first, after: $after, sortBy: $sortBy, filterSet: $filterSet) {
+    pageInfo {
+      ...pageInfo
+    }
+    totalCount
+    edges {
+      node {
+        ...getContracts
+      }
+    }
+  }
+}

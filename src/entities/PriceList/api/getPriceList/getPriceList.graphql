@@ -1,0 +1,9 @@
+query getPriceList($contractId: UUID!, $priceListsId: [UUID!]) {
+  priceLists: srmPriceLists(filterSet: { contractId: $contractId, ids: $priceListsId }) {
+    edges {
+      node {
+        ...priceList
+      }
+    }
+  }
+}

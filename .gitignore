@@ -1,0 +1,13 @@
+/node_modules
+/build
+
+.DS_Store
+.eslintcache
+
+npm-debug.log*
+
+.vscode
+.idea
+*.code-workspace
+schema.local.graphql
+.env/.env*

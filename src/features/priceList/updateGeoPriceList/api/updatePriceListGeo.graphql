@@ -1,0 +1,5 @@
+mutation updatePriceListGeo($priceListGeoParams: SrmUpdatePriceListGeoInput!) {
+  srmUpdatePriceListGeo(priceListGeoParams: $priceListGeoParams) {
+    ...priceList
+  }
+}

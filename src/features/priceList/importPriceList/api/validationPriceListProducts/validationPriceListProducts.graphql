@@ -1,0 +1,7 @@
+query validationPriceListProducts($products: [SrmValidatePriceListProductsInput!]!) {
+  srmValidatePriceListProducts(products: $products) {
+    productGuid
+    rowNumber
+    isValid
+  }
+}

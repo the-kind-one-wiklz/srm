@@ -1,0 +1,9 @@
+.Link {
+  overflow: hidden;
+  color: var(--sec_Purple);
+  text-decoration: underline;
+
+  &:hover {
+    color: var(--sec_Purple_Hover);
+  }
+}
